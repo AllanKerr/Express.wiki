@@ -9,3 +9,14 @@ Because the service may be started with many different commands, the command lin
 
 ### Security
 Because the configuration contains secure credentials that should not be present in the source code, configuration initialization was designed to use environment variables. This design decision allows credentials to be stored in secure [Kubernetes secrets](https://kubernetes.io/docs/concepts/configuration/secret/).
+
+## Command Model
+All commands are provided with the service configuration when they are executed. This design gives all commands the ability to establish a database connection. Because the majority of the commands are based around performing a simple CRUD operation on the datastore, most commands follow the same design:
+1. Create a datastore session from the configuration.
+2. Create a datastore adapter to provide common operations.
+3. Perform the CRUD operation using the adapter.
+4. Return the result.
+
+## Commands
+### Host Command
+The host command is the only command that doesn't follow the standardized command model. This design decision was made because the host command is a special command designed to start the service. This command is designed to never return because it initializes the service and listens indefinitely for requests.
