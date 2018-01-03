@@ -13,7 +13,7 @@ The first major component of the design is the app which is used to create a new
 * **Start.** Starts listening for requests on the HTTP endpoints and serving responses.
 
 ### Data Store
-The design of the app does not include creating a data store. Instead, the data store is passed in as a dependency to increase testability and provide support for different underlying databases.
+The app is not responsible for creating its own data store. Instead, the data store is passed in as a dependency to increase testability and provide support for different underlying databases.
 
 ### Readiness
 Initializing a CRUD application may take a long time due to waiting for the data store to start, connecting to the data store and creating the data store schema. This was accounted for by adding an HTTP readiness endpoint. The application is automatically configured to respond at `/monitor/readiness` when finished starting. This design allows for external services to probe the application to detect when the application is ready for handling requests.
