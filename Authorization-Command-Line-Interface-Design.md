@@ -18,6 +18,8 @@ All commands are provided with the service configuration when they are executed.
 4. Return the result.
 
 ## Commands
+Commands are designed to have an argument parsing function to handle the [Cobra command](https://github.com/spf13/cobra) which then passes the arguments to the command's implementation. This separation allows for improved testability.
+
 ### 1. [Host Command](https://github.com/AllanKerr/Express/blob/master/containers/authorization/app/cmd/host.go)
 The host command is the only command that doesn't follow the standardized command model. This design decision was made because the host command is a special command designed to start the service. This command is designed to never return because it initializes the service and listens indefinitely for requests.
 
