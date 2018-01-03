@@ -11,6 +11,8 @@ The `services` executable offers four commands for automatically configuring the
 ### 1. Deploy
 Deploys a new application container in the form of a [Docker Image](https://docs.docker.com/get-started/part2/). This is used by developers to instantly deploy their application containers and results in the automatic configuration and creation of all four deployment components mentioned above.
 
+* **[Deploy Command Documentation](Controller-Docs-CMD-Deploy)**
+
 **[Deploy command documentation can be found here.](./deploy-command.md)**
 
 ### 2. List
