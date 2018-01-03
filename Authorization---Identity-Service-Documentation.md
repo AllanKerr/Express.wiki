@@ -19,4 +19,4 @@ authorization:
 ## Command Line Interface
 The authorization and identity service provides a command line interface for operations that only administrators can perform. This includes creating new OAuth2 clients, adding scopes to OAuth2 clients and adding scopes to user profiles.
 
-* **[Command Line Interface Documentation](Authorization Command Line Interface)**
+* **[Command Line Interface Documentation](https://github.com/AllanKerr/Express/wiki/Authorization-Command-Line-Interface)**
