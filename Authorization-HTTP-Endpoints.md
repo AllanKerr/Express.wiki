@@ -1,0 +1,48 @@
+# HTTP Endpoints
+The authorization and identity service provides a set of HTTP endpoints to provide authorization using supported OAuth2 grants and to login and register user accounts. These public endpoints allow:
+* OAuth2 Refresh Grant
+* OAuth2 Client Credentials Grant
+* OAuth2 Password Grant
+* Token Revocation
+* Token Introspection
+* Account Login
+* Account Registration
+
+## OAuth2
+The OAuth2 endpoints support the refresh, client credentials and password grants. The implicit and authorization grants are not supported at this time.
+
+### 1. Token Endpoint
+The refresh, client credentials, and password grants are all made available through the `/oauth2/token` endpoint.
+
+#### Client Credentials
+The client credentials grant allows a client identifier and client secret to be exchanged for an access token. Refresh tokens are not given using this grant. Only scopes possessed by the client may be successfully granted. Only **POST** requests will be accepted.
+
+```
+Example:
+  Request:
+    curl -k --user client_id:client_secret --data 'grant_type=client_credentials&scope=offline' https://<cluster-ip>/oauth2/token 
+  
+  Response:
+    {
+      "access_token":"ezCYnFJpKi9Tnr3ePhMOQ4jhMVo9FX5zOGR4DqyNsGg.eve5BiXoiR8wrCvOPCOb3_jzwWP1LMEP8yoX37SqIaw",
+      "expires_in":3599,
+      "scope":"offline",
+      "token_type":"bearer"
+    }
+```
+#### Password
+The client credentials grant allows a resource owner's username and password to be exchanged for an access token. Refresh tokens are given using this grant if the offline scope is requested. Only scopes possessed by both the client and the user account may be successfully granted. Only **POST** requests will be accepted.
+```
+Example:
+  Request:
+    curl -k --user admin:demo-password --data 'grant_type=password&username=testuser&password=password&scope=offline' https://<cluster-ip>/oauth2/token
+ 
+  Response:
+    {
+      "access_token":"YW3WTlhjnJ5LxTEmLwQnhrJImdoHnhw7GuYlNszM0Gc.NjUWPq5lv1PXLIFzFfpWUyNTYtHHib_zAi6GG1vopPI",
+      "refresh_token":"i-HTq6d7Vm7YpjETqmPkg_U2gQwAX2lDvtNjsERSOuQ.sNCqWPhG6_sORmzFo341zN84ZPOcWs1n-CXOfyEIbjM",
+      "expires_in":3599,
+      "scope":"offline",
+      "token_type":"bearer"
+    }
+```
