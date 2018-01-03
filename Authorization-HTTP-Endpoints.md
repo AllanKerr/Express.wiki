@@ -46,3 +46,20 @@ Example:
       "token_type":"bearer"
     }
 ```
+
+#### Refresh
+The grant allows a refresh token to be exchanged for a new access token and refresh token. No new scopes may be granted using the refresh grant. Only **POST** requests will be accepted.
+```
+Example:
+  Request:
+    curl -k --user admin:demo-password --data 'grant_type=refresh_token&refresh_token=i-HTq6d7Vm7YpjETqmPkg_U2gQwAX2lDvtNjsERSOuQ.sNCqWPhG6_sORmzFo341zN84ZPOcWs1n-CXOfyEIbjM&client_id=admin' https://<cluster-ip>/oauth2/token
+ 
+  Response:
+    {
+      "access_token":"92mHoMgVVF4vTXf283zh3I9bgLGt21TuTPkszYA_K2I.8U6ljim1MQEm4OGigKwzluPlODccQX1wKxfR5GS1Nm0", 
+      "expires_in":3599,
+      "refresh_token":"K_wlSay22TUzzuuG-fhRdSDRqinb7RpwKRKUHFHKvzo.rB2oDIP5KX461LBr9uWK5fKUnO9UQuAgibyCgE0_i70",
+      "scope":"offline",
+      "token_type":"bearer"
+    }
+```
