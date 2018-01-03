@@ -35,7 +35,7 @@ The client credentials grant allows a resource owner's username and password to 
 ```
 Example:
   Request:
-    curl -k --user admin:demo-password --data 'grant_type=password&username=testuser&password=password&scope=offline' https://<cluster-ip>/oauth2/token
+    curl -k --user client_id:client_secret --data 'grant_type=password&username=testuser&password=password&scope=offline' https://<cluster-ip>/oauth2/token
  
   Response:
     {
@@ -52,7 +52,7 @@ The grant allows a refresh token to be exchanged for a new access token and refr
 ```
 Example:
   Request:
-    curl -k --user admin:demo-password --data 'grant_type=refresh_token&refresh_token=i-HTq6d7Vm7YpjETqmPkg_U2gQwAX2lDvtNjsERSOuQ.sNCqWPhG6_sORmzFo341zN84ZPOcWs1n-CXOfyEIbjM&client_id=admin' https://<cluster-ip>/oauth2/token
+    curl -k --user client_id:client_secret --data 'grant_type=refresh_token&refresh_token=i-HTq6d7Vm7YpjETqmPkg_U2gQwAX2lDvtNjsERSOuQ.sNCqWPhG6_sORmzFo341zN84ZPOcWs1n-CXOfyEIbjM&client_id=admin' https://<cluster-ip>/oauth2/token
  
   Response:
     {
@@ -63,3 +63,15 @@ Example:
       "token_type":"bearer"
     }
 ```
+
+### 2. Revoke Endpoint
+Access and refresh tokens can be revoked using the revoke endpoint available at `/oauth2/revoke`. After a token has been revoked, it can no longer be used. Only **POST** requests will be accepted.
+```
+Example:
+  Request:
+    curl -k --user client_id:client_secret --data 'token=RCip0wpdJZBObpVPbdBKpLrWVchVacX2WkN0iO3lYds.mxsZWpxe92K6LF8bpUr6zZau-29VdsbSRG7raLYn9xo' https://192.168.34.195/oauth2/revoke
+
+  Response Status:
+    200 OK
+```
+
