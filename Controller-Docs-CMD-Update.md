@@ -31,7 +31,3 @@ The `update` command allows all parameters defined in the `deploy` command to be
 Once an application container has been updated, it may take up some time before the changes take effect. The changes will take the longest to take effect if the image is changed because it must be pulled from the remote Docker repository.
 
 Although the Services project does not support checking when the status of the rollout, this can be monitored using the Kubernetes `kubectl rollout status deployment <name>` command.
-
-## Design
-
-[The design of the update command can be found here.](./update-command-design.md)
