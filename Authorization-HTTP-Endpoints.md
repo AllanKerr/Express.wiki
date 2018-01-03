@@ -75,3 +75,14 @@ Example:
     200 OK
 ```
 
+### 3. Introspection Endpoint
+The introspection endpoint can be used to verify OAuth2 access or refresh tokens. Introspection is used to verify the bearer token when sending a request to a protected endpoint. This endpoint can be accessed at `/oauth2/introspection`. The bearer token must be in the authorization header rather than the request body.
+```
+Example:
+  Request:
+    curl -k -I -H "Authorization: Bearer Jz6aKD827dcMuRnUwu114xqnZd_oQm6i7LCGFjMpElg.DkPRG7_8vWUj2U_0a1Owh9Ld7NAYIq36OpV4qfyVSSw" https://192.168.34.195/oauth2/introspect
+  
+  Response Status:
+    200 OK
+```
+
