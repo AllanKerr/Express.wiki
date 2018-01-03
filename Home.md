@@ -6,6 +6,8 @@ One of the most common requirements for an API is to provide a mechanism for pro
 
 ### Documentation
 
+* **[Authorization and Identity Service Documentation](https://github.com/AllanKerr/Express/wiki/Authorization---Identity-Service-Documentation)**
+
 ### Design
 
 ## Express Controller
