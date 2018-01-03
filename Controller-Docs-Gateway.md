@@ -13,19 +13,17 @@ Deploys a new application container in the form of a [Docker Image](https://docs
 
 * **[Deploy Command Documentation](Controller-Docs-CMD-Deploy)**
 
-**[Deploy command documentation can be found here.](./deploy-command.md)**
-
 ### 2. List
 Lists the application containers deployed using the `deploy` operation. This can be used by developers to view the applications that have been deployed to the system.
 
-**[List command documentation can be found here.](./list-command.md)**
+* **[List Command Documentation](Controller-Docs-CMD-List)**
 
 ### 3. Update
 Updates a specified application container found using the `list` operation. This allows for developers to deploy new versions of their application containers with zero downtime.
 
-**[Update command documentation can be found here.](./update-command.md)**
+* **[Update Command Documentation](Controller-Docs-CMD-Update)**
 
 ### 4. Teardown
 Teardown a deployed application container found using the `list` operation. This is used by developers to remove application containers that were previously deployed.
 
-**[Teardown command documentation can be found here.](./teardown-command.md)**
+* **[Teardown Command Documentation](Controller-Docs-CMD-Teardown)**
