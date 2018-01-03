@@ -19,5 +19,10 @@ Only a single concrete implementation of the data store interface was designed. 
 #### Keyspace
 All Cassandra operations must be performed inside a [keyspace](https://docs.datastax.com/en/cql/3.1/cql/cql_reference/create_keyspace_r.html). Because of this, the CQL data store is designed to maintain a session within a keyspace rather than a reference to the cluster. When a new CQL data store is created, the specified keyspace is automatically created if it does not exist.
 
+#### Schema Creation
+Cassandra schema operations like creating new tables, keyspaces, or indexes often take longer than CRUD operations performed on data. To account for this, the CQL data store was designed to use a separate session for schema operations. When performing schema operations, a session with a longer timeout is created to ensure the operations are given sufficient time to complete.
+
+#### Creation
+Creating a new CQL data store requires connecting to the database's host. Because Cassandra instances take substantially longer to startup than a simple CRUD application, the Cassandra host may not be up when attempting to create a new data store. To account for this in the design, a retry constructor is used that polls the database on a consistent interval until the database connection can succeed. The design does not use exponential or linear backoff because the CRUD application must have access to the data store before it can be operational.
 
 
