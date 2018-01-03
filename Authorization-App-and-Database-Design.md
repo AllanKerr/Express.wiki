@@ -2,6 +2,9 @@
 The authorization and identity service is designed as a CRUD application. This design requires HTTP endpoints and a database for persistence. To facilitate this, a core package was developed to abstract over basic HTTP and database functionality.
 
 ## [App](https://github.com/AllanKerr/Express/blob/master/containers/authorization/app/core/app.go)
+
+![App UML](https://github.com/AllanKerr/Express/blob/master/docs/images/uml/app.png)
+
 The first major component of the design is the app which is used to create a new CRUD application. The app maintains references to the two items required for a CRUD application: an HTTP router and a data store.
 
 ### Router
