@@ -18,14 +18,14 @@ All commands are provided with the service configuration when they are executed.
 4. Return the result.
 
 ## Commands
-### 1. Host Command
+### 1. [Host Command](https://github.com/AllanKerr/Express/blob/master/containers/authorization/app/cmd/host.go)
 The host command is the only command that doesn't follow the standardized command model. This design decision was made because the host command is a special command designed to start the service. This command is designed to never return because it initializes the service and listens indefinitely for requests.
 
-### 2. Create Client
+### 2. [Create Client](https://github.com/AllanKerr/Express/blob/master/containers/authorization/app/cmd/client_create.go)
 This command is designed to follow the standardized command model by performing a simple create operation to create a new OAuth2 client.
 
-### 3. Add Client Scope
+### 3. [Add Client Scope](https://github.com/AllanKerr/Express/blob/master/containers/authorization/app/cmd/client_scope_add.go)
 This command is designed to follow the standardized command model by performing a simple update operation to add a new scope to an existing OAuth2 client.
 
-### 4. Add User Scope
+### 4. [Add User Scope](https://github.com/AllanKerr/Express/blob/master/containers/authorization/app/cmd/user_scope_add.go)
 This command is designed to follow the standardized command model by performing a simple update operation to add a new scope to an existing user client.
