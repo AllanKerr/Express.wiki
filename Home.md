@@ -17,4 +17,6 @@ The Express Controller provides the command line interface for developers to int
 
 ### Documentation
 
+* **[Express Controller Documentation](Controller-Docs-Gateway)**
+
 ### Design
