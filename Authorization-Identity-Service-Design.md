@@ -13,6 +13,6 @@ The command line interface has been designed to be the primary interface for dev
 ## Application and Database Functionality
 The authorization service is designed as a CRUD application. To provide a base to build the application on, the core functionality required for a CRUD application was designed separately from the authorization service. This core functionality includes adding, listening, and serving HTTP requests, connecting to databases and creating database schemas. This design allows for the core functionality to be re-used in other CRUD applications.
 
-* **[Application and Database Design](https://github.com/AllanKerr/Express/wiki/Authorization-Command-Line-Interface-Design)**
+* **[Application and Database Design](https://github.com/AllanKerr/Express/wiki/Authorization-App-and-Database-Design)**
 
 ## Authorization and Identity Interface
