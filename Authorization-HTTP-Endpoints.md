@@ -91,3 +91,23 @@ The identity endpoints provide endpoints for creating and signing in to user acc
 
 ### 1. Register
 The register endpoint is used to create new accounts. These accounts are given the `user` and `offline` scopes by default. Administrator accounts can be created by adding additional scopes to existing accounts using the [authorization command line interface](https://github.com/AllanKerr/Express/wiki/Authorization-Command-Line-Interface#3-user-add-scope).
+
+The GUI can be accessed at `/oauth2/register`:
+
+![Registration GUI](https://github.com/AllanKerr/Express/blob/master/docs/images/register.png)
+
+Direct requests can also be made using a **POST** request to `/oauth2/register`.
+```
+Example:
+  Request:
+    curl -k --data 'username=new_user&password=password&confirm-password=password' https://192.168.34.195/oauth2/register
+
+  Response:
+    {
+      "access_token":"QgNYAx6FJWZUsCDrbyt7r0nJyNRznwsp_xb_2DiwDzI.0MBV1O_g5EK7wO3EvD6DsNN-EpFA79NZmcv7RRAn75c",
+      "expires_in":3599,
+      "refresh_token":"po-ApChtJCkb1K7Arx3Pbdh2qTIpRcgi8K_rSUX9b3Q.l67f5rpLel68cgT_6heehhrRdOKucLnsyBsPRyuht8Q",
+      "scope":"offline",
+      "token_type":"bearer"
+    }
+```
