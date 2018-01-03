@@ -1,0 +1,7 @@
+# Command Line Interface Design
+
+The command line interface is designed to be the entry point into the authorization / identity service.
+
+## Configuration
+
+Because the service may be started with many different commands, the command line interface has been designed to also initialize the service's configuration. This design decision allows for the configuration to be initialized and provided to the command that is executed.
