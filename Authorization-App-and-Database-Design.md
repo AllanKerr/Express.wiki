@@ -2,7 +2,18 @@
 The authorization and identity service is designed as a CRUD application. This design requires HTTP endpoints and a database for persistence. To facilitate this, a core package was developed to abstract over basic HTTP and database functionality.
 
 ## [App](https://github.com/AllanKerr/Express/blob/master/containers/authorization/app/core/app.go)
-The first major component of the design is the app which is used to create a new CRUD application. The app is designed to prov
+The first major component of the design is the app which is used to create a new CRUD application. The app maintains references to the two items required for a CRUD application: an HTTP router and a data store.
+
+### Router
+[Gorilla Mux](https://github.com/gorilla/mux) is used as the underlying HTTP router. To reduce coupling, the router is not designed to be directly accessible. Operations are offered to interact with the router:
+* **AddEndpoint.** Adds a new HTTP path for the router to listen on.
+* **Start.** Starts listening for requests on the HTTP endpoints and serving responses.
+
+### Data Store
+The design of the app does not include creating a data store. Instead, the data store is passed in as a dependency to increase testability and provide support for different underlying databases.
+
+### Readiness
+Initializing a CRUD application may take a long time due to waiting for the data store to start, connecting to the data store and creating the data store schema. This was accounted for by adding an HTTP readiness endpoint. The application is automatically configured to respond at `/monitor/readiness` when finished starting. This design allows for external services to probe the application to detect when the application is ready for handling requests.
 
 ## [Data Store](https://github.com/AllanKerr/Express/blob/master/containers/authorization/app/core/datastore.go)
 
