@@ -6,7 +6,7 @@ One of the most common requirements for an API is to provide a mechanism for pro
 
 ### Documentation
 
-* **[Authorization and Identity Service Documentation](Authorization-Docs-Service.md)**
+* **[Authorization and Identity Service Documentation](Authorization-Docs-Service)**
 
 ### Design
 
