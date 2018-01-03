@@ -6,9 +6,11 @@ One of the most common requirements for an API is to provide a mechanism for pro
 
 ### Documentation
 
-* **[Authorization and Identity Service Documentation](Authorization-Docs-Service)**
+* **[Authorization / Identity Service Documentation](Authorization-Docs-Service)**
 
 ### Design
+
+* **[Authorization / Identity Service Design](Authorization-Design-Service)**
 
 ## Express Controller
 The Express Controller provides the command line interface for developers to interact with the Express project. Developers can use this program to deploy, update, list and teardown their APIs. The Express Controller handles all configuration and is responsible for automatically setting up autoscaling, load balancing, exposing endpoints, and protecting endpoints.
