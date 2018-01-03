@@ -86,7 +86,7 @@ Example:
     200 OK
 ```
 
-## OAuth2
+## Identity
 The identity endpoints provide endpoints for creating and signing in to user accounts. These endpoints provide both an HTML GUI and HTTP POST endpoints.
 
 ### 1. Register
@@ -107,6 +107,29 @@ Example:
       "access_token":"QgNYAx6FJWZUsCDrbyt7r0nJyNRznwsp_xb_2DiwDzI.0MBV1O_g5EK7wO3EvD6DsNN-EpFA79NZmcv7RRAn75c",
       "expires_in":3599,
       "refresh_token":"po-ApChtJCkb1K7Arx3Pbdh2qTIpRcgi8K_rSUX9b3Q.l67f5rpLel68cgT_6heehhrRdOKucLnsyBsPRyuht8Q",
+      "scope":"offline",
+      "token_type":"bearer"
+    }
+```
+
+### 2. Login
+The login endpoint is used to log in to existing accounts. The `user` and `offline` scopes are requested by default upon login.
+
+The GUI can be accessed at `/oauth2/login`:
+
+![Registration GUI](https://github.com/AllanKerr/Express/blob/master/docs/images/login.png)
+
+Direct requests can also be made using a **POST** request to `/oauth2/login`.
+```
+Example:
+  Request:
+    curl -k --data 'username=new_user&password=password' https://192.168.34.195/oauth2/login
+
+  Response:
+    {
+      "access_token":"PlczPBEhKmMwfAy91694dQDkqkmjojAJ-2LHPVPk3X0.goOtg10442D3wAJx0neSPj6g1zBQQNEQ2bAEhF2gwn0",
+      "expires_in":3599,
+      "refresh_token":"IYKzQu_9qb3dDyXzzcievUSG0VlUF19SPcdvzceSwyE.3pjVjSHJX9o2jrnJaWjENXv-eJl9O6gpZrEa_zyntME",
       "scope":"offline",
       "token_type":"bearer"
     }
