@@ -1,5 +1,7 @@
 # Command Line Interface Design
 
+![Commands UML](https://github.com/AllanKerr/Express/blob/master/docs/images/uml/commands.png)
+
 The command line interface is designed to be the entry point into the authorization / identity service.
 
 ## Configuration
