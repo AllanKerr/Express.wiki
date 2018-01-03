@@ -1,4 +1,4 @@
-# App and Database Design
+# Application and Database Design
 The authorization and identity service is designed as a CRUD application. This design requires HTTP endpoints and a database for persistence. To facilitate this, a core package was developed to abstract over basic HTTP and database functionality.
 
 ## [App](https://github.com/AllanKerr/Express/blob/master/containers/authorization/app/core/app.go)
