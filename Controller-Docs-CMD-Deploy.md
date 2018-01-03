@@ -32,7 +32,3 @@ The `deploy` operation was designed to accept the minimum number of parameters r
 Once an application container has been deployed, it can be accessed on any of the endpoints specified in the endpoints configuration file. If the path `/testpath` is declared in the endpoints configuration specification then the application container can be accessed from `https://cluster-ip/name/testpath`.
 
 When a request is passed to the application container, the path is rewritten to remove the deploy name. A request to `https://cluster-ip/name/testpath` will be received on `/testpath` on the application container.
-
-## Design
-
-[The design of the deploy command can be found here.](./deploy-command-design.md)
