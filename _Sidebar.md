@@ -23,3 +23,4 @@
     * **[List](Controller-Design-CMD-List)**
     * **[Update](Controller-Design-CMD-Update)**
     * **[Teardown](Controller-Design-CMD-Teardown)**
+* **[Endpoints Configuration Parsing](Controller-Design-Endpoints)**
