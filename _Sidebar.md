@@ -9,7 +9,7 @@
 * **[Application Core](Authorization-Design-Core)**
 * **[Authorization and Identity](Temp)**
 ### Express Controller
-#### [Documentation](Controller-Docs-Gateway)
+#### [Commands](Controller-Docs-Gateway)
 * **[Deploy](Controller-Docs-CMD-Deploy)**
 * **[List](Controller-Docs-CMD-List)**
 * **[Update](Controller-Docs-CMD-Update)**
