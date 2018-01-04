@@ -1,9 +1,9 @@
 # Express
 ## Authorization / Identity Service
 ### Documentation
-[Home](Authorization-Docs-Service)
-* **[Command Line Interface](Authorization-Docs-CLI)**
-* **[HTTP Interface](Authorization-Docs-HTTP)**
+* **[Home](Authorization-Docs-Service)**
+    * **[Command Line Interface](Authorization-Docs-CLI)**
+    * **[HTTP Interface](Authorization-Docs-HTTP)**
 ### Design
 * **[Command Line Interface](Authorization-Design-CLI)**
 * **[Application Core](Authorization-Design-Core)**
