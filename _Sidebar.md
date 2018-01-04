@@ -10,10 +10,13 @@
 * **[Authorization and Identity](Temp)**
 ### Express Controller
 #### [Documentation](Controller-Docs-Gateway)
-* **[Deploy](Controller-Docs-CMD-Deploy)**
-* **[List](Controller-Docs-CMD-List)**
-* **[Update](Controller-Docs-CMD-Update)**
-* **[Teardown](Controller-Docs-CMD-Teardown)**
+* **Commands**
+    * **[Deploy](Controller-Docs-CMD-Deploy)**
+    * **[List](Controller-Docs-CMD-List)**
+    * **[Update](Controller-Docs-CMD-Update)**
+    * **[Teardown](Controller-Docs-CMD-Teardown)**
+* **[Endpoints Configuration](https://github.com/AllanKerr/Express/wiki/Controller-Docs-Endpoints)**
+
 #### [Design](Controller-Design-Gateway)
 * **[Deploy](Controller-Design-CMD-Deploy)**
 * **[List](Controller-Design-CMD-List)**
