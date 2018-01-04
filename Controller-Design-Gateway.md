@@ -1,4 +1,4 @@
-## Express Controller
+## Express Controller Design
 
 The Express controller provides the command line interface for developers to deploy, update and tear down their application containers. This controller is responsible for automatically reconfiguring the Express system giving developers the ability to rapidly deploy and update applications without the need to create or maintain configuration files.
 
@@ -12,7 +12,7 @@ When developers deploy application containers using the Express controller, four
 3. ***Service.*** A [Kubernetes Service](https://kubernetes.io/docs/concepts/services-networking/service/) is created to reference and provide access to the instances managed by the deployment. This exposes the IP addresses of the instances to allow for load balancing and routing.
 4. ***Ingress Configurations.*** A set of [Kubernetes Ingresses](https://kubernetes.io/docs/concepts/services-networking/ingress/) are created to expose the service to the public. An ingress configuration is created for each set of endpoint access scopes. A default configuration that routes directly to the service is created for unprotected endpoints while configurations that route to the authorization service's introspection endpoint are created for protected endpoints. These Ingress configurations are applied to the [NGINX Ingress controller](https://github.com/kubernetes/ingress-nginx) that handles all routing.
 
-
+## Commands
 The automatic configuration of these four components is handled through four operations that developers can perform on the gateway controller.
 
 ### 1. Deploy
