@@ -19,9 +19,9 @@ authorization:
 ## Command Line Interface
 The authorization and identity service provides a command line interface for operations that only administrators can perform. This includes creating new OAuth2 clients, adding scopes to OAuth2 clients and adding scopes to user profiles.
 
-* **[Command Line Interface Documentation](Authorization-Docs-CLI)**
+* **[Documentation](Authorization-Docs-CLI)**
 
-## HTTP Endpoints
+## HTTP Interface
 The authorization and identity service provides an HTTP interface for obtaining, revoking and verifying access tokens and creating and signing in to user accounts. These endpoints are exposed to the public and accessible at `/oauth2/*`.
 
-* **[HTTP Endpoints Documentation](Authorization-Docs-HTTP)**
+* **[Documentation](Authorization-Docs-HTTP)**
