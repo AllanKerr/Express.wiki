@@ -2,7 +2,7 @@
 ## Authorization / Identity Service
 ### Documentation
 * **[Home](Authorization-Docs-Service)**
-    * **[Configuration](Authorization-Docs-Service#configuration)**
+    * **[Configuration](Authorization-Docs-Configuration)**
     * **[Command Line Interface](Authorization-Docs-CLI)**
     * **[HTTP Interface](Authorization-Docs-HTTP)**
 ### Design
