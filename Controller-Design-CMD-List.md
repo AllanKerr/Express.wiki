@@ -14,7 +14,7 @@ interface Application {
 
 ## [Kube Client](https://github.com/AllanKerr/Services/blob/master/gateway-controller/gateway-controller/kube/client.go)
 
-The `Kube Client` acts as a wrapper around the `client-go` Kubernetes client. `ListApplications` was added to give the client the ability to provide a list of all deployed application containers.
+The `Kube Client` acts as a wrapper around the [client-go](https://github.com/kubernetes/client-go) Kubernetes client. `ListApplications` was added to give the client the ability to provide a list of all deployed application containers.
 
 ### List Applications
 
