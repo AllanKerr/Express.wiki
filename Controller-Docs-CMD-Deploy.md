@@ -25,7 +25,7 @@ The `deploy` operation was designed to accept the minimum number of parameters r
 3. ***Port.*** The port of the application that the Docker container uses may be specified. All traffic to the deployed application will be sent through this port. If not port is provided, it will default to port 80.
 4. ***Minimum Replicas.*** The minimum number of instances of the application container to deploy. This is enforced by the autoscaler to ensure that the number of available instances never drops below this number regardless of CPU utilization.
 5. ***Maximum Replicas.*** The maximum number of instances of the application container to deploy. This is enforced by the autoscaler to ensure that the number of available instances never exceeds this number regardless of CPU utilization.
-6. ***Endpoints Configuration.*** To expose the application to the public through the gateway, an endpoints configuration `.yaml` file must be provided. This allows the developer to specify a set of paths to be exposed along with the a set of scopes on a per-path basis that the Oauth2 access token must possess to access the endpoint. [The design of the endpoints configuration specification is detailed here.](Controller-Docs-Endpoints)
+6. ***Endpoints Configuration.*** To expose the application to the public through the gateway, an endpoints configuration `.yaml` file must be provided. This allows the developer to specify a set of paths to be exposed along with the a set of scopes on a per-path basis that the Oauth2 access token must possess to access the endpoint. [The endpoints configuration file specification is detailed here.](Controller-Docs-Endpoints)
 
 ## Access
 
