@@ -51,4 +51,4 @@ Updates a specified application container found using the `list` operation. This
 ### 4. Teardown
 Teardown a deployed application container found using the `list` operation. This is used by developers to remove application containers that were previously deployed.
 
-**[The teardown design can be found here.](./teardown-command-design.md)**
+* **[Teardown Command Design](Controller-Design-CMD-Teardown)**
