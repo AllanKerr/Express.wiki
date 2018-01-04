@@ -14,6 +14,6 @@ The `services` executable offers four commands for automatically configuring the
 1. **[Teardown](Controller-Docs-CMD-Teardown)**
 
 ## Configuration
-No configuration is required to deploy an application container using the Express project. However, to expose endpoints an endpoints configuration file must be provided. The file format and specification can be found below:
+To expose endpoints an endpoints configuration file must be provided to the `deploy` and/or `update` commands. The file format and specification for the endpoints configuration file can be found below:
 
 * **[Endpoints Configuration](Controller-Docs-Endpoints)**
