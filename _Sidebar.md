@@ -18,7 +18,8 @@
 * **[Endpoints Configuration](https://github.com/AllanKerr/Express/wiki/Controller-Docs-Endpoints)**
 
 #### [Design](Controller-Design-Gateway)
-* **[Deploy](Controller-Design-CMD-Deploy)**
-* **[List](Controller-Design-CMD-List)**
-* **[Update](Controller-Design-CMD-Update)**
-* **[Teardown](Controller-Design-CMD-Teardown)**
+* **Commands**
+    * **[Deploy](Controller-Design-CMD-Deploy)**
+    * **[List](Controller-Design-CMD-List)**
+    * **[Update](Controller-Design-CMD-Update)**
+    * **[Teardown](Controller-Design-CMD-Teardown)**
