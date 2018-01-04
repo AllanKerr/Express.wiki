@@ -5,6 +5,7 @@
 * **[HTTP Interface](Authorization-Docs-HTTP)**
 ### Design
 * **[Command Line Interface](Authorization-Design-CLI)**
+* **[Application Core Design](Authorization-Design-Core)**
 ## Express Controller
 ### Documentation
 ### Design
