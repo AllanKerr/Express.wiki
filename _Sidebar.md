@@ -10,4 +10,8 @@
 * **[Authorization and Identity](Temp)**
 ### Express Controller
 #### [Documentation](Controller-Docs-Gateway)
+* **[Deploy](Controller-Docs-CMD-Deploy)**
+* **[List](Controller-Docs-CMD-List)**
+* **[Update](Controller-Docs-CMD-Update)**
+* **[Teardown](Controller-Docs-CMD-Teardown)**
 #### Design
