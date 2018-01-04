@@ -7,7 +7,7 @@ The design of the `deploy` command is explicitly designed to support the `list` 
 The `Kube Client` acts as a wrapper around the `client-go` Kubernetes client. `ListApplications` was added to give the client the ability to provide a list of all deployed application containers.
 
 ### [Application](https://github.com/AllanKerr/Services/blob/master/gateway-controller/gateway-controller/kube/application.go)
-To abstract over the various components associated with a deployed application container, an `application` interface was created. An implementor of this interface provides all information required to identify a deployed application container.
+To abstract over the Kubernetes components associated with a deployed application container, an `Application` interface was created. This interface provides all information required to identify a deployed application container.
 ```
 interface Application {
     GetName() string
