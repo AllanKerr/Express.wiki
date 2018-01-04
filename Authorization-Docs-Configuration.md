@@ -13,3 +13,6 @@ authorization:
     client_id: admin
     client_secret: demo-password
 ```
+
+## Default Client
+The default client specified in the configuration is **not automatically created** by the authorization service. The developer is responsible for creating this client using the [`client create`](Authorization-Docs-CLI#1-create-client) command.
