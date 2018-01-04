@@ -3,5 +3,5 @@
 ### Documentation
 ### Design
 * **[Command Line Interface](Authorization-Docs-CLI)**
-* **[HTTP Endpoints](Authorization-Docs-HTTP)**
+* **[HTTP Interface](Authorization-Docs-HTTP)**
 ## Express Controller
