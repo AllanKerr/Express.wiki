@@ -20,5 +20,5 @@ Four physical or virtual machines with identical hardware specifications are req
 3. 2 Azure vCore
 4. 2 Hyperthread on a bare-metal Intel processor with Hyperthreading
 ### 11.2 Software Needs
-A Kubernetes cluster must be deployed on the machines.
+A Kubernetes cluster must be deployed on the machines. [Documentation on setting up a Kubernetes cluster can be found here](https://kubernetes.io/docs/setup/pick-right-solution/).
 
