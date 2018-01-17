@@ -38,4 +38,4 @@ The single test machine must meet the following software requirements.
 
 For executing the tests, Kubernetes Engine on the Google Cloud Platform was utilized. The node pool was setup in the `us-central1-a` zone with autoscaling disabled. Four Compute Engine VM instances with 2 vCPU cores and 4 GB of memory were utilized. The cluster was setup to use Kubernetes v1.8.5.
 
-To execute the tests on the Kubernetes cluster, a Mid 2014 13-inch MacBook Pro running macOS Sierra Version 10.12.6 with 16 GB of memory and a 3 GHz Intel Core i7 processor was utilized. The tests were performed using the University of Saskatchewan's wireless network.
+To execute the tests on the Kubernetes cluster, a Mid 2014 13-inch MacBook Pro running macOS Sierra Version 10.12.6 with 16 GB of memory and a 3 GHz Intel Core i7 processor was utilized. The University of Saskatchewan's wireless network was used when performing the tests.
