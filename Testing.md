@@ -36,4 +36,4 @@ The single test machine must meet the following software requirements.
 
 ### 11.3 Description of Actual Testing Environment
 
-For executing the tests, Kubernetes Engine on the Google Cloud Platform was utilized. Four Compute Engine VM instances with 2 GCP Cores and 4 GB of RAM were used. The cluster was setup to use Kubernetes v1.8.5. in the us-central1-a zone.
+For executing the tests, Kubernetes Engine on the Google Cloud Platform was utilized. Four Compute Engine VM instances with 2 vCPUs cores and 4 GB of RAM were used. The cluster was setup to use Kubernetes v1.8.5. in the us-central1-a zone.
