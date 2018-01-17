@@ -14,11 +14,18 @@ This test plan was created to evaluate the ability
  
 ## 11. Environmental Needs
 ### 11.1 Hardware Needs
-Four physical or virtual machines with identical hardware specifications are required. Each machine must have a minimum of 2 GB of RAM and the following minimum CPU requirements.
+Four physical or virtual machines with identical hardware specifications are required to run the Kubernetes cluster. Each machine must have a minimum of 2 GB of RAM and the following minimum CPU requirements.
 1. 2 AWS vCPU
 2. 2 GCP Core
 3. 2 Azure vCore
 4. 2 Hyperthread on a bare-metal Intel processor with Hyperthreading
+
+A single physical or virtual machine is required to run the tests and interface with the Kubernetes cluster. It is recommended that the machine's CPU is at minimum an Intel Core i5-3330 or equivalent.
+
 ### 11.2 Software Needs
+The four machines must meet the following software requirements.
+1. Kubernetes cluster
+2. Helm
+A local machine is required to
 A Kubernetes cluster must be deployed on the machines. [Documentation on setting up a Kubernetes cluster can be found here](https://kubernetes.io/docs/setup/pick-right-solution/).
 
