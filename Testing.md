@@ -15,7 +15,7 @@ This test plan was created to evaluate the ability
 ### 10.1 Preparation
 The preparation assumes that the environmental needs in section 11 have been met.
 
-The first step 
+The preparation for the tests will be performed on the single test machine running `kubectl` and the Helm client.
 
 ## 11. Environmental Needs
 ### 11.1 Hardware Needs
