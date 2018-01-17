@@ -12,7 +12,8 @@ This test plan was created to evaluate the ability
 ## 6. Approach
 
 ## 10. Testing Tasks
-### 10.1
+### 10.1 Preparation
+The preparation assumes that the environmental needs in section 11 have been met.
 
 ## 11. Environmental Needs
 ### 11.1 Hardware Needs
