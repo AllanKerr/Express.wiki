@@ -17,20 +17,26 @@ The testing tasks are to performed four times. First on a Kubernetes cluster con
 ### 10.1 Preparation
 All preparation will be performed from the single test machine. The preparation assumes that the environmental needs in section 11 have been met. It is also required that the [express-controller executable and Express v1.0.0-alpha.1 archive have been downloaded](TODO) to the single test machine from the Releases section of the Express Github repository.
 
+#### Cluster Starting State
 The Kubernetes cluster must be in a consistent state when starting the tasks. This can be accomplished by performing the following tasks. These tasks are only necessary if the testing tasks have already been performed on the cluster.
-1. **Remove the previously deployed application using the gateway-controller executable.**
-    * `./gateway-controller teardown testapi`
-1. **Remove the Express environment using Helm.**
-    * `helm delete terrifying-bronco`
-1. **Remove all persistent volume claims.**
-    * `kubectl delete pvc terrifying-bronco-database-0`
-1. **Remove all persistent volumes.**
-    * `kubectl delete pv terrifying-bronco-database-0`
-1. **Wait until `No resources found.` is shown when listing pods.**
-    * `kubectl get pods`
+
+1. Remove the previously deployed application using `express-controller teardown testapi`.
+1. Remove the Express environment from the cluster using `helm delete terrifying-bronco`.
+1. Remove all persistent volume claims using `kubectl delete pvc terrifying-bronco-database-0`.
+1. Remove all persistent volumes using `kubectl delete pv terrifying-bronco-database-0`.
+1. Wait until `No resources found.` is shown when using `kubectl get pods`.
+
+#### Cluster Preparation
+The Kubernetes cluster must be prepared for running the testing tasks. This can be done by performing the following tasks.
+1. Navigate to the root directory of the Express v1.0.0-alpha.1 download in `bash`.
+1. Add the Express environment to the cluster using `helm install --replace --name terrifying-bronco ./express/`.
+1. Wait until all pods are ready when using `kubectl get pods`.
+1. Deploy the test  CRUD API using `express-controller deploy testapi allankerr/api --port 8080 --max X --endpoint-config ./containers/api/endpoints.yaml`. The parameter `max` must be changed to the number of nodes in the cluster. 
+1. Wait until all pods are ready when using `kubectl get pods`.
+1. Create a new `admin` OAuth2 client for the authorization service using `./bin/authorization-cli.sh client create admin demo-password`.
+1. Add the `user` scope to the `admin` OAuth2 client using `./bin/authorization-cli.sh scope add admin user`.
 
 
-To prepare, the single test machine will be configured. First, Express v1.0.0-alpha.1 must be downloaded from the Releases section on Github. Once the project has been downloaded it must be unzipped. Using Bash, navigate to the root project directory. 
 
 
 ## 11. Environmental Needs
