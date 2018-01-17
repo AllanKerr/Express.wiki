@@ -20,12 +20,10 @@ Four physical or virtual machines with identical hardware specifications are req
 3. 2 Azure vCore
 4. 2 Hyperthread on a bare-metal Intel processor with Hyperthreading
 
-A single physical or virtual machine is required to run the tests and interface with the Kubernetes cluster. It is recommended that the machine's CPU is at minimum an Intel Core i5-3330 or equivalent.
+A single physical or virtual test machine is required to run the tests and interface with the Kubernetes cluster. It is recommended that the machine's CPU is at minimum an Intel Core i5-3330 or equivalent.
 
 ### 11.2 Software Needs
 The four machines must meet the following software requirements.
-1. Kubernetes cluster
-2. Helm
-A local machine is required to
-A Kubernetes cluster must be deployed on the machines. [Documentation on setting up a Kubernetes cluster can be found here](https://kubernetes.io/docs/setup/pick-right-solution/).
+1. **Kubernetes cluster.** A Kubernetes cluster must be deployed on the machines. [Documentation on setting up a Kubernetes cluster can be found here](https://kubernetes.io/docs/setup/pick-right-solution/).
+2. Helm must be initialized on the Kubernetes cluster using `helm init` after installing [Helm](https://github.com/kubernetes/helm) on the single test machine.
 
