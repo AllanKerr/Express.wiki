@@ -19,3 +19,6 @@ Four physical or virtual machines with identical hardware specifications are req
 2. 2 GCP Core
 3. 2 Azure vCore
 4. 2 Hyperthread on a bare-metal Intel processor with Hyperthreading
+### 11.2 Software Needs
+A Kubernetes cluster must be deployed on the machines.
+
