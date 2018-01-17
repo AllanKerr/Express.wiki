@@ -12,11 +12,13 @@ This test plan was created to evaluate the ability
 ## 6. Approach
 
 ## 10. Testing Tasks
+The tasks are to performed four times. First they are to be performed on a Kubernetes cluster consisting of a single physical or virtual machine. The tasks must then be repeated on the same cluster after with the addition of another machine. This process will be performed until the testing tasks have been completed on clusters consisting of one, two, three and four machines.
+
 ### 10.1 Preparation
 The preparation assumes that the environmental needs in section 11 have been met.
 
-To prepare, the 
-To prepare for the tests,  will be performed on the single test machine running `kubectl` and the Helm client. First, Express v1.10.0-alpha.1 must be downloaded from the Github release.
+To prepare, the single test machine will be configured. First, Express v1.0.0-alpha.1 must be downloaded from the Releases section on Github. Once the project has been downloaded it must be unzipped. Using Bash, navigate to the root project directory. 
+
 
 ## 11. Environmental Needs
 ### 11.1 Hardware Needs
@@ -39,6 +41,7 @@ The single test machine must meet the following software requirements.
 1. **kubectl.** `kubectl` must be installed to interface with the Kubernetes cluster. [Documentation on setting up kubectl can be found here.](https://kubernetes.io/docs/tasks/tools/install-kubectl/) The `kubectl config` must be configured to access the deployed Kubernetes cluster.
 2. **Helm.** The Helm client must be installed. [Documentation on setting up the Helm client can be found here.](https://docs.helm.sh/using_helm/#installing-helm)
 3. **Python 3.0.**
+4. **Bash.**
 
 ### 11.3 Description of Actual Testing Environment
 
