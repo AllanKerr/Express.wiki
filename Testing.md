@@ -25,7 +25,7 @@ A single physical or virtual test machine is required to run the tests and inter
 ### 11.2 Software Needs
 The four machines must meet the following software requirements.
 1. **Kubernetes cluster.** A Kubernetes cluster must be deployed on the machines. [Documentation on setting up a Kubernetes cluster can be found here.](https://kubernetes.io/docs/setup/pick-right-solution/)
-2. **Helm.** The [Helm server](https://github.com/kubernetes/helm) must be initialized on the Kubernetes cluster using `helm init` after installing the Helm client and kubectl on the single test machine.
+2. **Helm.** The [Helm server](https://github.com/kubernetes/helm) must be initialized on the Kubernetes cluster using the `helm init` command after installing the Helm client and kubectl on the single test machine.
 
 The single test machine must meet the following software requirements.
 1. **kubectl.** kubectl must be installed to interface with the Kubernetes cluster. [Documentation on setting up kubectl can be found here.](https://kubernetes.io/docs/tasks/tools/install-kubectl/)
