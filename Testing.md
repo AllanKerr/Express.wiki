@@ -12,10 +12,14 @@ This test plan was created to evaluate the ability
 ## 6. Approach
 
 ## 10. Testing Tasks
-The tasks are to performed four times. First they are to be performed on a Kubernetes cluster consisting of a single physical or virtual machine. The tasks must then be repeated on the same cluster after with the addition of another machine. This process will be performed until the testing tasks have been completed on clusters consisting of one, two, three and four machines.
+The testing tasks are to performed four times. First on a Kubernetes cluster consisting of a single physical or virtual machine. The tasks must then be repeated on the same cluster after the addition of another machine. This process will be performed until the testing tasks have been completed on clusters consisting of one, two, three and four machines.
 
 ### 10.1 Preparation
-The preparation assumes that the environmental needs in section 11 have been met.
+The preparation assumes that the environmental needs in section 11 have been met. It is also required that the `express-controller` executable and Express v1.0.0-alpha.1 archive have been downloaded from the Releases section of the Express Github repository.
+
+All preparation will be performed from single test machine. The Kubernetes cluster must be in a consistent state when starting the tasks which can be accomplished by performing the following tasks.
+1. Remove the previously deployed application if the testing tasks have already been performed on a cluster with fewer machines. This can be done using the 
+1. f
 
 To prepare, the single test machine will be configured. First, Express v1.0.0-alpha.1 must be downloaded from the Releases section on Github. Once the project has been downloaded it must be unzipped. Using Bash, navigate to the root project directory. 
 
@@ -24,9 +28,9 @@ To prepare, the single test machine will be configured. First, Express v1.0.0-al
 ### 11.1 Hardware Needs
 Four physical or virtual machines with identical hardware specifications are required to run the Kubernetes cluster. Each machine must have a minimum of 2 GB of memory and the following minimum CPU requirements.
 1. 2 AWS vCPU
-2. 2 GCP Core
-3. 2 Azure vCore
-4. 2 Hyperthread on a bare-metal Intel processor with Hyperthreading
+1. 2 GCP Core
+1. 2 Azure vCore
+1. 2 Hyperthread on a bare-metal Intel processor with Hyperthreading
 
 A single physical or virtual test machine is required to run the tests and interface with the Kubernetes cluster. It is recommended that the machine's CPU is at minimum an Intel Core i5-3330 or equivalent.
 
@@ -35,13 +39,13 @@ The test machine must be able to communicate with the four physical machines ove
 ### 11.2 Software Needs
 The four machines must meet the following software requirements.
 1. **Kubernetes cluster.** A Kubernetes cluster running version 1.8.5 must be deployed on the machines. [Documentation on setting up a Kubernetes cluster can be found here.](https://kubernetes.io/docs/setup/pick-right-solution/)
-2. **Helm.** The [Helm server](https://github.com/kubernetes/helm) must be initialized on the Kubernetes cluster using the `helm init` command after installing the Helm client and `kubectl` on the single test machine.
+1. **Helm.** The [Helm server](https://github.com/kubernetes/helm) must be initialized on the Kubernetes cluster using the `helm init` command after installing the Helm client and `kubectl` on the single test machine.
 
 The single test machine must meet the following software requirements.
 1. **kubectl.** `kubectl` must be installed to interface with the Kubernetes cluster. [Documentation on setting up kubectl can be found here.](https://kubernetes.io/docs/tasks/tools/install-kubectl/) The `kubectl config` must be configured to access the deployed Kubernetes cluster.
-2. **Helm.** The Helm client must be installed. [Documentation on setting up the Helm client can be found here.](https://docs.helm.sh/using_helm/#installing-helm)
-3. **Python 3.0.**
-4. **Bash.**
+1. **Helm.** The Helm client must be installed. [Documentation on setting up the Helm client can be found here.](https://docs.helm.sh/using_helm/#installing-helm)
+1. **Python 3.0.**
+1. **Bash.**
 
 ### 11.3 Description of Actual Testing Environment
 
