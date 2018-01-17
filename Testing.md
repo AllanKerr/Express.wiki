@@ -17,7 +17,7 @@ The testing tasks are to performed four times. First on a Kubernetes cluster con
 ### 10.1 Preparation
 All preparation will be performed from the single test machine. The preparation assumes that the environmental needs in section 11 have been met. It is also required that the [express-controller executable and Express v1.0.0-alpha.1 archive have been downloaded](TODO) to the single test machine from the Releases section of the Express Github repository.
 
-#### Starting State
+#### Cluster Resetting
 The Kubernetes cluster must be in a consistent state when starting the tasks. This can be accomplished by performing the following tasks. These tasks are only necessary if the testing tasks have already been performed on the cluster.
 
 1. Remove the previously deployed application using `express-controller teardown testapi`.
@@ -26,7 +26,7 @@ The Kubernetes cluster must be in a consistent state when starting the tasks. Th
 1. Remove all persistent volumes using `kubectl delete pv terrifying-bronco-database-0`.
 1. Wait until `No resources found.` is shown when using `kubectl get pods`.
 
-#### Setup
+#### Cluster Setup
 The Kubernetes cluster must be prepared for running the testing tasks. This can be done by performing the following tasks.
 1. Navigate to the root directory of the Express v1.0.0-alpha.1 download in `bash`.
 1. Add the Express environment to the cluster using `helm install --replace --name terrifying-bronco ./express/`.
@@ -35,6 +35,7 @@ The Kubernetes cluster must be prepared for running the testing tasks. This can 
 1. Wait until all pods are ready when using `kubectl get pods`.
 1. Create a new `admin` OAuth2 client for the authorization service using `./bin/authorization-cli.sh client create admin demo-password`.
 1. Add the `user` scope to the `admin` OAuth2 client using `./bin/authorization-cli.sh scope add admin user`.
+1. Wait until the cluster is stable by ensuring the horizontal pod autoscalers do not have `<unknown>` targets using `kubectl get hpa`.
 
 
 
