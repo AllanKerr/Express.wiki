@@ -29,3 +29,4 @@ The four machines must meet the following software requirements.
 
 The single test machine must meet the following software requirements.
 1. **kubectl.** kubectl must be installed to interface with the Kubernetes cluster. [Documentation on setting up kubectl can be found here.](https://kubernetes.io/docs/tasks/tools/install-kubectl/)
+2. **Helm.** The Helm client must be installed. [Documentation on setting up the Helm client can be found here.](https://docs.helm.sh/using_helm/#installing-helm)
