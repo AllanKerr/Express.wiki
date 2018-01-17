@@ -14,7 +14,7 @@ This test plan was created to evaluate the ability
  
 ## 11. Environmental Needs
 ### 11.1 Hardware Needs
-Four physical or virtual machines with identical hardware specifications are required to run the Kubernetes cluster. Each machine must have a minimum of 2 GB of RAM and the following minimum CPU requirements.
+Four physical or virtual machines with identical hardware specifications are required to run the Kubernetes cluster. Each machine must have a minimum of 2 GB of memory and the following minimum CPU requirements.
 1. 2 AWS vCPU
 2. 2 GCP Core
 3. 2 Azure vCore
@@ -36,6 +36,6 @@ The single test machine must meet the following software requirements.
 
 ### 11.3 Description of Actual Testing Environment
 
-For executing the tests, Kubernetes Engine on the Google Cloud Platform was utilized. The node pool was setup in the `us-central1-a` zone with autoscaling disabled. Four Compute Engine VM instances with 2 vCPUs cores and 4 GB of memory were utilized. The cluster was setup to use Kubernetes v1.8.5.
+For executing the tests, Kubernetes Engine on the Google Cloud Platform was utilized. The node pool was setup in the `us-central1-a` zone with autoscaling disabled. Four Compute Engine VM instances with 2 vCPU cores and 4 GB of memory were utilized. The cluster was setup to use Kubernetes v1.8.5.
 
 To execute the tests on the Kubernetes cluster, a Mid 2014 13-inch MacBook Pro running macOS Sierra Version 10.12.6 with 16 GB of memory and a 3 GHz i7 processor was utilized.
