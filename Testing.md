@@ -36,4 +36,6 @@ The single test machine must meet the following software requirements.
 
 ### 11.3 Description of Actual Testing Environment
 
-For executing the tests, Kubernetes Engine on the Google Cloud Platform was utilized. The node pool utilized four Compute Engine VM instances with 2 vCPUs cores and 4 GB of RAM and autoscaling disabled. The cluster was setup to use Kubernetes v1.8.5. in the `us-central1-a` zone.
+For executing the tests, Kubernetes Engine on the Google Cloud Platform was utilized. The node pool utilized four Compute Engine VM instances with 2 vCPUs cores and 4 GB of memory and autoscaling disabled. The cluster was setup to use Kubernetes v1.8.5. in the `us-central1-a` zone.
+
+To execute the tests on the Kubernetes cluster, a Mid 2014 13-inch MacBook Pro running macOS Sierra Version 10.12.6 with 16 GB of memory and a 3 GHz i7 processor was utilized.
