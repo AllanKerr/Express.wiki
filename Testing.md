@@ -15,6 +15,8 @@ This test plan was created to evaluate the ability
 ### 10.1 Preparation
 The preparation assumes that the environmental needs in section 11 have been met.
 
+The first step 
+
 ## 11. Environmental Needs
 ### 11.1 Hardware Needs
 Four physical or virtual machines with identical hardware specifications are required to run the Kubernetes cluster. Each machine must have a minimum of 2 GB of memory and the following minimum CPU requirements.
