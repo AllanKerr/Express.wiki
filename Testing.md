@@ -15,9 +15,9 @@ This test plan was created to evaluate the ability
 The testing tasks are to performed four times. First on a Kubernetes cluster consisting of a single physical or virtual machine. The tasks must then be repeated on the same cluster after the addition of another machine. This process will be performed until the testing tasks have been completed on clusters consisting of one, two, three and four machines.
 
 ### 10.1 Preparation
-The preparation assumes that the environmental needs in section 11 have been met. It is also required that the `express-controller` executable and Express v1.0.0-alpha.1 archive have been downloaded from the Releases section of the Express Github repository.
+All preparation will be performed from the single test machine. The preparation assumes that the environmental needs in section 11 have been met. It is also required that the `express-controller` executable and Express v1.0.0-alpha.1 archive have been downloaded to the single test machine from the [Releases section of the Express Github repository](TODO).
 
-All preparation will be performed from single test machine. The Kubernetes cluster must be in a consistent state when starting the tasks which can be accomplished by performing the following tasks.
+The Kubernetes cluster must be in a consistent state when starting the tasks which can be accomplished by performing the following tasks.
 1. Remove the previously deployed application if the testing tasks have already been performed on a cluster with fewer machines. This can be done using the 
 1. f
 
