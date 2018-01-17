@@ -37,8 +37,7 @@ The Kubernetes cluster must be prepared for running the testing tasks. This can 
 1. Add the `user` scope to the `admin` OAuth2 client using `./bin/authorization-cli.sh scope add admin user`.
 1. Wait until the cluster is stable by ensuring the horizontal pod autoscalers do not have `<unknown>` targets using `kubectl get hpa`.
 
-
-
+### 10.2 Test Procedure
 
 ## 11. Environmental Needs
 ### 11.1 Hardware Needs
