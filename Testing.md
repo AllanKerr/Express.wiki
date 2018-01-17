@@ -26,10 +26,14 @@ The test machine must be able to communicate with the four physical machines ove
 
 ### 11.2 Software Needs
 The four machines must meet the following software requirements.
-1. **Kubernetes cluster.** A Kubernetes cluster must be deployed on the machines. [Documentation on setting up a Kubernetes cluster can be found here.](https://kubernetes.io/docs/setup/pick-right-solution/)
+1. **Kubernetes cluster.** A Kubernetes cluster running version 1.8.5 must be deployed on the machines. [Documentation on setting up a Kubernetes cluster can be found here.](https://kubernetes.io/docs/setup/pick-right-solution/)
 2. **Helm.** The [Helm server](https://github.com/kubernetes/helm) must be initialized on the Kubernetes cluster using the `helm init` command after installing the Helm client and kubectl on the single test machine.
 
 The single test machine must meet the following software requirements.
 1. **kubectl.** kubectl must be installed to interface with the Kubernetes cluster. [Documentation on setting up kubectl can be found here.](https://kubernetes.io/docs/tasks/tools/install-kubectl/)
 2. **Helm.** The Helm client must be installed. [Documentation on setting up the Helm client can be found here.](https://docs.helm.sh/using_helm/#installing-helm)
 3. **Python 3.0.**
+
+11.3 Description of Actual Testing Environment
+
+For executing the tests, Kubernetes Engine on the Google Cloud Platform was utilized. Four Compute Engine VM instances with 2 GCP Cores and 4 GB of RAM were used. The cluster was setup to use Kubernetes v1.8.5. in the us-central1-a zone.
