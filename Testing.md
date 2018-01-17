@@ -15,11 +15,20 @@ This test plan was created to evaluate the ability
 The testing tasks are to performed four times. First on a Kubernetes cluster consisting of a single physical or virtual machine. The tasks must then be repeated on the same cluster after the addition of another machine. This process will be performed until the testing tasks have been completed on clusters consisting of one, two, three and four machines.
 
 ### 10.1 Preparation
-All preparation will be performed from the single test machine. The preparation assumes that the environmental needs in section 11 have been met. It is also required that the `express-controller` executable and Express v1.0.0-alpha.1 archive have been downloaded to the single test machine from the [Releases section of the Express Github repository](TODO).
+All preparation will be performed from the single test machine. The preparation assumes that the environmental needs in section 11 have been met. It is also required that the [express-controller executable and Express v1.0.0-alpha.1 archive have been downloaded](TODO) to the single test machine from the Releases section of the Express Github repository.
 
-The Kubernetes cluster must be in a consistent state when starting the tasks which can be accomplished by performing the following tasks.
-1. Remove the previously deployed application if the testing tasks have already been performed on a cluster with fewer machines. This can be done using the 
-1. f
+The Kubernetes cluster must be in a consistent state when starting the tasks. This can be accomplished by performing the following tasks. These tasks are only necessary if the testing tasks have already been performed on the cluster.
+1. **Remove the previously deployed application using the gateway-controller executable.**
+    * `./gateway-controller teardown testapi`
+1. **Remove the Express environment using Helm.**
+    * `helm delete terrifying-bronco`
+1. **Remove all persistent volume claims.**
+    * `kubectl delete pvc terrifying-bronco-database-0`
+1. **Remove all persistent volumes.**
+    * `kubectl delete pv terrifying-bronco-database-0`
+1. **Wait until `No resources found.` is shown when listing pods.**
+    * `kubectl get pods`
+
 
 To prepare, the single test machine will be configured. First, Express v1.0.0-alpha.1 must be downloaded from the Releases section on Github. Once the project has been downloaded it must be unzipped. Using Bash, navigate to the root project directory. 
 
