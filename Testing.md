@@ -17,7 +17,7 @@ The testing tasks are to performed four times. First on a Kubernetes cluster con
 ### 10.1 Preparation
 All preparation will be performed from the single test machine. The preparation assumes that the environmental needs in section 11 have been met. It is also required that the [express-controller executable and Express v1.0.0-alpha.1 archive have been downloaded](TODO) to the single test machine from the Releases section of the Express Github repository.
 
-#### Cluster Resetting
+#### Cluster Reset
 The Kubernetes cluster must be in a consistent state when starting the tasks. This can be accomplished by performing the following tasks. These tasks are only necessary if the testing tasks have already been performed on the cluster.
 
 1. Remove the previously deployed application using `express-controller teardown testapi`.
