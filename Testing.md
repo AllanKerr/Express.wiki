@@ -22,7 +22,7 @@ Four physical or virtual machines with identical hardware specifications are req
 
 A single physical or virtual test machine is required to run the tests and interface with the Kubernetes cluster. It is recommended that the machine's CPU is at minimum an Intel Core i5-3330 or equivalent.
 
-The test machine must be able to communicate with the four physical machines over a public or private network.
+The test machine must be able to communicate with the four physical machines over a public or private network using HTTP.
 
 ### 11.2 Software Needs
 The four machines must meet the following software requirements.
