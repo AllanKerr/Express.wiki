@@ -9,7 +9,19 @@ This test plan was created to evaluate the ability
 
 ### 2.3 Scope
 
+## 3. Test Items
+The Express project will be evaluated holistically.
+
+## 4. Features to be Tested
+The Express project consists of multiple separate components. The correctness of these individual components will not be evaluated.
+
+#### Express Controller
+The Express Controller is responsible for deploying, updating and tearing down application containers. As a result, it is required to to complete the testing tasks. However, it will not be evaluated because unit and functional tests are included as part of the subproject.
+
 ## 6. Approach
+
+## 8. Suspension Criteria and Resumption Requirements
+### 8.1 Suspension Criteria.
 
 ## 9. Test Deliverables
 
