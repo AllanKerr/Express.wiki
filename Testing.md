@@ -13,10 +13,14 @@ This test plan was created to evaluate the ability
 The Express project will be evaluated holistically.
 
 ## 4. Features to be Tested
-The Express project consists of multiple separate components. The correctness of these individual components will not be evaluated.
+## 5. Features Not to be Tested
+
+The Express project consists of multiple separate components. The correctness of these individual components will not be evaluated beyond their ability to function .
 
 #### Express Controller
 The Express Controller is responsible for deploying, updating and tearing down application containers. As a result, it is required to to complete the testing tasks. However, it will not be evaluated because unit and functional tests are included as part of the subproject.
+
+### Express
 
 ## 6. Approach
 
