@@ -11,6 +11,19 @@ This test plan was created to evaluate the ability
 
 ## 6. Approach
 
+## 9. Test Deliverables
+
+The following documents shall be included:
+1. **Test Plan.** This document is the test plan for the Express project.
+1. **Test Summary Reports.** A brief summary will be included each time the testing tasks are performed to discuss any notable trends.
+1. **Test Input Data.** This will be in the form of the number of users to simulate and the number of users spawned/second.
+1. **Test Output Data.** Each time the testing tasks are performed the following will be produced.
+    * `distribution.csv` containing the absolute number of each HTTP request sent during the test.
+    * `exceptions.csv` containing any errors that occurred during the test.
+    * `requests.csv` containing the requests per second, average sliding-window response time, and number of users.
+
+
+
 ## 10. Testing Tasks
 The testing tasks are to performed four times. First on a Kubernetes cluster consisting of a single physical or virtual machine. The tasks must then be repeated on the same cluster after the addition of another machine. This process will be performed until the testing tasks have been completed on clusters consisting of one, two, three and four machines.
 
@@ -35,7 +48,7 @@ The Kubernetes cluster must be prepared for running the testing tasks. This can 
 1. Wait until all pods are ready when using `kubectl get pods`.
 1. Create a new `admin` OAuth2 client for the authorization service using `./bin/authorization-cli.sh client create admin demo-password`.
 1. Add the `user` scope to the `admin` OAuth2 client using `./bin/authorization-cli.sh scope add admin user`.
-1. Wait until the cluster is stable by ensuring the horizontal pod autoscalers do not have `<unknown>` targets using `kubectl get hpa`.
+1. Wait until the cluster is stable by ensuring the horizontal pod autoscalers do not have `<unknown>` targets when using `kubectl get hpa`.
 
 ### 10.2 Test Procedure
 
