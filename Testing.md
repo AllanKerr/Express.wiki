@@ -10,7 +10,11 @@ This test plan was created to evaluate the ability
 ### 2.3 Scope
 
 ## 3. Test Items
-The Express project will be evaluated holistically.
+The integration of the services within Express environment are to be tested. The tests focus on the ability for the services to automatically scale horizontally as load increases. This means the following services will be tested together for Express v1.0.0-alpha.1.
+1. **Authorization and Identity Service.**
+1. **Nginx Reverse Proxy.**
+1. **Test API Application Container.**
+1. **Distributed Cassandra Database.**
 
 ## 4. Features to be Tested
 
