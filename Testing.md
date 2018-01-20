@@ -45,6 +45,7 @@ The Express environment consists of multiple separate services. The correctness 
 ## 6. Approach
 The goal of the testing is to evaluate the Express project in a production environment with realistic traffic. Because of this, an approach based on separating the Express project from the test driver is used. The Express project is to be deployed to a Kubernetes cluster with 1 to 4 machines each with their own dedicated resources. The test driver is to be run on a separate machine that communicates with the Express services over HTTP. Using this approach ensures that the test driver doesn't have any impact on the performance of the Express services running on the cluster.
 
+Deploying the Kubernetes cluster on machines with their own dedicated resources allows the Express services to be tested in a production environment.
 
 ## 8. Suspension Criteria and Resumption Requirements
 ### 8.1 Suspension Criteria.
