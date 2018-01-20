@@ -51,6 +51,8 @@ The Express services are to be deployed to a Kubernetes cluster with 1 to 4 mach
 ### 6.2 Test Driver
 The test driver is to be run on a separate machine that communicates with the Express services over HTTP. Using this approach ensures that the test driver does not have any impact on the performance of the Express services running on the cluster.
 
+#### Simulating Traffic
+To simulate realistic traffic to the Express services, [Locust](https://github.com/locustio/locust) to be used.
 
 ## 8. Suspension Criteria and Resumption Requirements
 ### 8.1 Suspension Criteria.
