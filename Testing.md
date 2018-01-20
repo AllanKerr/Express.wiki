@@ -27,7 +27,7 @@ The primary feature that will be tested is the ability for the Express environme
 
 ## 5. Features Not to be Tested
 
-The Express environment consists of multiple separate services. The correctness of these individual services will not be evaluated directly by these tests. Their ability to integrate with each other will be tested; however, the unit and functional tests for each service will be responsible for ensuring correctness. As a result, the following features will not be tested.
+The Express environment consists of multiple separate services. The correctness of these individual services will not be evaluated directly by these tests. As a result, the following features will not be tested.
 1. **Express Controller.** The Express Controller will be used as part of the tests to deploy, update and teardown application contains but will not be tested itself. It will not be directly evaluated because unit and functional tests are included separately.
 1. **Express.** Correctness or functionality of the individual services will not be tested. Correctness will be assumed based on separate unit tests and the presence of errors, or lack thereof, while performing the testing tasks. 
     1. Authorization and Identity Service
