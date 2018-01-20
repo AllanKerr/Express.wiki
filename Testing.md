@@ -58,6 +58,9 @@ This approach allows different parameters to be used to test different factors.
 1. **Maximum Requests Per Second.** Start with a high maximum number of users and a low user spawn rate to test where latency starts to increase and/or requests start to timeout.
 1. **Request Spikes.** Start with a maximum number of users equal to or below the maximum requests per second and use a high spawn rate to test how latency, timeout and error frequency change with rapid increases in the number of requests per second.
 
+#### User Model
+To use this approach to test the Express services, a user model must be created to simulate the HTTP requests that a user might send.
+
 ## 8. Suspension Criteria and Resumption Requirements
 ### 8.1 Suspension Criteria.
 
