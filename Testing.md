@@ -16,7 +16,7 @@ The Express project will be evaluated holistically.
 ## 5. Features Not to be Tested
 
 #### Express
-The Express project consists of multiple separate components. The correctness of these individual components will not be evaluated directly by these tests. Their ability to integrate with each other will be tested but the unit and functional tests for each component are responsible for ensuring correctness.
+The Express environment consists of multiple separate services. The correctness of these individual services will not be evaluated directly by these tests. Their ability to integrate with each other will be tested; however, the unit and functional tests for each service are responsible for ensuring correctness.
 
 #### Express Controller
 The Express Controller is responsible for deploying, updating and tearing down application containers. As a result, it is required to to complete the testing tasks. However, it will not be directly evaluated because unit and functional tests are included as part of the subproject.
