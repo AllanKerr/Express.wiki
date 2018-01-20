@@ -12,6 +12,7 @@ This test plan was created to evaluate the ability
 ## 3. Test Items
 The integration of the services within Express environment is to be tested. The tests focus on the ability for the services to automatically scale horizontally as the number of requests increases. This means the following services will be tested together for Express v1.0.0-alpha.1.
 1. **Authorization and Identity Service.**
+    * [Documentation]()
 1. **Nginx Reverse Proxy.**
 1. **Test API Application Container.**
 1. **Distributed Cassandra Database.**
