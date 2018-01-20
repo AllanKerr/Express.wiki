@@ -15,6 +15,8 @@ The integration of the services within Express environment is to be tested. The 
     * [Documentation](Authorization-Docs-Service)
     * [Design](Authorization-Design-Service)
 1. **Nginx Reverse Proxy.**
+    * [Documentation](Controller-Docs-Gateway)
+    * [Design](Controller-Design-Gateway)
 1. **Test API Application Container.**
 1. **Distributed Cassandra Database.**
 
