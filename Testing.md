@@ -54,8 +54,9 @@ The test driver is to be run on a separate machine that communicates with the Ex
 #### Simulating Traffic
 To simulate realistic traffic to the Express services, [Locust](https://github.com/locustio/locust) will be used. This allows traffic to be modelled using a user simulation with each test case defined by a maximum number of users, the starting number of users and the rate at which new users are to be created.
 
-By using a high maximum number of users and a lower rate at which new users are created it is possible to test the Express system to see the maximum number of users that can be handled for the given cluster size. If the maximum is exceeded then request latency will increase or requests will timeout.
-
+This approach allows different parameters to be used to test different factors.
+1. **Maximum Requests Per Second.** Start with a high maximum number of users and a low user spawn rate to test where latency starts to increase and/or requests start to timeout.
+1. **Request Spikes.** Start with a maximum number of users equal to or below the maximum requests per second and use a high spawn rate to test how latency, timeout and error frequency change with rapid increases in the number of requests per second.
 
 ## 8. Suspension Criteria and Resumption Requirements
 ### 8.1 Suspension Criteria.
