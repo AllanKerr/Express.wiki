@@ -16,7 +16,7 @@ The Express project will be evaluated holistically.
 
 The primary feature that will be tested is the ability for the Express environment to scale when an application container is deployed inside of it. This will test the following features.
 1. Reverse proxy delegation of requests for protected resources to the authorization and identity service.
-1. Automatic horizontal scaling of the environment services.
+1. **Automatic Horizontal Scaling.** The ability for the services in the Express environment to automatically scale across multiple physical nodes as the number of requests increases.
     1. The authorization and identity service.
     1. The deployed application container.
     1. The distributed Cassandra database.
