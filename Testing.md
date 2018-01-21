@@ -109,12 +109,13 @@ Common requests like listing the searches and campgrounds are weighted much high
 
 ## 7. Item Pass/Fail Criteria
 
-# 7.1 Cutoff Criteria
-The purpose of the test plan is to evaluate the ability for the Express environment to automatically scale across multiple machines. This involves repeating the testing tasks on Kubernetes clusters consisting of 1 to 4 machines. For these tasks, there are only cutoff criteria because the goal is to determine the number of requests per second that can be handled. The test will be cutoff if any of the following criteria are met.
+### 7.1 Cutoff Criteria
+The purpose of the test plan is to evaluate the ability for the Express environment to automatically scale across multiple machines. This involves repeating the testing tasks on Kubernetes clusters consisting of 1 to 4 machines. These tasks are based on cutoff criteria rather than pass/fail because the goal is to determine the maximum number of requests per second that can be handled. The test will be cutoff if any of the following criteria are met.
 1. **Average sliding-window response time.** The average sliding-window response time exceeds 500 ms.
 1. **Request Failures.** The proportion of failed requests exceeds 2%.
 
-	Specify the criteria to be used to determine whether each test item has passed or failed testing
+### 7.2 Pass/Fail Criteria
+
 ## 8. Suspension Criteria and Resumption Requirements
 ### 8.1 Suspension Criteria.
 
