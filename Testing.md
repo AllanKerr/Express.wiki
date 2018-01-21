@@ -166,6 +166,7 @@ Testing will be performed by Allan Kerr; however, the tests can be performed by 
     * [Locust Documentation](https://docs.locust.io/en/latest/)
  
 ## 14. Schedule
+Testing will be completed by February 18, 2018. Testing may continue beyond this date on a new version Express v1.0.0-alpha.2 containing changes made as a result of the tests.
 
 ## 15. Approvals
 No approvals are required.
