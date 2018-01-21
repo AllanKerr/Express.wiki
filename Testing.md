@@ -104,6 +104,10 @@ To use this approach to test the Express services, a user model must be created 
 * **/oauth2/register**
     * Weight: 1
 
+With this model, the simulated users register accounts, login, refresh their access token, list the available campgrounds, list their requested searches and add new searches. These requests are sent randomly; however, requests with higher weights are sent more frequently.
+
+Common requests like listing the searches and campgrounds are weighted much higher to simulate a higher frequency. Logging in and refreshing a new token have much lower weights to reflect that they are performed less frequently. Registration occurs the least frequently; however, the simulated users must periodically re-register to avoid continually growing the list of searches which would skew latency due to the response size increasing as the test duration increases.
+
 ## 7. Item Pass/Fail Criteria
 
 ## 8. Suspension Criteria and Resumption Requirements
