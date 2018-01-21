@@ -1,3 +1,12 @@
+## Table of Contents
+1. [Test Plan Identifier](Testing#1-test-plan-identifier)
+1. [Introduction](Testing#2-introduction)
+1. [Test Items](Testing#3-test-items)
+1. [Features to be Tested](Testing#4-features-to-be-tested)
+1. [Features not to be Tested](Testing#4-features-not-to-be-tested)
+1. [Approach](Testing#5-approach)
+1. [Approach](Testing#6-approach)
+
 ## 1. Test-Plan Identifier
 
 ## 2. Introduction
