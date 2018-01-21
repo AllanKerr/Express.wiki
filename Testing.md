@@ -164,9 +164,13 @@ With the cluster fully configured for running the tests, the test procedure can 
 1. Execute the command `locust --host=https://<cluster-ip>` substituting `<cluster-ip>` for the IP address or domain name of the the Kubernetes cluster being used.
 1. Open a web browser and navigate to `http://localhost:8089`.
 1. Enter 20,000 as the number of users to simulate and 1 as the hatch rate and click `Start Swarming`. The Locust test driver will now automatically perform the user simulation.
-1. The test driver should be left alone until either of the cutoff criteria are met:
+1. The test driver should stopped when either of the cutoff criteria are met:
     * **Average sliding-window response time.** The average sliding-window response time exceeds 500 ms.
     * **Request Failures.** The proportion of failed requests exceeds 2%.
+1. After stopping the test driver, the statistics should be downloaded by going to the Locust download's tab in the web browser and downloading the following.
+    * request statistics CSV
+    * response time distribution CSV
+    * exceptions CSV
 
 ## 11. Environmental Needs
 ### 11.1 Hardware Needs
