@@ -68,17 +68,7 @@ The goal of the testing is to evaluate the Express project in a production envir
 ### 6.1 Express Services
 The Express services are to be deployed to a Kubernetes cluster with 1 to 4 machines each with their own dedicated resources. Having their own dedicated resources allows the Express services to be tested in a production environment.
 
-### 6.2 Test Driver
-The test driver is to be run on a separate machine that communicates with the Express services over HTTP. Using this approach ensures that the test driver does not have any impact on the performance of the Express services running on the cluster.
-
-#### Simulating Traffic
-To simulate realistic traffic to the Express services, [Locust](https://github.com/locustio/locust) will be used. This allows traffic to be modelled using a user simulation with each test case defined by a maximum number of users, the starting number of users and the rate at which new users are to be created.
-
-This approach allows different parameters to be used to test different factors.
-1. **Maximum Requests Per Second.** Start with a high maximum number of users and a low user spawn rate to test where latency starts to increase and/or requests start to timeout.
-1. **Request Spikes.** Start with a maximum number of users equal to or below the maximum requests per second and use a high spawn rate to test how latency, timeout and error frequency change with rapid increases in the number of requests per second.
-
-#### Test Application
+### 6.2 Test Application
 To evaluate the Express environment, a test API needed to be developed to deploy within it. A CRUD API to accept scans for campgrounds within Canadian National Park was created for this purpose. 
 
 Although the API is capable of accepting and persisting scan requests, actual scanning would require a supporting web scraping service. This accompanying service was not because it would have no impact on the results of the tests due to having no public interface, having to perform scheduled scans independent of the number of requests and development time constraints.
@@ -88,6 +78,15 @@ The test API has the following endpoints.
 1. **/campgrounds/v1/list** Provides a list of all campgrounds that can be scanned for.
 1. **/searches/v1/add** Allows an account with **user** scope to add a new scan request to search for an available campsite from a list of provided campgrounds for a given date range.
 1. **/searches/v1/list** Allows an account with **user** scope to list their scan requests.
+
+### 6.3 Test Driver
+The test driver is to be run on a separate machine that communicates with the Express services over HTTP. Using this approach ensures that the test driver does not have any impact on the performance of the Express services running on the cluster.
+
+To simulate realistic traffic to the Express services, [Locust](https://github.com/locustio/locust) will be used. This allows traffic to be modelled using a user simulation with each test case defined by a maximum number of users, the starting number of users and the rate at which new users are to be created.
+
+This approach allows different parameters to be used to test different factors.
+1. **Maximum Requests Per Second.** Start with a high maximum number of users and a low user spawn rate to test where latency starts to increase and/or requests start to timeout.
+1. **Request Spikes.** Start with a maximum number of users equal to or below the maximum requests per second and use a high spawn rate to test how latency, timeout and error frequency change with rapid increases in the number of requests per second.
 
 #### User Model
 To use this approach to test the Express services, a user model must be created to simulate the HTTP requests that a user might send. This user must interact with the test API and authorization / identity service in a pattern that simulates real use. To achieve this, the following model was developed.
