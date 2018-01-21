@@ -155,9 +155,11 @@ To execute the tests on the Kubernetes cluster, a Mid 2014 13-inch MacBook Pro r
 
 ## 12. Responsibilities
 
-## 13. Schedule
+## 13. Staffing and Training
+The test plan assumes knowledge of how to use the Express project. Understanding the following documentation is sufficient.
+* 
 
-## 14. Risks and Contingencies
+## 14. Schedule
 
 ## 15. Approvals
 No approvals are required.
