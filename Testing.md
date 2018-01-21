@@ -156,10 +156,12 @@ To execute the tests on the Kubernetes cluster, a Mid 2014 13-inch MacBook Pro r
 ## 12. Responsibilities
 
 ## 13. Staffing and Training
-The test plan assumes knowledge of how to use the Express project. Understanding the following documentation is sufficient.
-* [Authorization / Identity Service Documentation](Authorization-Docs-Service)
-* [Express Controller Documentation](Controller-Docs-Gateway)
-
+1. **Express.** The test plan assumes knowledge of how to use the Express project. Understanding the following documentation is sufficient.
+    * [Authorization / Identity Service Documentation](Authorization-Docs-Service)
+    * [Express Controller Documentation](Controller-Docs-Gateway)
+1. **Environment.** A basic understanding of Kubernetes and Docker is also assumed for purposes of setting up the test environment.
+1. **Test Driver.** A basic understanding of Python and Locust is assumed for running the tests.
+ 
 ## 14. Schedule
 
 ## 15. Approvals
