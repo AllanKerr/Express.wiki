@@ -24,4 +24,4 @@
     * **[Update](Controller-Design-CMD-Update)**
     * **[Teardown](Controller-Design-CMD-Teardown)**
 * **[Endpoints Configuration Parsing](Controller-Design-Endpoints)**
-## [Express Integration Testing](Home)
+## [Express Testing](Home)
