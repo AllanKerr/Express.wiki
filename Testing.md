@@ -157,7 +157,8 @@ To execute the tests on the Kubernetes cluster, a Mid 2014 13-inch MacBook Pro r
 
 ## 13. Staffing and Training
 The test plan assumes knowledge of how to use the Express project. Understanding the following documentation is sufficient.
-* [Authoriz](Authorization-Docs-Service)
+* [Authorization / Identity Service Documentation](Authorization-Docs-Service)
+* [Express Controller Documentation](Authorization-Docs-Service)
 
 ## 14. Schedule
 
