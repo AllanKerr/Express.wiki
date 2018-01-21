@@ -9,7 +9,7 @@
 1. [Suspension Criteria and Resumption Requirements](Testing#8-suspension-criteria-and-resumption-requirements)
 1. [Test Deliverables](Testing#9-test-deliverables)
 1. [Testing Tasks](Testing#10-testing-tasks)
-1. [Environment](Testing#11-environment)
+1. [Environmental Needs](Testing#11-environmental-needs)
 1. [Responsibilities](Testing#12-responsibilities)
 1. [Staffing and Training](Testing#13-staffing-and-training)
 1. [Schedule](Testing#14-schedule)
