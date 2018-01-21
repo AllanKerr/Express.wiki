@@ -160,8 +160,9 @@ Testing will be performed by Allan Kerr; however, the tests can be performed by 
 * **Express.** Knowledge of how to use the Express project is assumed. Understanding the following documentation is sufficient.
     * [Authorization / Identity Service Documentation](Authorization-Docs-Service)
     * [Express Controller Documentation](Controller-Docs-Gateway)
-* **Environment.** A basic understanding of Kubernetes is assumed for purposes of setting up the test environment.
+* **Environment.** A basic understanding of Kubernetes and Helm is assumed for purposes of setting up the test environment.
     * [Kubernetes Documentation](https://kubernetes.io/docs/home/)
+    * [Helm Documentation](https://docs.helm.sh/)
 * **Test Driver.** A basic understanding of Python and Locust is assumed for running the tests.
     * [Locust Documentation](https://docs.locust.io/en/latest/)
  
