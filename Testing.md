@@ -5,7 +5,7 @@
 1. [Features to be Tested](Testing#4-features-to-be-tested)
 1. [Features not to be Tested](Testing#5-features-not-to-be-tested)
 1. [Approach](Testing#6-approach)
-1. [Item Pass/Fail Criteria](Testing#7-item-passfail-criteria)
+1. [Item Pass/Fail Criteria](Testing#7-item-pass-fail-criteria)
 1. [Suspension Criteria and Resumption Requirements](Testing#8-suspension-criteria-and-resumption-requirements)
 1. [Test Deliverables](Testing#9-test-deliverables)
 1. [Testing Tasks](Testing#10-testing-tasks)
