@@ -119,6 +119,10 @@ The pass / fail criteria can be determined once the testing tasks have been perf
 
 ## 8. Suspension Criteria and Resumption Requirements
 ### 8.1 Suspension Criteria.
+Testing will be suspended if the latency between the machine running the test driver and the machines running the Kubernetes cluster exceeds 200 ms when not under load. This suggests that the channel has too much noise, lacks bandwidth or distance between the machines is too far. Testing should be performed by pinging the host.
+
+
+### 8.2 Suspension Criteria.
 
 ## 9. Test Deliverables
 
@@ -169,7 +173,7 @@ Four physical or virtual machines with identical hardware specifications are req
 
 A single physical or virtual test machine is required to run the tests and interface with the Kubernetes cluster. It is recommended that the machine's CPU is at minimum an Intel Core i5-3330 or equivalent.
 
-The test machine must be able to communicate with the four physical machines over a public or private network using HTTP.
+The test machine must be able to communicate with the four physical machines over a public or private network using HTTP. The connection much have a maximum latency of 200 ms when not under load. For this reason, it is recommended that all machines are on the same continent.
 
 ### 11.2 Software Needs
 The four machines must meet the following software requirements.
