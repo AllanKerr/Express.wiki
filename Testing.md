@@ -115,6 +115,7 @@ The purpose of the test plan is to evaluate the ability for the Express environm
 1. **Request Failures.** The proportion of failed requests exceeds 2%.
 
 ### 7.2 Pass / Fail Criteria
+The pass / fail criteria can be determined once the testing tasks have been performed on the clusters consisting of 1 to 4 machines. The goal is to achieve perfect horizontal scalability. To test this, linear regression will be used with x representing the number of machines in the cluster and y representing the maximum number of requests per second. The test will be considered a pass if the coefficient of correlation exceeds 0.7. For the purposes of this analysis, a point with 0 requests for a cluster of size 0 will be added.
 
 ## 8. Suspension Criteria and Resumption Requirements
 ### 8.1 Suspension Criteria.
