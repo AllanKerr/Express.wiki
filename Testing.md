@@ -83,6 +83,12 @@ To evaluate the Express environment, a test API needed to be developed to deploy
 
 Although the API is capable of accepting and persisting scan requests, actual scanning would require a supporting web scraping service. This accompanying service was not because it would have no impact on the results of the tests due to having no public interface, having to perform scheduled scans independent of the number of requests and development time constraints.
 
+The test API has the following endpoints.
+1. **/campgrounds/v1/add** Allows an account with **admin** scope to add a new campground including the that can be included in scan requests.
+1. **/campgrounds/v1/list** Provides a list of all campgrounds that can be scanned for.
+1. **/searches/v1/add** Allows an account with **user** scope to add a new scan request to search for an available campsite from a list of provided campgrounds for a given date range.
+1. **/searches/v1/list** Allows an account with **user** scope to list their scan requests.
+
 #### User Model
 To use this approach to test the Express services, a user model must be created to simulate the HTTP requests that a user might send. For users to interact with, a test 
 
