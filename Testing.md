@@ -90,7 +90,19 @@ The test API has the following endpoints.
 1. **/searches/v1/list** Allows an account with **user** scope to list their scan requests.
 
 #### User Model
-To use this approach to test the Express services, a user model must be created to simulate the HTTP requests that a user might send. For users to interact with, a test 
+To use this approach to test the Express services, a user model must be created to simulate the HTTP requests that a user might send. This user must interact with the test API and authorization / identity service in a pattern that simulates real use. To achieve this, the following model was developed.
+* **/searches/v1/list**
+    * Weight: 30
+* **/campgrounds/v1/list**
+    * Weight: 30
+* **/searches/v1/add**
+    * Weight: 15
+* **/oauth2/login**
+    * Weight: 2
+* **/oauth2/refresh**
+    * Weight: 2
+* **/oauth2/register**
+    * Weight: 1
 
 ## 7. Item Pass/Fail Criteria
 
