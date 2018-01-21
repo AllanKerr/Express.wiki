@@ -78,8 +78,13 @@ This approach allows different parameters to be used to test different factors.
 1. **Maximum Requests Per Second.** Start with a high maximum number of users and a low user spawn rate to test where latency starts to increase and/or requests start to timeout.
 1. **Request Spikes.** Start with a maximum number of users equal to or below the maximum requests per second and use a high spawn rate to test how latency, timeout and error frequency change with rapid increases in the number of requests per second.
 
+#### Test Application
+To evaluate the Express environment, a test API needed to be developed to deploy within it. A CRUD API to accept scans for campgrounds within Canadian National Park was created for this purpose. 
+
+Although the API is capable of accepting and persisting scan requests, actual scanning would require a supporting web scraping service. This accompanying service was not because it would have no impact on the results of the tests due to having no public interface, having to perform scheduled scans independent of the number of requests and development time constraints.
+
 #### User Model
-To use this approach to test the Express services, a user model must be created to simulate the HTTP requests that a user might send.
+To use this approach to test the Express services, a user model must be created to simulate the HTTP requests that a user might send. For users to interact with, a test 
 
 ## 7. Item Pass/Fail Criteria
 
