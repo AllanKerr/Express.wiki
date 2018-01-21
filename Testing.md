@@ -159,6 +159,14 @@ The Kubernetes cluster must be prepared for running the testing tasks. This can 
 1. Wait until the cluster is stable by ensuring the horizontal pod autoscalers do not have `<unknown>` targets when using `kubectl get hpa`.
 
 ### 10.2 Test Procedure
+With the cluster fully configured for running the tests, the test procedure can be executed. This is handled by the Locust test driver by completing the following steps.
+1. Navigate to the `/integration-testing` directory of the Express v1.0.0-alpha.1 download in `bash`.
+1. Execute the command `locust --host=https://<cluster-ip>` substituting `<cluster-ip>` for the IP address or domain name of the the Kubernetes cluster being used.
+1. Open a web browser and navigate to `http://localhost:8089`.
+1. Enter 20,000 as the number of users to simulate and 1 as the hatch rate and click `Start Swarming`. The Locust test driver will now automatically perform the user simulation.
+1. The test driver should be left alone until either of the cutoff criteria are met:
+    * **Average sliding-window response time.** The average sliding-window response time exceeds 500 ms.
+    * **Request Failures.** The proportion of failed requests exceeds 2%.
 
 ## 11. Environmental Needs
 ### 11.1 Hardware Needs
