@@ -156,7 +156,7 @@ To execute the tests on the Kubernetes cluster, a Mid 2014 13-inch MacBook Pro r
 ## 12. Responsibilities
 
 ## 13. Staffing and Training
-Testing will be performed by Allan Kerr; however, the tests can be performed by anyway. Knowledge in the following areas is required to perform the tests.
+Testing will be performed by Allan Kerr; however, the tests can be performed by anyone. Knowledge in the following areas is required to perform the tests.
 1. **Express.** The test plan assumes knowledge of how to use the Express project. Understanding the following documentation is sufficient.
     * [Authorization / Identity Service Documentation](Authorization-Docs-Service)
     * [Express Controller Documentation](Controller-Docs-Gateway)
