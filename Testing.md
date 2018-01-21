@@ -171,6 +171,7 @@ With the cluster fully configured for running the tests, the test procedure can 
     * request statistics CSV
     * response time distribution CSV
     * exceptions CSV
+1. Save the statistics in a new directory along with a text document containing the number of machines in the cluster that the test was performed on.
 
 ## 11. Environmental Needs
 ### 11.1 Hardware Needs
