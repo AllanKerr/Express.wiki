@@ -21,13 +21,10 @@ This test plan has the ID: **Express.Testing.Integration.1**.
 ## 2. Introduction
 
 ### 2.1 Objectives. 
-This test plan focuses on testing the horizontal scalability of the Express project when deployed on a Kubernetes cluster. It supports the following objectives.
-1. To 
-1. 
-### 2.2 Background
-This test plan was created to evaluate the ability 
+The focus of this test plan is on testing the horizontal scalability of the Express project with an application container deployed within it. This will test how the various services respond to load when integrated together in a production environment. The objective is to evaluate whether automatic linear horizontal scaling is achieved. This means that when an additional machine is added for the services to run on, the number of requests per second the system can handle should increase linearly with no diminishing returns. 
 
-### 2.3 Scope
+### 2.2 Background
+It is extremely important to test the ability for the Express project to automatically scale across multiple machines. One of the major incentives to use the Express project for deploying application containers is that it allows applications to be scaled across multiple machines without any configuration by the container's developer. All of the services within the Express environment have been designed to scale horizontally; however, to ensure that the system meets this requirement it needs to be tested under load in a production environment.
 
 ## 3. Test Items
 The integration of the services within Express environment is to be tested. The tests focus on the ability for the services to automatically scale horizontally as the number of requests increases. This means the following services will be tested together for **Express v1.0.0-alpha.1**.
