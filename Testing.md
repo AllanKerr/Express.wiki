@@ -118,11 +118,11 @@ The purpose of the test plan is to evaluate the ability for the Express environm
 The pass / fail criteria can be determined once the testing tasks have been performed on the clusters consisting of 1 to 4 machines. The goal is to achieve perfect horizontal scalability. To test this, linear regression will be used with x representing the number of machines in the cluster and y representing the maximum number of requests per second. The test will be considered a pass if the coefficient of correlation exceeds 0.7. For the purposes of this analysis, a point with 0 requests for a cluster of size 0 will be added.
 
 ## 8. Suspension Criteria and Resumption Requirements
-### 8.1 Suspension Criteria.
-Testing will be suspended if the latency between the machine running the test driver and the machines running the Kubernetes cluster exceeds 200 ms when not under load. This suggests that the channel has too much noise, lacks bandwidth or distance between the machines is too far. Testing should be performed by pinging the host.
+### 8.1 Suspension Criteria
+Testing will be suspended if the latency between the machine running the test driver and the machines running the Kubernetes cluster exceeds 200 ms when not under load. Verification should be performed by pinging the host.
 
-
-### 8.2 Suspension Criteria.
+### 8.2 Resumption Requirements
+Testing can be resumed when the latency between the test machine and cluster host has dropped below 200 ms when not under load. This may require reducing the noise on the channel, reducing the distance to the cluster, or increasing the bandwidth of the channel.
 
 ## 9. Test Deliverables
 
