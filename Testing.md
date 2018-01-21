@@ -1,3 +1,5 @@
+## 1. Test-Plan Identifier
+
 ## 2. Introduction
 
 ### 2.1 Objectives. 
@@ -60,6 +62,8 @@ This approach allows different parameters to be used to test different factors.
 
 #### User Model
 To use this approach to test the Express services, a user model must be created to simulate the HTTP requests that a user might send.
+
+## 7. Item Pass/Fail Criteria
 
 ## 8. Suspension Criteria and Resumption Requirements
 ### 8.1 Suspension Criteria.
@@ -131,3 +135,12 @@ The single test machine must meet the following software requirements.
 For executing the tests, Kubernetes Engine on the Google Cloud Platform will be utilized. The node pool will be setup in the `us-central1-a` zone with autoscaling disabled. Four Compute Engine VM instances with 2 vCPU cores and 4 GB of memory will be utilized. The cluster will be setup to use Kubernetes v1.8.5.
 
 To execute the tests on the Kubernetes cluster, a Mid 2014 13-inch MacBook Pro running macOS Sierra Version 10.12.6 with 16 GB of memory and a 3 GHz Intel Core i7 processor will be utilized. The University of Saskatchewan's wireless network will be used to perform the tests.
+
+## 12. Responsibilities
+
+## 13. Schedule
+
+## 14. Risks and Contingencies
+
+## 15. Approvals
+No approvals are required.
