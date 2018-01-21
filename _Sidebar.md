@@ -25,5 +25,3 @@
     * **[Teardown](Controller-Design-CMD-Teardown)**
 * **[Endpoints Configuration Parsing](Controller-Design-Endpoints)**
 ## [Express Testing](Testing)
-1. [Test Plan Identifier](Testing#1-test-plan-identifier)
-2. [Introduction]
