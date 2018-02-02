@@ -1,3 +1,6 @@
+## Install
+* [Quick Start Guide](TODO)
+
 ## Authorization / Identity Service
 One of the most common requirements for an API is to provide a mechanism for protecting endpoints. The design decision was made to integrate an authorization and identity service to allow developers to quickly develop APIs without the need to develop their own solution. This allows developers to focus solely on developing their API.
 
