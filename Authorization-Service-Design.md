@@ -2,11 +2,11 @@ The authorization service provides an OAuth2 implementation built using the [Fos
 
 ![Authorization Service UML Diagram](https://github.com/AllanKerr/Express/blob/master/docs/images/uml/auth-service.png)
 
-## Entry
+## Entry Point
 
 The authorization service is started using the command line interface's `host` command. This results in the creation of a new App and DataStore and passes them to the HTTPController's constructor.
 
-## HTTP Controller
+## [HTTP Controller](https://github.com/AllanKerr/Express/blob/master/containers/authorization/app/oauth2/controller.go)
 
 The HTTP controller is responsible for handling incoming HTTP calls and delegating them to the [Fosite](https://github.com/ory/fosite) library. It uses the configuration passed in by the [Authorization Service Command Line Interface](Authorization-Docs-CLI).
 ### Token
