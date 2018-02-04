@@ -16,3 +16,5 @@ The token endpoint accepts HTTP calls at the `/oauth2/token` endpoint. This impl
 * [Client Credentials Grant](https://tools.ietf.org/html/rfc6749#section-4.4)
 
 Support for the [Authorization Code Grant](https://tools.ietf.org/html/rfc6749#section-4.1) and [Implicit Grant](https://tools.ietf.org/html/rfc6749#section-4.2) will be added in future releases to offer better support for web applications. This will allow the built-in login endpoint to be used followed by a redirect to the provided client URI.
+
+The underlying implementation of these grants is handled by the [Fosite](https://github.com/ory/fosite) library. This design decision was made to save development time and avoid introducing bugs when implementing the OAuth2 protocol.
