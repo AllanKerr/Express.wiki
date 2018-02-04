@@ -45,5 +45,9 @@ The data store adapter implements that data store interface required by the [Fos
 
 The design of the data store adapter is based on mapping the Fosite calls to Cassandra queries for data persistence. This is done using [GoCQLX](https://github.com/scylladb/gocqlx) which provides an object-relational map to eliminate the chance of syntax errors when writing the CQL queries.
 
-## Default User Client, and Session
+## Default Structures
+* [Default User](https://github.com/AllanKerr/Express/blob/master/containers/authorization/app/oauth2/user.go)
+* [Default Client](https://github.com/AllanKerr/Express/blob/master/containers/authorization/app/oauth2/client.go)
+* [Default Session](https://github.com/AllanKerr/Express/blob/master/containers/authorization/app/oauth2/session.go)
+
 The default user, client, and session structures provides an implementation for their corresponding [Fosite](https://github.com/ory/fosite interfaces. This is required for the design because the library does not provide concrete implementations for these interfaces.
