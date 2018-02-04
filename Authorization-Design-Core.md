@@ -33,7 +33,7 @@ Data stores must implement:
 A session interface to provide additional abstraction over the underlying database may be added in the future to increase evolvability.
 
 ### [CQL Data Store](https://github.com/AllanKerr/Express/blob/master/containers/authorization/app/core/datastore_cql.go)
-Only a single concrete implementation of the data store interface was designed. This was designed to provide a data store interface for interacting with a Cassandra database. Cassandra was used because the set of queries can be accomplished without the use of joins. Therefore, designing the datastore to use Cassandra allows for it to scale easily by sharding user accounts and tokens across many nodes.
+Only a single concrete implementation of the data store interface was designed. This was designed to provide a data store interface for interacting with a Cassandra database. Cassandra was used because the set of queries used by the authorization and identity service can be accomplished without the use of joins. Therefore, designing the datastore to use Cassandra allows for it to scale easily by sharding user accounts and tokens across many nodes.
 
 #### Creation
 Creating a new CQL data store requires connecting to the database's host. Because Cassandra instances take substantially longer to startup than a simple CRUD application, the Cassandra host may not be up when attempting to create a new data store. To account for this in the design, a retry constructor is used that polls the database on a consistent interval until the database connection can succeed. The design does not use exponential or linear backoff because the CRUD application must have access to the data store before it can be operational.
