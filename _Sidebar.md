@@ -1,4 +1,5 @@
 ## [Express](Home)
+## [Quick Start Guide](Quick-Start-Guide)
 ### Authorization / Identity Service
 #### [Documentation](Authorization-Docs-Service)
 * **[Configuration](Authorization-Docs-Configuration)**
