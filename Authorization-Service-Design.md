@@ -25,3 +25,5 @@ The revoke endpoint accepts HTTP calls at `/oauth2/revoke`. Incoming calls are d
 
 ### Register
 There are two registration endpoints: `Register` and `SubmitRegistration`. Register is designed to handle get requests and display a HTML interface for registering new accounts. This design allows for the easy creation of new accounts. However, the purpose of the design was to provide a default login page for use with the [Authorization Code Grant](https://tools.ietf.org/html/rfc6749#section-4.1). In the future, this will allow the login page to redirect to a URI provided by the developer using the [Authorization Service Command Line Interface](Authorization-Docs-CLI).
+
+The `SubmitRegistration` is designed to handle HTTP post requests. This provides an endpoint for developers to use to create new accounts to access protected endpoints for the APIs they are managing using a Kubernetes cluster running Express.
