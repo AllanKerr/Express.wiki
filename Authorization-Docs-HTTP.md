@@ -90,7 +90,7 @@ Example:
 The identity endpoints provide endpoints for creating and signing in to user accounts. These endpoints provide both an HTML GUI and HTTP POST endpoints.
 
 ### 1. Register
-The register endpoint is used to create new accounts. These accounts are given the `user` and `offline` scopes by default. Administrator accounts can be created by adding additional scopes to existing accounts using the [authorization command line interface](https://github.com/AllanKerr/Express/wiki/Authorization-Command-Line-Interface#3-user-add-scope).
+The register endpoint is used to create new accounts. These accounts are given the `user` and `offline` scopes by default. Administrator accounts can be created by adding additional scopes to existing accounts using the [authorization command line interface](Authorization-Docs-CLI).
 
 The GUI can be accessed at `/oauth2/register`:
 
