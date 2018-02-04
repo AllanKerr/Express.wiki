@@ -1,6 +1,6 @@
 # Endpoints Configuration Specification
 
-When developers deploy application containers, there is a set of endpoints that they want to expose to the public. The design choice was made to use a configuration file over a client library to allow developers to expose endpoints for application containers written in any language. This choice was also made to avoid introducing coupling between the Services project and the application containers deployed using it.
+When developers deploy application containers, there is a set of endpoints that they want to expose to the public. The design choice was made to use a configuration file over a client library to allow developers to expose endpoints for application containers written in any language. This choice was also made to avoid introducing coupling between Express and the application containers it manages.
 
 # File Specification
 To minimize the time spent creating configuration files, a simple `.yaml` specification was designed to define exposed endpoints. This consists of the `endpoints` key and an array of paths as the value. When endpoints are exposed, they are always prefixed with the name provided to the `deploy` operation to avoid path conflicts.
