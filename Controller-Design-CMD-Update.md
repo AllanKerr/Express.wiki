@@ -33,7 +33,7 @@ All updaters implement the [Updater interface](https://github.com/AllanKerr/Serv
 
 ### Deployment Updater
 
-![Container Updater](https://github.com/AllanKerr/Express/blob/master/docs/images/uml/container-update.png)
+![Container Update](https://github.com/AllanKerr/Express/blob/master/docs/images/uml/container-update.png)
 
 The [DeploymentUpdater](https://github.com/AllanKerr/Services/blob/master/express-controller/express-controller/kube/updater_deployment.go) is designed to rollout new instances if the image is updated. An updated image is the only parameter that will result in a deployment update. The deployment has been designed to accept a `ContainerUpdate` which is an update configuration for the deployment container rather than the Kubernetes deployment as a whole. This design decision was made because only parameters that modify the container are accepted.
 
@@ -42,6 +42,8 @@ The update process occurs inside of a `RetryOnConflict` block. This ensures that
 To complete the update, the deployment updater uses the [client-go library](https://github.com/kubernetes/client-go) and the update name to fetch the most recent version of the Kubernetes deployment. The container update is then applied to the fetched configuration. The resulting configuration is then sent using the [client-go library](https://github.com/kubernetes/client-go) to attempt an update. A successful update will result in the [Kubernetes rollout process](https://kubernetes.io/docs/tasks/run-application/rolling-update-replication-controller/) while a failed update will result in a retry.
 
 ### Autoscaler Updater
+
+![Autoscaler Update](https://github.com/AllanKerr/Express/blob/master/docs/images/uml/autoscaler-update.png)
 
 The [AutoscalerUpdater](https://github.com/AllanKerr/Services/blob/master/express-controller/express-controller/kube/updater_autoscaler.go) is designed to update the minimum and maximum number of instances of the application container. The design uses the `AutoscalerUpdate` which is an update configuration for the Kubernetes HorizontalPodAutoscalerSpec rather than the entire Kubernetes HorizontalPodAutoscaler because the autoscaler metadata should not be updated after being deployed.
 
