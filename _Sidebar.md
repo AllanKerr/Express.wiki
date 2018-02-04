@@ -15,7 +15,6 @@
 
 ## Design
 ### Authorization / Identity Service
-#### [Design](Temp)
 * **[Command Line Interface](Authorization-Design-CLI)**
 * **[Application Core](Authorization-Design-Core)**
 * **[Authorization and Identity](Temp)**
