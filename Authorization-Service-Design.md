@@ -50,4 +50,4 @@ The design of the data store adapter is based on mapping the Fosite calls to Cas
 * [Default Client](https://github.com/AllanKerr/Express/blob/master/containers/authorization/app/oauth2/client.go)
 * [Default Session](https://github.com/AllanKerr/Express/blob/master/containers/authorization/app/oauth2/session.go)
 
-The default user, client, and session structures provides an implementation for their corresponding [Fosite](https://github.com/ory/fosite interfaces. This is required for the design because the library does not provide concrete implementations for these interfaces.
+The default user, client, and session structures provide an implementation for their corresponding [Fosite](https://github.com/ory/fosite interfaces. This is required for the design because the library does not provide concrete implementations for these interfaces.
