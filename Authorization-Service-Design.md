@@ -14,6 +14,7 @@ The HTTP controller is responsible handling incoming HTTP calls and delegating t
 The token endpoint accepts HTTP calls at the `/oauth2/token` endpoint. This implements the following OAuth2 grants:
 * [Resource Owner Password Credentials Grant](https://tools.ietf.org/html/rfc6749#section-4.3)
 * [Client Credentials Grant](https://tools.ietf.org/html/rfc6749#section-4.4)
+* [Refresh Grant](https://tools.ietf.org/html/rfc6749#section-6)
 
 Support for the [Authorization Code Grant](https://tools.ietf.org/html/rfc6749#section-4.1) and [Implicit Grant](https://tools.ietf.org/html/rfc6749#section-4.2) will be added in future releases to offer better support for web applications. This will allow the built-in login endpoint to be used followed by a redirect to the provided client URI.
 
