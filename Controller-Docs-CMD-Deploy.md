@@ -4,10 +4,10 @@ The deploy operation is designed to allow developers to deploy application conta
 
 ## Command
 
-The deploy command is made available to developers through the `services` executable.
+The deploy command is made available to developers through the `express-controller` executable.
 
 ```
-services deploy <name> <image> [flags]
+express-controller deploy <name> <image> [flags]
 
 Flags:
     --endpoint-config string   The configuration file for protecting the deployed API.
