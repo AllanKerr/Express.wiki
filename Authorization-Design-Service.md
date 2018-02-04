@@ -18,4 +18,4 @@ The authorization service is designed as a CRUD application. To provide a base t
 ## Authorization and Identity Service
 The authorization and identity service is built on top of the [Application Core](Authorization-Design-Service#application-core) and provides an OAuth2 service along with registration and login endpoints.
 
-* **[Authorization and Identity Service Design](Authorization-Design)**
+* **[Authorization and Identity Service Design](Authorization-Service-Design)**
