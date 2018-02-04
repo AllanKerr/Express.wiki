@@ -9,6 +9,7 @@ This is accomplished through two main components: the Express services that run 
 ## Architecture Overview
 ![Architecture Overview](https://github.com/AllanKerr/Express/blob/master/docs/images/overview.png)
 
+### Routing
 Public requests to the system come in through the load balancer. NGINX is used for load balancer with a round-robin load balancing policy. When Express is first installed on a Kubernetes cluster, the only endpoints that are publicly exposed are for the Authorization and Identity service.
 * [Authorization and Identity Service Endpoints](https://github.com/AllanKerr/Express/wiki/Authorization-Docs-HTTP)
 
