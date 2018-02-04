@@ -8,8 +8,7 @@ The authorization service is started using the command line interface's `host` c
 
 ## HTTP Controller
 
-The HTTP controller is responsible for handling incoming HTTP calls and delegating them to the [Fosite](https://github.com/ory/fosite) library.
-
+The HTTP controller is responsible for handling incoming HTTP calls and delegating them to the [Fosite](https://github.com/ory/fosite) library. It uses the configuration passed in by the [Authorization Service Command Line Interface](Authorization-Docs-CLI).
 ### Token
 The token endpoint accepts HTTP calls at the `/oauth2/token` endpoint. This implements the following OAuth2 grants:
 * [Resource Owner Password Credentials Grant](https://tools.ietf.org/html/rfc6749#section-4.3)
