@@ -31,3 +31,5 @@ All components in the architecture overview diagram that are coloured blue are d
 * Deployed Application Containers
 
 To ensure that the round-robin policy used by the load balancer evenly distributes load across all the nodes in the Kubernetes cluster, all horizontally scalable services are given an [inter-pod anti-affinity](https://kubernetes.io/docs/concepts/configuration/assign-pod-node/#inter-pod-affinity-and-anti-affinity-beta-feature). This ensures that, when load increases, new instances will favour nodes that do not have an existing instance running on them.
+
+Having an inter-pod anti-affinity breaks the Kubernetes abstraction of abstracting over the number of physical machines. However, an anti-affinity is required because the deployed application containers are provided by developers using the Express project. Because of this, their CPU and memory usage is unknown making it impossible to define accurate resource requests or limits.
