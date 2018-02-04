@@ -21,3 +21,13 @@ The NGINX load balancer handles all request routing. The request routing is desi
 * **Unprotected Endpoints.** Unprotected endpoints are endpoints exposed in the endpoints configuration file provided by a developer that do not require any scopes. These requests are immediately routed to one of the instances of the developer's application container.
 * **Protected Endpoints.** Protected endpoints are endpoints exposed in the endpoints configuration file provided by a developer that have one or more required scopes. These requests are handled using the [ngx_http_auth_request_module](http://nginx.org/en/docs/http/ngx_http_auth_request_module.html). This involves stripping the request body and proxy passing the request header with the bearer token to the authorization service's `/oauth2/introspect` endpoint. The authorization service then performs token introspection. If introspection fails 401 unauthorized is returned to the NGINX load balancer. If introspection succeeds then the user ID and validated scopes are passed back to the NGINX load balancer. In this case, the bearer token in the header is replaced with the user ID and user scopes and proxy passed to the deployed application container.
 * **Not Found.** If a URL isn't found then the request is proxy passed to the internal default handler service that provides error pages for common HTTP error codes.
+
+### Scalability
+
+All components in the architecture overview diagram that are coloured blue are designed to scale horizontally. This includes the following components:
+* Load Balancer
+* Authorization / Identity Service
+* Database
+* Application Container
+
+To ensure that the round-robin policy used by the load balancer evenly distributes load across all the nodes in the Kubernetes cluster, all horizontally scalable services are given an [inter-pod anti-affinity](https://kubernetes.io/docs/concepts/configuration/assign-pod-node/#inter-pod-affinity-and-anti-affinity-beta-feature). This ensures that, when load increases, new instances will favour nodes that do not have an existing instance running on them.
