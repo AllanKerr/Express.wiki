@@ -27,6 +27,8 @@ AutoscalerUpdate {
 
 ## Updaters
 
+![Object Updater Interface](https://github.com/AllanKerr/Express/blob/master/docs/images/uml/updater.png)
+
 All updaters implement the [Updater interface](https://github.com/AllanKerr/Services/blob/master/express-controller/express-controller/kube/updater.go) which requires `GetModifiers` implementers to return a list of the names of the leaf values that will result in an update and `Update` which takes the update configuration.
 
 ### Deployment Updater
