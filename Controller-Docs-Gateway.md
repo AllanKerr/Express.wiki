@@ -1,9 +1,12 @@
-# Services
+# Express Controller
 
-The `services` executable is offered to allow developers to deploy, list, update and teardown application containers using the Services project. This is offered as part of the `gateway-controller`.
+The Express Controller is the command line interface to allow developers to deploy, list, update and teardown application containers on a Kubernetes cluster with Express installed.
+
+## Downloading
+The `express-controller` executable can be downloaded from the most recent [Release](https://github.com/AllanKerr/Express/releases).
 
 ## Building
-The `services` executable can be built manually from the [`gateway-controller`](https://github.com/AllanKerr/Services/tree/master/gateway-controller) directory using the `make` command. Manual building requires `golang` to be installed on the system.
+If you want to build the `express-controller` yourself it can be built manually from the [`express-controller`](https://github.com/AllanKerr/Services/tree/master/gateway-controller) directory using the `make` command. Manual building requires `golang` to be installed on the system.
 
 ## Commands
 The `services` executable offers four commands for automatically configuring the gateway to run application containers.
