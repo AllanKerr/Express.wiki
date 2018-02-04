@@ -1,5 +1,5 @@
 # Authorization / Identity Service Documentation
-The authorization and identity service provides the services for creating accounts and authorizing accounts. This is done using OAuth2 for authorization along with additional endpoints for managing user identity.
+The authorization and identity service provides the services for creating and authorizing accounts. This is done using OAuth2 for authorization along with additional login and registration endpoints for managing user identity.
 
 ## Configuration
 When the Express project is first installed on a Kubernetes cluster, the developer is responsible for performing basic configuration. This involves supplying secure client credentials when using the system in production and creating the default OAuth2 client for both production and development.
