@@ -78,6 +78,8 @@ The last step is to create the endpoints that are exposed to the public to allow
 
 ## Transactions
 
+![Transactions UML Diagram](https://github.com/AllanKerr/Express/blob/master/docs/images/uml/transaction.png)
+
 After the deploy handler applies the provided parameters to the default configurations for the deployment, service, autoscaler, and Ingress configurations, the configurations are deployed using transactions.
 
 This is accomplished using the [`AutoscalerTransaction`](https://github.com/AllanKerr/Services/blob/master/express-controller/express-controller/kube/transaction_autoscaler.go), [`DeploymentTransaction`](https://github.com/AllanKerr/Services/blob/master/express-controller/express-controller/kube/transaction_deployment.go), [`IngressTransaction`](https://github.com/AllanKerr/Services/blob/master/express-controller/express-controller/kube/transaction_ingress.go), and [`ServiceTransaction`](https://github.com/AllanKerr/Services/blob/master/express-controller/express-controller/kube/transaction_service.go). Each of these transactions implements the [`Transaction interface`](https://github.com/AllanKerr/Services/blob/master/express-controller/express-controller/kube/transaction.go) to allow transactions to be executed and rolled back.
