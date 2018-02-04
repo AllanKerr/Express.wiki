@@ -6,7 +6,7 @@
 * **[Express Controller Documentation](Controller-Docs-Gateway)**
 
 ## Design
-* **[Architecture](Architecture)
+* **[Architecture](Architecture)**
 * **[Authorization / Identity Service Design](Authorization-Design-Service)**
 * **[Express Controller Design](Controller-Design-Gateway)**
 
