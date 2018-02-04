@@ -36,4 +36,14 @@ The default OAuth2 client used by the provided login and registration endpoints.
 --set authorization.config.client_secret=<secret>
 ```
 
+## Deploying API's
+
+With Express configured on your Kubernetes cluster, API's and web applications can be deployed using the `express-controller` command line interface. The executable can be downloaded from the most recent release.
+
+* **[Express Controller Download](https://github.com/AllanKerr/Express/releases)**
+
+Any application that has been containerized using Docker can be deployed using the `express-controller`. Details on using the `express-controller` to manage application containers can be found in the documentation.
+
+* **[Documentation](Controller-Docs-Gateway)**
+
 
