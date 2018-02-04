@@ -30,6 +30,15 @@ All components in the architecture overview diagram that are coloured blue are d
 * Database
 * Deployed Application Containers
 
+#### Node Assignment
 To ensure that the round-robin policy used by the load balancer evenly distributes load across all the nodes in the Kubernetes cluster, all horizontally scalable services are given an [inter-pod anti-affinity](https://kubernetes.io/docs/concepts/configuration/assign-pod-node/#inter-pod-affinity-and-anti-affinity-beta-feature). This ensures that, when load increases, new instances will favour nodes that do not have an existing instance running on them.
 
 Having an inter-pod anti-affinity breaks the Kubernetes abstraction of abstracting over the number of physical machines. However, an anti-affinity is required because the deployed application containers are provided by developers using the Express project. Because of this, their CPU and memory usage is unknown making it impossible to define accurate resource requests or limits. Without being able to accurately define resource limits, having one pod per machine yielded the best performance during load testing.
+
+#### Scaling Thresholds
+Scaling for the following components is handled using [horizontal pod autoscalers](https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/):
+* Load Balancer
+* Authorization / Identity Service
+* Deployed Application Containers
+
+Horizontal scaling is based on having a CPU utilization of over 50% the requested amount. This design choice often results in pre-mature scaling. However, over-scaling is restricted by the pod anti-affinity which ensures there will never by more than one instance of a service per node. A CPU utilization of 50% was chosen for the threshold due to the variable startup times of deployed application containers. Because these are provided by developers through the Express Controller, their startup time is unknown to the Express system. Having a lower threshold allows for increased load to be handled more reliably for application containers with longer startup times.
