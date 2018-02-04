@@ -1,3 +1,8 @@
+# Data
+The raw data produced as a result of this test plan can be found below:
+* [**Raw Data**](https://github.com/AllanKerr/Express/tree/master/integration-testing/data)
+
+# Test Plan
 ## Table of Contents
 1. [Test Plan Identifier](Testing#1-test-plan-identifier)
 1. [Introduction](Testing#2-introduction)
@@ -14,7 +19,6 @@
 1. [Staffing and Training](Testing#13-staffing-and-training)
 1. [Schedule](Testing#14-schedule)
 1. [Approvals](Testing#15-approvals)
-1. [Data](Testing#data)
 
 ## 1. Test-Plan Identifier
 This test plan has the ID: **Express.Testing.Integration.1**.
@@ -222,5 +226,3 @@ Testing will be completed by February 18, 2018. Testing may continue beyond this
 
 ## 15. Approvals
 No approvals are required for this test plan.
-
-# Data
