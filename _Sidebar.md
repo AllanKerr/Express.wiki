@@ -14,7 +14,7 @@
 * **[HTTP Interface](Authorization-Docs-HTTP)**
 
 ## Design
-### [Architecture](Controller-Design-Gateway)
+### [Architecture](Architecture)
 ### Authorization / Identity Service
 * **[Command Line Interface](Authorization-Design-CLI)**
 * **[Application Core](Authorization-Design-Core)**
