@@ -28,6 +28,6 @@ All components in the architecture overview diagram that are coloured blue are d
 * Load Balancer
 * Authorization / Identity Service
 * Database
-* Application Container
+* Deployed Application Containers
 
 To ensure that the round-robin policy used by the load balancer evenly distributes load across all the nodes in the Kubernetes cluster, all horizontally scalable services are given an [inter-pod anti-affinity](https://kubernetes.io/docs/concepts/configuration/assign-pod-node/#inter-pod-affinity-and-anti-affinity-beta-feature). This ensures that, when load increases, new instances will favour nodes that do not have an existing instance running on them.
