@@ -42,3 +42,5 @@ The data store adapter implements that data store interface required by the [Fos
 * Sessions
     * Access Tokens
     * RefreshTokens
+
+The design of the data store adapter is based on mapping the Fosite calls to Cassandra queries for data persistence. This is done using [GoCQLX](https://github.com/scylladb/gocqlx) to eliminate the chance of syntax errors when writing the CQL queries.
