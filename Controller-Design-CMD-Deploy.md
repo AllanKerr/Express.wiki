@@ -4,9 +4,9 @@ The design of the deploy operation is based on a transaction model where a trans
 
 ## Deploy Handler
 
-The [`Deploy Handler`](https://github.com/AllanKerr/Services/blob/master/gateway-controller/gateway-controller/cmd/handlers/handler_deploy.go) is responsible for managing managing the deploy operation to ensure that the entire deploy is successful or none of it is performed.  
+The [`Deploy Handler`](https://github.com/AllanKerr/Services/blob/master/express-controller/express-controller/cmd/handlers/handler_deploy.go) is responsible for managing managing the deploy operation to ensure that the entire deploy is successful or none of it is performed.  
 
-The deploy handler is given a reference to the [`Kube Client`](https://github.com/AllanKerr/Services/blob/master/gateway-controller/gateway-controller/kube/client.go) when it is created. This client uses the local configuration for the running Kubernetes cluster to allow the deploy handler to communicate with the cluster through the [client-go library](https://github.com/kubernetes/client-go).
+The deploy handler is given a reference to the [`Kube Client`](https://github.com/AllanKerr/Services/blob/master/express-controller/express-controller/kube/client.go) when it is created. This client uses the local configuration for the running Kubernetes cluster to allow the deploy handler to communicate with the cluster through the [client-go library](https://github.com/kubernetes/client-go).
 
 
 ### 1. Create Service
