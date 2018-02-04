@@ -5,3 +5,13 @@ The authorization service provides an OAuth2 implementation built using the [Fos
 ## Entry
 
 The authorization service is started using the command line interface's `host` command. This results in the creation of a new App and DataStore and passes them to the HTTPController's constructor.
+
+## HTTP Controller
+
+The HTTP controller is responsible handling incoming HTTP calls and delegating them to the [Fosite](https://github.com/ory/fosite) library.
+
+### Token
+The token endpoint accepts HTTP calls at the `/oauth2/token` endpoint. This implements the following OAuth2 grants:
+* [Resource Owner Password Credentials Grant](https://tools.ietf.org/html/rfc6749#section-4.3)
+* [Client Credentials Grant](https://tools.ietf.org/html/rfc6749#section-4.4)
+
