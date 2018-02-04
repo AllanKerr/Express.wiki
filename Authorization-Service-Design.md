@@ -30,3 +30,8 @@ The `SubmitRegistration` is designed to handle HTTP post requests. This provides
 
 ### Login
 The design of the login endpoints, `Login` and `SubmitLogin` is identical to that of the registration endpoints. These endpoints are available as `GET` and `POST` requests respectively at `/oauth2/login`. This design allows for future support for the [Authorization Code Grant](https://tools.ietf.org/html/rfc6749#section-4.1) while still providing support for logging into accounts to access protected endpoints using the `SubmitLogin` POST handler.
+
+### Introspect
+The introspect endpoint is accessible at `/oauth2/introspect` and allows for access and refresh tokens to be validated. This includes checking both validity of the token and its scopes. This endpoint does not implement the [OAuth2 Token Introspection Standard](https://tools.ietf.org/html/rfc7662).
+
+The endpoint's design is based on performing token introspection on bearer tokens passed in the `Authorization` header rather than a `POST` body as specified in the standard. This design allows for the Express reverse proxy to  perform introspection on requests to protected endpoints by stripping the body and forwarding the header to the authorization server. As a result, complete decoupling can be achieved between the API's developers deploy using the Express Controller and the internal authorization service used by Express.
