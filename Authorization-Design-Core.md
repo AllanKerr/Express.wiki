@@ -59,4 +59,4 @@ To support the CQL data store, a corresponding CQL schema was designed. This sch
 #### Creation
 To create a new schema, a directory is provided. The provided directory is searched for CQL files containing schema objects which are stored in the objects array to satisfy the interface requirements. 
 
-Although schema validation is performed by the data store, the CQL schema is designed to only accept schema objects that contain a single object definition. More than one object definition in a single file will result in an error. For CQL schemas, a single object is defined as a single table, keyspace, index or index.
+Although schema validation is performed by the data store, the CQL schema is designed to only accept schema files that contain a single object definition. More than one object definition in a single file will result in an error. For CQL schemas, a single object is defined as a single table, keyspace, index or index.
