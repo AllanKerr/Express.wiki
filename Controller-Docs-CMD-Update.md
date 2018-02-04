@@ -4,10 +4,10 @@ The update command allows developers to update previously deployed application c
 
 ## Command
 
-The update command is made available to developers through the `services` executable.
+The update command is made available to developers through the `express-controller` executable.
 
 ```
-services update <name> [flags]
+express-controller update <name> [flags]
 
 Flags:
       --endpoint-config string   The configuration file for accessing the deployed API.
