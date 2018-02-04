@@ -18,7 +18,7 @@
 ### Authorization / Identity Service
 * **[Command Line Interface](Authorization-Design-CLI)**
 * **[Application Core](Authorization-Design-Core)**
-* **[Authorization and Identity](Temp)**
+* **[Authorization and Identity](Authorization-Service-Design)**
 ### Express-Controller
 * **Commands**
     * **[Deploy](Controller-Design-CMD-Deploy)**
