@@ -4,10 +4,10 @@ The teardown command allows developers to delete previously deployed application
 
 ## Command
 
-The teardown command is made available to developers through the `services` executable.
+The teardown command is made available to developers through the `express-controller` executable.
 
 ```
-services teardown <name>
+express-controller teardown <name>
 ```
 
 ## Parameters
