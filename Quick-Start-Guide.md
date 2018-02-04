@@ -15,3 +15,25 @@ Helm must be installed and configured on the Kubernetes cluster before Express c
 * You must have the `helm` client installed on your local machine.
 * You must have Tiller running on the Kubernetes cluster.
 
+## Initialize Express
+
+Once you have access to a Kubernetes cluster, Helm can be used to install Express. This can be done by executing the following command on your local machine where `<nodes>` is the number of nodes in the Kubernetes cluster the Express installation should utilize. For a production deployment the [Credentials](Quick-Start-Guide#Credentials) should be changed.
+```
+helm install --set global.maxReplicas=<nodes> https://github.com/AllanKerr/Express/releases/download/v1.0.0-alpha.1/express-helm-v1.0.0-alpha.1.tgz
+```
+
+### Credentials
+For use in production it is recommended to provide credentials for the OAuth2 client and system secret used by the authorization and identity service. This can be done by adding the following variables to the `helm install` command.
+
+The 32 byte system secret.
+```
+--set authorization.config.system_secret=<secret>
+```
+
+The default OAuth2 client used by the provided login and registration endpoints.
+```
+--set authorization.config.client_id=<id>
+--set authorization.config.client_secret=<secret>
+```
+
+
