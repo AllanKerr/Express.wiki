@@ -4,10 +4,10 @@ The list command allows developers to list their deployed application containers
 
 ## Command
 
-The deploy command is made available to developers through the `services` executable.
+The deploy command is made available to developers through the `express-controller` executable.
 
 ```
-services list
+express-controller list
 ```
 
 ## Parameters
