@@ -33,6 +33,8 @@ All updaters implement the [Updater interface](https://github.com/AllanKerr/Serv
 
 ### Deployment Updater
 
+![Container Updater](https://github.com/AllanKerr/Express/blob/master/docs/images/uml/container-update.png)
+
 The [DeploymentUpdater](https://github.com/AllanKerr/Services/blob/master/express-controller/express-controller/kube/updater_deployment.go) is designed to rollout new instances if the image is updated. An updated image is the only parameter that will result in a deployment update. The deployment has been designed to accept a `ContainerUpdate` which is an update configuration for the deployment container rather than the Kubernetes deployment as a whole. This design decision was made because only parameters that modify the container are accepted.
 
 The update process occurs inside of a `RetryOnConflict` block. This ensures that if multiple updates occur simultaneously, the one the experiences an update will retry rather than fail. This design is required to eliminate concurrency issues which would result in partial updates and an inconsistent state.
