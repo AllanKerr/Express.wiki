@@ -1,6 +1,6 @@
 # Data
 The raw data produced as a result of this test plan can be found below:
-* [**Raw Data**](https://github.com/AllanKerr/Express/tree/master/integration-testing/data)
+* [Raw Data](https://github.com/AllanKerr/Express/tree/master/integration-testing/data)
 
 # Test Plan
 ## Table of Contents
