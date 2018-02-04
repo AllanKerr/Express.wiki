@@ -6,7 +6,7 @@ The authorization and identity service has been designed to achieve separation b
 * Authorization and identity interface
 
 ## Command Line Interface
-The command line interface has been designed to be the primary interface for developers to interact with the authorization and identity service. This is used to start or [configure](https://github.com/AllanKerr/Express/wiki/Authorization-Command-Line-Interface) the service.
+The command line interface has been designed to be the primary interface for developers to interact with the authorization and identity service. This is used to start or [configure](Authorization-Docs-CLI) the service.
 
 * **[Command Line Interface Design](Authorization-Design-CLI)**
 
