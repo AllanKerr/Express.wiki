@@ -4,7 +4,7 @@ The authorization and identity service provides a private developer command line
 * Add scopes to existing OAuth2 clients
 * Add scopes to existing users
 ## Commands
-After installing Express on a Kubernetes client, the command line interface can be accessed using the `authorization-cli.sh` scrip in the `/bin` directory.
+After installing Express on a Kubernetes client, the command line interface can be accessed using the `authorization-cli.sh` script in the `/bin` directory.
 
 ### 1. Create Client
 New clients can be created using the `client create` command. The only required arguments are the client identifier and client secret. An optional flag may be added to make the client [public](https://tools.ietf.org/html/rfc6749#section-2.1).
