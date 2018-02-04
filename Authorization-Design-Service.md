@@ -16,4 +16,4 @@ The authorization service is designed as a CRUD application. To provide a base t
 * **[Application Core Design](Authorization-Design-Core)**
 
 ## Authorization and Identity Service
-The authorization and identity service is built on top of the **Application Core**. It provides an OAuth2 implementation using [Fosite](https://github.com/ory/fosite) library.
+The authorization and identity service is built on top of the **[Application Core](Authorization-Design-Service#application-core)**. It provides an OAuth2 implementation using [Fosite](https://github.com/ory/fosite) library.
