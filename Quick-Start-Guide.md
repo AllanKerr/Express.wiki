@@ -17,7 +17,7 @@ Helm must be installed and configured on the Kubernetes cluster before Express c
 
 ## Initialize Express
 
-Once you have access to a Kubernetes cluster, Helm can be used to install Express. This can be done by executing the following command on your local machine where `<nodes>` is the number of nodes in the Kubernetes cluster the Express installation should utilize. For a production deployment the [Credentials](Quick-Start-Guide#Credentials) should be changed.
+Once you have access to a Kubernetes cluster, Helm can be used to install Express. This can be done by executing the following command on your local machine where `<nodes>` is the number of nodes in the Kubernetes cluster the Express installation should utilize. For a production deployment the [Credentials](Quick-Start-Guide#credentials) should be changed.
 ```
 helm install --set global.maxReplicas=<nodes> https://github.com/AllanKerr/Express/releases/download/v1.0.0-alpha.1/express-helm-v1.0.0-alpha.1.tgz
 ```
