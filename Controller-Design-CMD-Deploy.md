@@ -74,7 +74,7 @@ HorizontalPodAutoscaler {
 Inside `createAutoscaler`, the name of the deployment and the `app=name` name label are added to allow the autoscaler to locate the **Kubernetes** deployment it was created to manage. The minimum and maximum number of replicas are also provided. **If no user input was given then these are both set to 1**.
 
 ### 4. Create Endpoints
-The last step is to create the endpoints that are exposed to the public to allow access to the deployed application container. This process uses the endpoints .yaml parser to produce the set of [Kubernetes Ingress](https://kubernetes.io/docs/concepts/services-networking/ingress/) configurations [as detailed here](./endpoints-parsing.md).
+The last step is to create the endpoints that are exposed to the public to allow access to the deployed application container. This process uses the endpoints .yaml parser to produce the set of [Kubernetes Ingress](https://kubernetes.io/docs/concepts/services-networking/ingress/) configurations [as detailed here](Controller-Design-Endpoints).
 
 ## Transactions
 
