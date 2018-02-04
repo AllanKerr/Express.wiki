@@ -8,6 +8,9 @@ The `express-controller` executable can be downloaded from the most recent [Rele
 ## Building
 If you want to build the `express-controller` yourself it can be built manually from the [`express-controller`](https://github.com/AllanKerr/Express/tree/master/express-controller) directory using the `make` command. Manual building requires `golang` to be installed on the system.
 
+## Testing
+The unit tests for the `express-controller` can be run by cloning the project and running `make test` from the [`express-controller`](https://github.com/AllanKerr/Express/tree/master/express-controller) directory.
+
 ## Commands
 The `express-controller` executable offers four commands for managing application containers that are deployed to a cluster running Express.
 
