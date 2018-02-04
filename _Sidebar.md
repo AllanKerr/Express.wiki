@@ -14,14 +14,12 @@
 * **[HTTP Interface](Authorization-Docs-HTTP)**
 
 ## Design
+### [Architecture](Controller-Design-Gateway)
 ### Authorization / Identity Service
 * **[Command Line Interface](Authorization-Design-CLI)**
 * **[Application Core](Authorization-Design-Core)**
 * **[Authorization and Identity](Temp)**
-### Express Controller
-
-
-#### [Design](Controller-Design-Gateway)
+### Express-Controller
 * **Commands**
     * **[Deploy](Controller-Design-CMD-Deploy)**
     * **[List](Controller-Design-CMD-List)**
