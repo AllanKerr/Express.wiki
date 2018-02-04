@@ -1,9 +1,9 @@
-# Authorization / Identity Service Design
+# Authorization and Identity Service Design
 
 The authorization and identity service has been designed to achieve separation between the three main components:
-* Command line interface
-* HTTP and database functionality
-* Authorization and identity interface
+* Command Line Interface
+* HTTP and Database Functionality
+* Authorization and Identity Service
 
 ## Command Line Interface
 The command line interface has been designed to be the primary interface for developers to interact with the authorization and identity service. This is used to start or [configure](Authorization-Docs-CLI) the service.
@@ -15,4 +15,5 @@ The authorization service is designed as a CRUD application. To provide a base t
 
 * **[Application Core Design](Authorization-Design-Core)**
 
-## Authorization and Identity Interface
+## Authorization and Identity Service
+The authorization and identity service is built on top of the **Application Core**. It provides an OAuth2 implementation using [Fosite](https://github.com/ory/fosite) library.
