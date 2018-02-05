@@ -19,7 +19,7 @@
 * **[Command Line Interface](Authorization-Design-CLI)**
 * **[Application Core](Authorization-Design-Core)**
 * **[Authorization and Identity](Authorization-Service-Design)**
-### [Express-Controller](Express-Controller-Design)
+### [Express Controller](Express-Controller-Design)
 * **Commands**
     * **[Deploy](Controller-Design-CMD-Deploy)**
     * **[List](Controller-Design-CMD-List)**
