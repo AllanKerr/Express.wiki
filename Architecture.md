@@ -54,4 +54,4 @@ The Express Controller provides the command line interface to allow developers t
 * Deployed Applications
 
 ![Deployed Application](https://github.com/AllanKerr/Express/blob/master/docs/images/deploy.png)
-This diagram provides more detail of the Express system with a developer having deployed an application container named `Example` with two unprotected paths and two paths that require `user` scope. The instances in blue are instances of the application container the developer deployed.
+This diagram provides more detail of the Express system with a developer having deployed an application container named `Example` with two unprotected paths and two paths that require `user` scope. The instances in blue are instances of the application container the developer deployed. The service provides round-robin load balancing to the instances for requests proxy passed by the NGINX Ingress controller. The deployment manages replication of the instances, restarting the instances if they fail and rolling out new versions of the instance. The autoscaler is responsible for monitoring the CPU utilization of the instances to create or delete instances depending on the load.
