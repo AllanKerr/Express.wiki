@@ -54,3 +54,4 @@ The Express Controller provides the command line interface to allow developers t
 * Deployed Applications
 
 ![Deployed Application](https://github.com/AllanKerr/Express/blob/master/docs/images/deploy.png)
+This diagram provides more detail of the Express system with a developer having deployed an application container named `Example` with two unprotected paths and two paths that require `user` scope.
