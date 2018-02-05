@@ -52,3 +52,5 @@ Because of this, when Express is installed on a Kubernetes cluster, a Cassandra 
 The Express Controller provides the command line interface to allow developers to deploy, update and teardown application containers deployed to a cluster running Express. The components created by the Express Controller are as follows and shown in orange in the architecture overview diagram:
 * Routing Configurations
 * Deployed Applications
+
+![Deployed Application](https://github.com/AllanKerr/Express/blob/master/docs/images/deploy.png)
