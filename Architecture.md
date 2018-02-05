@@ -47,3 +47,8 @@ Horizontal scaling is based on having a CPU utilization of over 50% the requeste
 To ensure that the database can be scaled horizontally across multiple nodes, the design uses a Cassandra database. This is achieved using a [Stateful Set](https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/). However, this introduces two problems: [horizontal pod autoscalers](https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/) do not support stateful sets and Cassandra nodes have a substantial startup time making it difficult to handle spikes in load.
 
 Because of this, when Express is installed on a Kubernetes cluster, a Cassandra node is created on each machine within the cluster. This avoids the need to automatically scale the database up and down as load changes. To ensure that performance is not affected, a [Token Aware Load Balancing Policy](https://docs.datastax.com/en/developer/java-driver/3.1/manual/load_balancing/) is used by the authorization service.
+
+### Express Controller
+The Express Controller provides the command line interface to allow developers to deploy, update and teardown application containers deployed to a cluster running Express. The components created by the Express Controller are as follows and shown in orange in the architecture overview diagram:
+* Routing Configurations
+* Deployed Applications
