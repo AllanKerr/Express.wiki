@@ -1,4 +1,4 @@
-The Express controller provides the command line interface for developers to deploy, update and tear down their application containers. This controller is responsible for automatically reconfiguring the Express system giving developers the ability to rapidly deploy and update applications without the need to create or maintain configuration files.
+The Express Controller provides the command line interface for developers to deploy, update and tear down their application containers. This controller is responsible for automatically reconfiguring the Express system giving developers the ability to rapidly deploy and update applications without the need to create or maintain configuration files.
 
 ## Commands
 The automatic configuration of these four components is handled through four operations that developers can perform on the gateway controller.
