@@ -49,7 +49,6 @@ To ensure that the database can be scaled horizontally across multiple nodes, th
 Because of this, when Express is installed on a Kubernetes cluster, a Cassandra node is created on each machine within the cluster. This avoids the need to automatically scale the database up and down as load changes. To ensure that performance is not affected, a [Token Aware Load Balancing Policy](https://docs.datastax.com/en/developer/java-driver/3.1/manual/load_balancing/) is used by the authorization service.
 
 ### Express Controller
-### Express Controller
 When developers deploy application containers using the Express Controller, four components are automatically created and configured. These components for a **single** application container are shown below in green. The NGINX Ingress controller is the reverse proxy responsible for routing and is shared between all deployed application containers. The instances in blue represent the instances of the application container running on the cluster which may consist of one or more physical machines.
 
 ![Deployment Components](https://github.com/AllanKerr/Express/blob/master/docs/images/deploy.png)
