@@ -8,7 +8,7 @@
 ## Design
 * **[Architecture](Architecture)**
 * **[Authorization / Identity Service Design](Authorization-Design-Service)**
-* **[Express Controller Design](Controller-Design-Gateway)**
+* **[Express Controller Design](Express-Controller-Design)**
 
 ## Testing
 * **[Testing Plan](Testing)**
