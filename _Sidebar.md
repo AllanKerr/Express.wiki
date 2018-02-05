@@ -15,7 +15,7 @@
 
 ## Design
 ### [Architecture](Architecture)
-### Authorization / Identity Service
+### [Authorization / Identity Service](Authorization-Design-Service)
 * **[Command Line Interface](Authorization-Design-CLI)**
 * **[Application Core](Authorization-Design-Core)**
 * **[Authorization and Identity](Authorization-Service-Design)**
