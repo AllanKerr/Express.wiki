@@ -12,7 +12,7 @@ One major category of PaaS and BaaS solutions consists of commercial services li
 
 The second major category of PaaS and BaaS solutions consists of open source projects. Many of the projects are in still early in development; however, a few have been gaining popularity. Examples include Dokku, Flynn, and Deis. The primary problem with these solutions are that they focus on abstracting over the infrastructure without providing support for additional services. They allow for databases and applications to be deployed using single commands but lack solutions for extremely common tasks like authentication and user management [4]. As a result, developers that use them can save money and eliminate vendor lock-in but still end up spending a substantial amount of time re-inventing the wheel due to having to build services for user management. A couple solutions exist that do offer these additional services like Laravel Spark; however, they do so at the cost of no longer being language agnostic [3]. As a result, there is a significant gap in the market for open source PaaS and BaaS solutions.
 
-## Literature Review
+## Related Work
 
 ## Solution Description
 
