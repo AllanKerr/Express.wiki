@@ -34,7 +34,7 @@ The test driver was running the follow software:
 1. **[Locustfile.](https://github.com/AllanKerr/Express/blob/master/integration-testing/locustfile.py)** The Locustfile developed to model multiple users interacting with the test API.
 
 ### User Model
-To use this approach to test the Express services, a user model must be created to simulate the HTTP requests that a user might send. This user must interact with the test API and authorization / identity service in a pattern that simulates real use. To achieve this, the following model was developed.
+To use this approach to test the Express services, a user model was created to simulate the HTTP requests that a user might send. This user was designed to interact with the test API and authorization / identity service in a pattern simulating real use. To achieve this, the following model was developed.
 * **/searches/v1/list**
     * Weight: 30
 * **/campgrounds/v1/list**
@@ -48,7 +48,7 @@ To use this approach to test the Express services, a user model must be created 
 * **/oauth2/register**
     * Weight: 1
 
-With this model, the simulated users register accounts, login, refresh their access token, list the available campgrounds, list their requested searches and add new searches. These requests are sent randomly; however, requests with higher weights are sent more frequently.
+With this model, the simulated users register accounts, login, refresh their access token, list the available campgrounds, list their requested searches, and add new searches. These requests are sent randomly; however, requests with higher weights are sent more frequently.
 
 Common requests like listing the searches and campgrounds are weighted much higher to simulate a higher frequency. Logging in and refreshing a new token have much lower weights to reflect that they are performed less frequently. Registration occurs the least frequently; however, the simulated users must periodically re-register to avoid continually growing the list of searches which would skew latency due to the response size increasing as the test duration increases.
 
