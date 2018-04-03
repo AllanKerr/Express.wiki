@@ -9,6 +9,23 @@
 ## Solution Description
 
 ## Experimental Setup
+The goal of the evaluation setup was to evaluate the Express platform in a production environment with realistic traffic. Because of this, an approach based on separating the Express cluster from the test driver was used. 
+
+### Express Platform
+The Express platform was deployed to a Kubernetes cluster with 1 to 8 machines each with their own dedicated resources. Having their own dedicated resources allows the Express services to be tested in a production environment.
+#### Hardware
+1. Each machine in the cluster was a Compute Engine VM instance with 2 vCPU cores and 4 GB of memory.
+#### Software
+The machines running the Express platform met the following software requirements.
+1. **Kubernetes cluster.** A Kubernetes cluster running version 1.8.5 was deployed on the machines.
+1. **Helm.** The Helm server was initialized on the Kubernetes cluster using the Helm version v2.8.0.
+
+### Test Driver
+
+#### Software
+The test driver was running the follow
+1. **Python 3.0.**
+1. **Bash.**
 
 ## Results
 ![](https://github.com/AllanKerr/Express/blob/master/docs/images/evaluation/Regression.png)
