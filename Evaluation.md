@@ -29,7 +29,8 @@ Flynn is an emerging open source PaaS that abstracts over the underlying archite
 Laravel Spark is differs from the other solutions because it focuses more on offering services like account management and payment. However, it lacks many of the important features offered by other solutions like being language agnostic and providing automatic horizontal scalability. As a result, developers can save time and money for smaller scale projects but may run into problems when looking to incorporate libraries or tools that do not support PHP or scale up their application across multiple machines to handle a high number of users.
 
 ## Solution Description
-The Express platform offers an open source solution to these problems by abstracting over the underlying infrastructure with single command application deployment and autoscaling while also providing built in services like account management that almost all modern web applications rely on.
+The Express platform offers an open source solution to these problems by abstracting over the underlying infrastructure with single command application deployment and autoscaling while also providing built in services like account management that almost all modern web applications rely on. Express is a platform built on top of the open source Kubernetes project which allows it to be deployed to any cloud or bare metal hosting provider. Using Kubernetes as a base also gives developers additional power to easily modify the underlying infrastructure if their needs exceed beyond what is offered by Express.
+
 
 
 ## Experimental Setup
