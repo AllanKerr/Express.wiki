@@ -1,6 +1,9 @@
-# An Evaluation of Horizontal Scalability
+# An Evaluation of the Express Platform's Ability to Scale Horizontally
 
 ## Introduction
+One of the major focuses in software development has been a shift towards rapid application development. This corresponds to the emergence and growth in the popularity of platforms as a service (PaaS) and backends as a service (BaaS). Platforms as a service allow for applications to be deployed without having to worry about any of the underlying architecture. This often comes in the form of one-click deployment and automatic server provisioning. These services abstract over the architecture that web applications and APIs run on to allow developers to focus more directly on building their applications. Backends as a service provide an additional layer of abstraction by automatically providing additional services like database and user account management. As a result, these services allow developers to devote even more time towards developing the unique aspects of their applications rather than re-inventing the wheel. The rapid growth in the popularity of PaaS and BaaS solutions suggest that there is significant amongst the development community. 
+
+Express is a platform that provides a platform as a service (PaaS) with a focus on allowing rapid development of web applications and application program interfaces (API). It provides 
 
 ## Literature Review
 
