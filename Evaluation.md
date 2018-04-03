@@ -14,18 +14,42 @@ The goal of the evaluation setup was to evaluate the Express platform in a produ
 ### Express Platform
 The Express platform was deployed to a Kubernetes cluster with 1 to 8 machines each with their own dedicated resources. Having their own dedicated resources allows the Express services to be tested in a production environment.
 #### Hardware
-1. Each machine in the cluster was a Compute Engine VM instance with 2 vCPU cores and 4 GB of memory.
+1. Each machine in the cluster was a Compute Engine VM instance with 2 vCPU cores and 4 GB of memory in the us-central1-a zone.
 #### Software
 The machines running the Express platform met the following software requirements.
-1. **Kubernetes cluster.** A Kubernetes cluster running version 1.8.5 deployed using Google Kubernetes Engine with master nodes isolated from worker nodes.
-1. **Helm.** The Helm server was initialized on the Kubernetes cluster using the Helm version v2.8.0.
+1. **Kubernetes 1.8.5.** A Kubernetes cluster running version 1.8.5 deployed using Google Kubernetes Engine with master nodes isolated from worker nodes.
+1. **Helm v2.8.0.** The Helm server was initialized on the Kubernetes cluster using the Helm version v2.8.0.
+1. **[Test API v1.0.](https://hub.docker.com/r/allankerr/api/)** The test API developed to evaluate this project was deployed to the Express platform. The public v1.0 published to Docker Hub was deployed to the Express platform.
 
 ### Test Driver
-
+The test driver was run on a separate machine that communicates with the Express services over HTTP. Using this approach ensured that the test driver did not have any impact on the performance of the Express platform running on the cluster. 
+#### Hardware
+1. The test driver was run on a Google Compute Engine instance with 16 vCPU cores and 16 GB of memory in the northamerica-northeast1-a zone.
 #### Software
-The test driver was running the follow
+The test driver was running the follow software:
+1. **Bash 3.2.57(1)-release.**
 1. **Python 3.0.**
-1. **Bash.**
+1. **[Locust v0.8.1.](https://github.com/AllanKerr/locust)** The public Locust v0.8.1 fork developed specifically for these experiments with support for additional data logging. This was run in distributed mode with 1 master and 16 slaves.
+1. **[Locustfile](https://github.com/AllanKerr/Express/blob/master/integration-testing/locustfile.py) The Locustfile developed to model multiple users interacting with the test API.
+
+### User Model
+To use this approach to test the Express services, a user model must be created to simulate the HTTP requests that a user might send. This user must interact with the test API and authorization / identity service in a pattern that simulates real use. To achieve this, the following model was developed.
+* **/searches/v1/list**
+    * Weight: 30
+* **/campgrounds/v1/list**
+    * Weight: 30
+* **/searches/v1/add**
+    * Weight: 15
+* **/oauth2/login**
+    * Weight: 2
+* **/oauth2/refresh**
+    * Weight: 2
+* **/oauth2/register**
+    * Weight: 1
+
+With this model, the simulated users register accounts, login, refresh their access token, list the available campgrounds, list their requested searches and add new searches. These requests are sent randomly; however, requests with higher weights are sent more frequently.
+
+Common requests like listing the searches and campgrounds are weighted much higher to simulate a higher frequency. Logging in and refreshing a new token have much lower weights to reflect that they are performed less frequently. Registration occurs the least frequently; however, the simulated users must periodically re-register to avoid continually growing the list of searches which would skew latency due to the response size increasing as the test duration increases.
 
 ## Results
 ![](https://github.com/AllanKerr/Express/blob/master/docs/images/evaluation/Regression.png)
