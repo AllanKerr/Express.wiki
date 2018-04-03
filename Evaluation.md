@@ -30,7 +30,7 @@ The test driver was running the follow software:
 1. **Bash 3.2.57(1)-release.**
 1. **Python 3.0.**
 1. **[Locust v0.8.1.](https://github.com/AllanKerr/locust)** The public Locust v0.8.1 fork developed specifically for these experiments with support for additional data logging. This was run in distributed mode with 1 master and 16 slaves.
-1. **[Locustfile](https://github.com/AllanKerr/Express/blob/master/integration-testing/locustfile.py) The Locustfile developed to model multiple users interacting with the test API.
+1. **[Locustfile.](https://github.com/AllanKerr/Express/blob/master/integration-testing/locustfile.py)** The Locustfile developed to model multiple users interacting with the test API.
 
 ### User Model
 To use this approach to test the Express services, a user model must be created to simulate the HTTP requests that a user might send. This user must interact with the test API and authorization / identity service in a pattern that simulates real use. To achieve this, the following model was developed.
