@@ -1,15 +1,17 @@
-# Introduction
+# An Evaluation of Horizontal Scalability
 
-# Literature Review
+## Introduction
 
-# Background
+## Literature Review
 
-# Solution Description
+## Background
 
-# Experimental Setup
+## Solution Description
 
-# Results
+## Experimental Setup
 
-# Future Work
+## Results
 
-# Conclusions
+## Future Work
+
+## Conclusions
