@@ -52,43 +52,31 @@ With this model, the simulated users register accounts, login, refresh their acc
 
 Common requests like listing the searches and campgrounds are weighted much higher to simulate a higher frequency. Logging in and refreshing a new token have much lower weights to reflect that they are performed less frequently. Registration occurs the least frequently; however, the simulated users must periodically re-register to avoid continually growing the list of searches which would skew latency due to the response size increasing as the test duration increases.
 
-### Experiment Preparation
-All preparation was performed from the single machine the test driver is run on. The preparation assumes that the environmental needs in section 11 have been met. It is also required that the [express-controller executable and Express v1.0.0-alpha.1 archive have been downloaded](https://github.com/AllanKerr/Express/releases) to the single test machine from the Releases section of the Express Github repository.
+### Procedure
+All preparation was performed from the single machine the test driver is run on with all the hardware and software requirements met on the test driver and Express platform cluster.
 
-#### Cluster Reset
-The Kubernetes cluster must be in a consistent state when starting each set of experiments. This can be accomplished by performing the following tasks. These tasks are only necessary if the testing tasks have already been performed on the cluster.
+#### Initialization
+The cluster was put in a consistent state when starting each set of experiments. This was accomplished by performing the following tasks.
 
-1. Remove the previously deployed application using `express-controller teardown testapi`.
-1. Remove the Express environment from the cluster using `helm delete terrifying-bronco`.
-1. Remove all persistent volume claims using `kubectl delete pvc terrifying-bronco-database-0`.
-1. Remove all persistent volumes using `kubectl delete pv terrifying-bronco-database-0`.
-1. Wait until `No resources found.` is shown when using `kubectl get pods`.
+1. Removing the previously deployed application using `express-controller teardown testapi`.
+1. Removing the Express environment from the cluster using `helm delete express-test`.
+1. Removing all persistent volume claims using `kubectl delete pvc express-test-database-0`.
+1. Removing all persistent volumes using `kubectl delete pv express-test-database-0`.
+1. Waiting until `No resources found.` is shown when using `kubectl get pods`.
 
-#### Cluster Setup
-The Kubernetes cluster must be prepared for running the testing tasks. This can be done by performing the following tasks.
-1. Navigate to the root directory of the Express v1.0.0-alpha.1 download in `bash`.
-1. Add the Express environment to the cluster using `helm install --replace --name terrifying-bronco ./express/`.
-1. Wait until all pods are ready when using `kubectl get pods`.
-1. Deploy the test  CRUD API using `express-controller deploy testapi allankerr/api --port 8080 --max X --endpoint-config ./containers/api/endpoints.yaml`. The parameter `max` must be changed to the number of nodes in the cluster. 
-1. Wait until all pods are ready when using `kubectl get pods`.
-1. Create a new `admin` OAuth2 client for the authorization service using `./bin/authorization-cli.sh client create admin demo-password`.
-1. Add the `user` scope to the `admin` OAuth2 client using `./bin/authorization-cli.sh scope add admin user`.
-1. Wait until the cluster is stable by ensuring the horizontal pod autoscalers do not have `<unknown>` targets when using `kubectl get hpa`.
-
-### Experiment Procedure
-With the cluster fully configured for running the tests, the test procedure can be executed. This is handled by the Locust test driver by completing the following steps.
-1. Navigate to the `/integration-testing` directory of the Express v1.0.0-alpha.1 download in `bash`.
-1. Execute the command `locust --host=https://<cluster-ip>` substituting `<cluster-ip>` for the IP address or domain name of the the Kubernetes cluster being used.
-1. Open a web browser and navigate to `http://localhost:8089`.
-1. Enter 20,000 as the number of users to simulate and 1 as the hatch rate and click `Start Swarming`. The Locust test driver will now automatically perform the user simulation.
-1. The test driver should stopped when either of the cutoff criteria are met:
-    * **Average sliding-window response time.** The average sliding-window response time exceeds 500 ms.
-    * **Request Failures.** The proportion of failed requests exceeds 2%.
-1. After stopping the test driver, the statistics should be downloaded by going to the Locust download's tab in the web browser and downloading the following.
+#### Experiment
+With the cluster in its initialization state, the experiment procedure was executed. This was performed using the Locust test driver by completing the following steps.
+1. Navigating to the `/integration-testing` directory of the Express v1.0.0-alpha.1 download in `bash`.
+1. Executing the command `locust --host=https://<cluster-ip>` substituting `<cluster-ip>` for the IP address or domain name of the the Kubernetes cluster being used.
+1. Opening a web browser and navigate to `http://localhost:8089`.
+1. Entering 20,000 as the number of users to simulate and 1 as the hatch rate and clicking `Start Swarming` to start the user simulation.
+1. Stopping the test driver when either of the cutoff criteria were met:
+    * **Average sliding-window response time.** The average sliding-window response time exceeded 500 ms.
+    * **Request Failures.** The proportion of failed requests exceeded 2%.
+1. After stopping the test driver, the statistics were recorded from the Locust download's tab in the web browser by downloading the following files.
     * request statistics CSV
     * response time distribution CSV
     * exceptions CSV
-1. Save the statistics in a new directory along with a text document containing the number of machines in the cluster that the test was performed on.
 
 ## Results
 ![](https://github.com/AllanKerr/Express/blob/master/docs/images/evaluation/Regression.png)
