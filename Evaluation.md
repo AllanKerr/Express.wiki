@@ -19,6 +19,9 @@ In this section, existing PaaS and Baas solutions will be analyzed to see their 
 ### Heroku
 Heroku is one of the most popular language agnostic PaaS solutions. It abstracts over the infrastructure and deployment by providing a command line interface for single command deployment. It also supports automatic scaling and database management. The primary issue is in the form of cost with the hosting of an application and database for professionals starting at $25 and $50 per month respectively [5]. These costs can quickly become prohibitive. Even with these high costs, Heroku lacks solutions for common services like user account management instead requiring developers to design their own solution.
 
+### Firebase
+Firebase is a popular BaaS solution that offers a higher level of abstraction that Heroku. It saves developers time by offering services like user authentication and push notifications in addition to abstracting over the infrastructure and deployment of applications. However, these conveniences come at the cost of vendor lock-in and being subject to sudden price changes. Firebase offers proprietary closed source database, hosting and user management solutions and have complete control over pricing. One user reported sudden pricing changes causing their expenses to increase 7000% overnight [6] which has the potential to put a company out of business if they cannot afford to redesign their applications to switch away from proprietary services.
+
 ## Solution Description
 
 ## Experimental Setup
@@ -109,3 +112,4 @@ A simple linear regression was calculated to predict the platform's ability to h
 3. https://spark.laravel.com/
 4. http://www.jancarloviray.com/blog/paas-comparison-2017-dokku-flynn-deis-kubernetes-docker-swarm/
 5. https://www.heroku.com/pricing
+6. https://startupsventurecapital.com/firebase-costs-increased-by-7-000-81dc0a27271d
