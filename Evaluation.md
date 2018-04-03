@@ -31,6 +31,7 @@ Laravel Spark is differs from the other solutions because it focuses more on off
 ## Solution Description
 The Express platform offers an open source solution to these problems by abstracting over the underlying infrastructure with single command application deployment and autoscaling while also providing built in services like account management that almost all modern web applications rely on. Express is a platform built on top of the open source Kubernetes project which allows it to be deployed to any cloud or bare metal hosting provider. Using Kubernetes as a base also gives developers additional power to easily modify the underlying infrastructure if their needs exceed beyond what is offered by Express.
 
+![](images/evaluation/Overview.png)
 
 
 ## Experimental Setup
