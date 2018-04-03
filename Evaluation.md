@@ -19,6 +19,7 @@ The Express platform was deployed to a Kubernetes cluster with 1 to 8 machines e
 The machines running the Express platform met the following software requirements.
 1. **Kubernetes 1.8.5.** A Kubernetes cluster running version 1.8.5 deployed using Google Kubernetes Engine with master nodes isolated from worker nodes.
 1. **Helm v2.8.0.** The Helm server was initialized on the Kubernetes cluster using the Helm version v2.8.0.
+1. **[Express v1.0.0-alpha.1.](https://github.com/AllanKerr/Express/releases)** The initial Express platform's alpha release was installed on the cluster.
 1. **[Test API v1.0.](https://hub.docker.com/r/allankerr/api/)** The test API developed to evaluate this project was deployed to the Express platform. The public v1.0 published to Docker Hub was deployed to the Express platform.
 
 ### Test Driver
@@ -52,10 +53,10 @@ With this model, the simulated users register accounts, login, refresh their acc
 Common requests like listing the searches and campgrounds are weighted much higher to simulate a higher frequency. Logging in and refreshing a new token have much lower weights to reflect that they are performed less frequently. Registration occurs the least frequently; however, the simulated users must periodically re-register to avoid continually growing the list of searches which would skew latency due to the response size increasing as the test duration increases.
 
 ### Experiment Preparation
-All preparation will be performed from the single test machine. The preparation assumes that the environmental needs in section 11 have been met. It is also required that the [express-controller executable and Express v1.0.0-alpha.1 archive have been downloaded](TODO) to the single test machine from the Releases section of the Express Github repository.
+All preparation was performed from the single machine the test driver is run on. The preparation assumes that the environmental needs in section 11 have been met. It is also required that the [express-controller executable and Express v1.0.0-alpha.1 archive have been downloaded](https://github.com/AllanKerr/Express/releases) to the single test machine from the Releases section of the Express Github repository.
 
 #### Cluster Reset
-The Kubernetes cluster must be in a consistent state when starting the tasks. This can be accomplished by performing the following tasks. These tasks are only necessary if the testing tasks have already been performed on the cluster.
+The Kubernetes cluster must be in a consistent state when starting each set of experiments. This can be accomplished by performing the following tasks. These tasks are only necessary if the testing tasks have already been performed on the cluster.
 
 1. Remove the previously deployed application using `express-controller teardown testapi`.
 1. Remove the Express environment from the cluster using `helm delete terrifying-bronco`.
