@@ -53,7 +53,7 @@ With this model, the simulated users register accounts, login, refresh their acc
 Common requests like listing the searches and campgrounds are weighted much higher to simulate a higher frequency. Logging in and refreshing a new token have much lower weights to reflect that they are performed less frequently. Registration occurs the least frequently; however, the simulated users must periodically re-register to avoid continually growing the list of searches which would skew latency due to the response size increasing as the test duration increases.
 
 ### Procedure
-All preparation was performed from the single machine the test driver is run on with all the hardware and software requirements met on the test driver and Express platform cluster.
+The experiment procedure was performed from the single machine the test driver was run on with all the hardware and software requirements met on the test driver and Express platform cluster. The initialization and experiment steps were performed 40 times with the cluster size starting with at 1 physical machine and being increased by 1 physical machine after performing 5 trials at the respective cluster size.
 
 #### Initialization
 The cluster was put in a consistent state when starting each set of experiments. This was accomplished by performing the following tasks.
