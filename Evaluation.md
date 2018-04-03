@@ -17,7 +17,7 @@ The Express platform was deployed to a Kubernetes cluster with 1 to 8 machines e
 1. Each machine in the cluster was a Compute Engine VM instance with 2 vCPU cores and 4 GB of memory.
 #### Software
 The machines running the Express platform met the following software requirements.
-1. **Kubernetes cluster.** A Kubernetes cluster running version 1.8.5 was deployed on the machines.
+1. **Kubernetes cluster.** A Kubernetes cluster running version 1.8.5 deployed using Google Kubernetes Engine with master nodes isolated from worker nodes.
 1. **Helm.** The Helm server was initialized on the Kubernetes cluster using the Helm version v2.8.0.
 
 ### Test Driver
