@@ -22,6 +22,14 @@ Heroku is one of the most popular language agnostic PaaS solutions. It abstracts
 ### Firebase
 Firebase is a popular BaaS solution that offers a higher level of abstraction that Heroku. It saves developers time by offering services like user authentication and push notifications in addition to abstracting over the infrastructure and deployment of applications. However, these conveniences come at the cost of vendor lock-in and being subject to sudden price changes. Firebase offers proprietary closed source database, hosting and user management solutions and have complete control over pricing. One user reported sudden pricing changes causing their expenses to increase 7000% overnight [6] which has the potential to put a company out of business if they cannot afford to redesign their applications to switch away from proprietary services.
 
+### Flynn
+Flynn is an emerging open source PaaS that abstracts over the underlying architecture by allowing single command deployment of applications and databases. This allows developers to keep costs significantly lower than Heroku and Firebase while also avoiding vendor lock-in. However, Flynn does not provide any solutions for common services like user account management meaning developers have to invest time into developing user account models for their database, endpoints for sign in and registration, and security for their authorized endpoints.
+
+### Laravel Spark
+
+
+https://flynn.io/docs/docker
+
 ## Solution Description
 
 ## Experimental Setup
