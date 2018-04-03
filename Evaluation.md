@@ -14,8 +14,10 @@ The second major category of PaaS and BaaS solutions consists of open source pro
 
 ## Related Work
 
-In this section, existing PaaS and Baas solutions will be analyzed to see their benefits and shortcomings. This will focus on both commercial and open source solutions.
+In this section, existing PaaS and Baas solutions will be analyzed to see their benefits and shortcomings. This focuses on both commercial and open source solutions.
 
+### Heroku
+Heroku is one of the most popular language agnostic PaaS solutions. It abstracts over the infrastructure and deployment by providing a command line interface for single command deployment. It also supports automatic scaling and database management. The primary issue is in the form of cost with the hosting of an application and database for professionals starting at $25 and $50 per month respectively [5]. These costs can quickly become prohibitive. Even with these high costs, Heroku lacks solutions for common services like user account management instead requiring developers to design their own solution.
 
 ## Solution Description
 
@@ -106,3 +108,4 @@ A simple linear regression was calculated to predict the platform's ability to h
 2. https://medium.freecodecamp.org/how-i-cut-my-heroku-cost-by-400-5b9d0220ce13
 3. https://spark.laravel.com/
 4. http://www.jancarloviray.com/blog/paas-comparison-2017-dokku-flynn-deis-kubernetes-docker-swarm/
+5. https://www.heroku.com/pricing
