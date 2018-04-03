@@ -73,7 +73,7 @@ The Express services are to be deployed to a Kubernetes cluster with 1 to 4 mach
 ### 6.2 Test Application
 To evaluate the Express environment, a test API needed to be developed to deploy within it. A CRUD API to accept scans for campgrounds within Canadian National Park was created for this purpose. 
 
-Although the API is capable of accepting and persisting scan requests, actual scanning would require a supporting web scraping service. This accompanying service was not because it would have no impact on the results of the tests due to having no public interface, having to perform scheduled scans independent of the number of requests and development time constraints.
+Although the API is capable of accepting and persisting scan requests, actual scanning would require a supporting web scraping service. This accompanying service was not used because it would have no impact on the results of the tests due to having no public interface with scheduled scans being performed independently from the number of requests and development time constraints.
 
 The test API has the following endpoints.
 1. **/campgrounds/v1/add** Allows an account with **admin** scope to add a new campground including the that can be included in scan requests.
