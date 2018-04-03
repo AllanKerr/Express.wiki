@@ -14,6 +14,9 @@ The second major category of PaaS and BaaS solutions consists of open source pro
 
 ## Related Work
 
+In this section, existing PaaS and Baas solutions will be analyzed to see their benefits and shortcomings. This will focus on both commercial and open source solutions.
+
+
 ## Solution Description
 
 ## Experimental Setup
