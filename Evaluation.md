@@ -36,7 +36,7 @@ The Express platform offers an open source solution to these problems by abstrac
 The Express platform consists of four main components: a load balancer and gateway router, an authorization and identity service, the authorization and identity database, and the applications deployed by the user. 
 
 ### Load Balancer and Gateway Router
-
+Express uses NGINX for load balancing and routing. When Express is running on a cluster with multiple machines there is a cluster
 
 ## Experimental Setup
 The goal of the evaluation setup was to evaluate the Express platform in a production environment with realistic traffic. Because of this, an approach based on separating the Express cluster from the test driver was used. 
