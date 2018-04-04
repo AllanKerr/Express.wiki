@@ -29,14 +29,17 @@ Flynn is an emerging open source PaaS that abstracts over the underlying archite
 Laravel Spark is differs from the other solutions because it focuses more on offering services like account management and payment. However, it lacks many of the important features offered by other solutions like being language agnostic and providing automatic horizontal scalability. As a result, developers can save time and money for smaller scale projects but may run into problems when looking to incorporate libraries or tools that do not support PHP or scale up their application across multiple machines to handle a high number of users.
 
 ## Solution Description
-The Express platform offers an open source solution to these problems by abstracting over the underlying infrastructure with single command application deployment and autoscaling while also providing built in services like account management that almost all modern web applications rely on. Express is a platform built on top of the open source Kubernetes project which allows it to be deployed to any cloud or bare metal hosting provider. Using Kubernetes as a base also gives developers additional power to easily modify the underlying infrastructure if their needs exceed beyond what is offered by Express.
+The Express platform offers an open source solution to the shortcomings of the related works by abstracting over the underlying infrastructure with single command application deployment and autoscaling while also providing built in services like account management. Express is a platform built on top of the open source Kubernetes project which allows it to be deployed to any cloud or bare metal hosting provider. Using Kubernetes as a base also gives developers additional power to easily modify the underlying infrastructure if their needs exceed what is offered by Express.
 
 ![](images/evaluation/Overview.png)
 
-The Express platform consists of four main components: a load balancer and gateway router, an authorization and identity service, the authorization and identity database, and the applications deployed by the user. 
+The Express platform solves these problems using four main components: a load balancer and gateway router, an authorization and identity service, an authorization and identity database, and the applications deployed by the user. 
 
 ### Load Balancer and Gateway Router
-Express uses NGINX for load balancing and routing. When Express is running on a cluster with multiple machines there is a cluster
+Express uses NGINX for load balancing and routing with one instance running per machine in the cluster. The load balancer and gateway router is vital for providing both automatic scalability and user management. It is responsible for load balancing requests between multiple instances of the authorization and identity service as well as user deployed applications. This allows applications deployed by developers using the command line interface to seamlessly scale across multiple physical machines in the cluster without requiring any management of the underlying platform or architecture.
+
+The gateway router also plays a vital role in providing seamless user management and security without developers having to worry about protecting their deployed applications or APIs. 
+
 
 ## Experimental Setup
 The goal of the evaluation setup was to evaluate the Express platform in a production environment with realistic traffic. Because of this, an approach based on separating the Express cluster from the test driver was used. 
