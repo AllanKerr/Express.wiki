@@ -44,11 +44,13 @@ The gateway router also plays a vital role in providing seamless user management
 The authorization and identity service provides the built in endpoints for account login, registration and token verification. This services means that developers do not have to do any work in order to get access to user account management thus allowing them to focus purely on developing their applications. Having this built into Express also means that it can be explicitly designed to scale horizontally. It is built on top of a Cassandra database allowing for both data redundancy to avoid loss if a machine in the cluster goes down and to ensure the platform scales horizontally. 
 
 ### Command Line Interface
-The command line interface provides the necessary abstraction required for developers to deploy, update, and remove their applications with a single command. It ensures that the load balancer and gateway router get properly configured to both forward and authorize requests to developer deployed applications.
+The command line interface provides the necessary abstraction required for developers to deploy, update, and remove their applications with a single command. It ensures that the load balancer and gateway router get properly configured to both forward and authorize requests to developer deployed applications. It is also important for creating the necessary deployments and autoscalers to ensure that the number of user deployed application instances can be increased and decreased as the load on the platform in terms of number of requests per second changes.
 
 As a result, the load balancer and gateway router, authorization and identity service, and command line interface work together to ensure that Express offers a solution that solves the problems currently faced by existing PaaS and BaaS solutions. All three are required to ensure that horizontal scalability, user management, and deployment are all offered at a sufficient level of abstraction to allow developers to focus on rapid develop of the elements that make their applications unique.
 
 ## Experimental Setup
+To evaluate the success of Express in its promise of offering automatic horizontal scalability, user management, and 
+
 The goal of the evaluation setup was to evaluate the Express platform in a production environment with realistic traffic. Because of this, an approach based on separating the Express cluster from the test driver was used. 
 
 ### Express Platform
