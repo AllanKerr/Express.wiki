@@ -29,7 +29,7 @@ Flynn is an emerging open source PaaS that abstracts over the underlying archite
 Laravel Spark is differs from the other solutions because it focuses more on offering services like account management and payment. However, it lacks many of the important features offered by other solutions like being language agnostic and providing automatic horizontal scalability. As a result, developers can save time and money for smaller scale projects but may run into problems when looking to incorporate libraries or tools that do not support PHP or scale up their application across multiple machines to handle a high number of users.
 
 ## Solution Description
-The Express platform offers an open source solution to the shortcomings of the related works by abstracting over the underlying infrastructure with single command application deployment and autoscaling while also providing built in services like account management. Express is a platform built on top of the open source Kubernetes project which allows it to be deployed to any cloud or bare metal hosting provider. Using Kubernetes as a base also gives developers additional power to easily modify the underlying infrastructure if their needs exceed what is offered by Express.
+The Express platform offers an open source solution to the shortcomings of the related works by abstracting over the underlying infrastructure with single command application deployment and autoscaling while also providing built in services like account management. Express is a platform built on top of the open source Kubernetes project which allows it to be language agnostic via containerization and deployed to any cloud or bare metal hosting provider. Using Kubernetes as a base also gives developers additional power to easily modify the underlying infrastructure if their needs exceed what is offered by Express.
 
 ![](images/evaluation/Overview.png)
 
@@ -46,6 +46,7 @@ The authorization and identity service provides the built in endpoints for accou
 ### Command Line Interface
 The command line interface provides the necessary abstraction required for developers to deploy, update, and remove their applications with a single command. It ensures that the load balancer and gateway router get properly configured to both forward and authorize requests to developer deployed applications.
 
+As a result, the load balancer and gateway router, authorization and identity service, and command line interface work together to ensure that Express offers a solution that solves the problems currently faced by existing PaaS and BaaS solutions. All three are required to ensure that horizontal scalability, user management, and deployment are all offered at a sufficient level of abstraction to allow developers to focus on rapid develop of the elements that make their applications unique.
 
 ## Experimental Setup
 The goal of the evaluation setup was to evaluate the Express platform in a production environment with realistic traffic. Because of this, an approach based on separating the Express cluster from the test driver was used. 
