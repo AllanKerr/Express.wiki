@@ -33,12 +33,18 @@ The Express platform offers an open source solution to the shortcomings of the r
 
 ![](images/evaluation/Overview.png)
 
-The Express platform solves these problems using four main components: a load balancer and gateway router, an authorization and identity service, an authorization and identity database, and the applications deployed by the user. 
+The Express platform solves these problems using three main components: a load balancer and gateway router, an authorization and identity service, and the Express command line interface.
 
 ### Load Balancer and Gateway Router
 Express uses NGINX for load balancing and routing with one instance running per machine in the cluster. The load balancer and gateway router is vital for providing both automatic scalability and user management. It is responsible for load balancing requests between multiple instances of the authorization and identity service as well as user deployed applications. This allows applications deployed by developers using the command line interface to seamlessly scale across multiple physical machines in the cluster without requiring any management of the underlying platform or architecture.
 
-The gateway router also plays a vital role in providing seamless user management and security without developers having to worry about protecting their deployed applications or APIs. 
+The gateway router also plays a vital role in providing seamless user management and security without developers having to worry about protecting their deployed applications. When developers deploy their applications, they can provide public endpoints configurations to specify which endpoints should be exposed and which scopes they require. This allows the gateway router to intercept incoming request, check which scopes they require, and route them to the authorization and identity service to verify their access tokens before forwarding them to the developer deployed applications. As a result, developers can trust all traffic that reaches their deployed applications due to it having been filtered and authorized by the gateway router.
+
+### Authorization and Identity Service
+The authorization and identity service provides the built in endpoints for account login, registration and token verification. This services means that developers do not have to do any work in order to get access to user account management thus allowing them to focus purely on developing their applications. Having this built into Express also means that it can be explicitly designed to scale horizontally. It is built on top of a Cassandra database allowing for both data redundancy to avoid loss if a machine in the cluster goes down and to ensure the platform scales horizontally. 
+
+### Command Line Interface
+The command line interface provides the necessary abstraction required for developers to deploy, update, and remove their applications with a single command. It ensures that the load balancer and gateway router get properly configured to both forward and authorize requests to developer deployed applications.
 
 
 ## Experimental Setup
