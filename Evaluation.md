@@ -16,16 +16,12 @@ The second major category of PaaS and BaaS solutions consists of open source pro
 
 In this section, existing PaaS and Baas solutions will be analyzed to see their benefits and shortcomings. This focuses on both commercial and open source solutions.
 
-### Heroku
 Heroku is one of the most popular language agnostic PaaS solutions. It abstracts over the infrastructure and deployment by providing a command line interface for single command deployment. It also supports automatic scaling and database management. The primary issue is in the form of cost with the hosting of an application and database for professionals starting at $25 and $50 per month respectively [5]. These costs can quickly become prohibitive. Even with these high costs, Heroku lacks solutions for common services like user account management instead requiring developers to design their own solution.
 
-### Firebase
 Firebase is a popular BaaS solution that offers a higher level of abstraction that Heroku. It saves developers time by offering services like user authentication and push notifications in addition to abstracting over the infrastructure and deployment of applications. However, these conveniences come at the cost of vendor lock-in and being subject to sudden price changes. Firebase offers proprietary closed source database, hosting and user management solutions and have complete control over pricing. One user reported sudden pricing changes causing their expenses to increase 7000% overnight [6] which has the potential to put a company out of business if they cannot afford to redesign their applications to switch away from proprietary services.
 
-### Flynn
 Flynn is an emerging open source PaaS that abstracts over the underlying architecture by allowing single command deployment of applications and databases. This allows developers to keep costs significantly lower than Heroku and Firebase while also avoiding vendor lock-in by choosing their preferred host. However, it does not provide any solutions for common services like user account management meaning developers have to invest time into developing user account models for their database, endpoints for sign in and registration, and security for their authorized endpoints.
 
-### Laravel Spark
 Laravel Spark is differs from the other solutions because it focuses more on offering services like account management and payment. However, it lacks many of the important features offered by other solutions like being language agnostic and providing automatic horizontal scalability. As a result, developers can save time and money for smaller scale projects but may run into problems when looking to incorporate libraries or tools that do not support PHP or scale up their application across multiple machines to handle a high number of users.
 
 ## Solution Description
@@ -35,15 +31,12 @@ The Express platform offers an open source solution to the shortcomings of the r
 
 The Express platform solves these problems using three main components: a load balancer and gateway router, an authorization and identity service, and the Express command line interface.
 
-### Load Balancer and Gateway Router
 Express uses NGINX for load balancing and routing with one instance running per machine in the cluster. The load balancer and gateway router is vital for providing both automatic scalability and user management. It is responsible for load balancing requests between multiple instances of the authorization and identity service as well as user deployed applications. This allows applications deployed by developers using the command line interface to seamlessly scale across multiple physical machines in the cluster without requiring any management of the underlying platform or architecture.
 
 The gateway router also plays a vital role in providing seamless user management and security without developers having to worry about protecting their deployed applications. When developers deploy their applications, they can provide public endpoints configurations to specify which endpoints should be exposed and which scopes they require. This allows the gateway router to intercept incoming request, check which scopes they require, and route them to the authorization and identity service to verify their access tokens before forwarding them to the developer deployed applications. As a result, developers can trust all traffic that reaches their deployed applications due to it having been filtered and authorized by the gateway router.
 
-### Authorization and Identity Service
 The authorization and identity service provides the built in endpoints for account login, registration and token verification. This services means that developers do not have to do any work in order to get access to user account management thus allowing them to focus purely on developing their applications. Having this built into Express also means that it can be explicitly designed to scale horizontally. It is built on top of a Cassandra database allowing for both data redundancy to avoid loss if a machine in the cluster goes down and to ensure the platform scales horizontally. 
 
-### Command Line Interface
 The command line interface provides the necessary abstraction required for developers to deploy, update, and remove their applications with a single command. It ensures that the load balancer and gateway router get properly configured to both forward and authorize requests to developer deployed applications. It is also important for creating the necessary deployments and autoscalers to ensure that the number of user deployed application instances can be increased and decreased as the load on the platform in terms of number of requests per second changes.
 
 As a result, the load balancer and gateway router, authorization and identity service, and command line interface work together to ensure that Express offers a solution that solves the problems currently faced by existing PaaS and BaaS solutions. All three are required to ensure that horizontal scalability, user management, and deployment are all offered at a sufficient level of abstraction to allow developers to focus on rapid develop of the elements that make their applications unique.
