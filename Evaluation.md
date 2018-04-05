@@ -120,7 +120,16 @@ A simple linear regression was calculated to predict the platform's ability to h
 
 ## Discussion
 
+The Express platform has been released as a minimum viable platform as a service built on top of Kubernetes. By being built on top of Kubernetes, users of the platform are able to deploy it on any hosting provider whether it be a bare metal or cloud provider. Additionally, using Docker to containerize applications ensures that the platform is language agnostic to allow developers to develop web applications or APIs using their preferred languages and frameworks. These two features ensure that the Express platform is language agnostic and can be used at a much lower cost than commercial platforms due to not having to commit to proprietary services or technology.
+
+Similar to existing open source PaaS solutions like Flynn and Dokku, the Express platform supports the full application lifecycle using a simple command line interface. This allows developers to rapidly deploy, update, and teardown their applications and APIs within the platform using single commands. Existing open source PaaS solutions like Flynn have additional support for services like database management to easily deploy databases. In its current state, Express does not have explicit support for database management. Developers are responsible for configuring their own database containers and using the application lifecycle command line support. However, database management is on the Express road map.
+
+The real benefit of Express over existing open source PaaS solutions comes from the support for additional services specifically focusing on identity and authorization management. Almost all web applications and APIs involve user accounts and protected endpoints to restrict resources based on being signed in. 
+
+As a result, it offers  
+
 ## Future Work
+
 
 ## Conclusions
 
