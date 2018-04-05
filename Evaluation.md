@@ -134,7 +134,7 @@ Based on the Express platform's alpha release being a minimum viable PaaS soluti
 
 The first major feature on the roadmap is database management. Many of the open source PaaS solutions are based on support for many different databases. With Express, database management will be based on sharing one distributed database between all applications. This will be accomplished by provisioning password protected key spaces in the database on a per deployment basis. The credentials will then be injected into the deployments as environment variables to allow for connection without any configuration by developers. Using multiple independently protected key spaces will ensure that the data stored by different applications and APIs deployed by developers using Express will be isolated and protected.
 
-The next feature on the roadmap is based on providing better guarantees of performance. 
+The next feature on the roadmap is based on providing better guarantees of performance. While the evaluation of Express involved stress tests to ensure that it offers horizontal scalability without diminishing returns, the performance of the platform could be undermined by rogue applications and APIs or bad database queries. To help developers ensure that their applications and APIs do not degrade the performance of the platform, services to monitor for poorly performing database queries and applications and APIs that are using disproportionate amounts of the platforms resources. These services will help developers using the platform monitor, diagnose, and resolve performance problems.
 
 ## Conclusions
 
