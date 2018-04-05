@@ -136,6 +136,8 @@ The first major feature on the roadmap is database management. Many of the open 
 
 The next feature on the roadmap is based on providing better guarantees of performance. While the evaluation of Express involved stress tests to ensure that it offers horizontal scalability without diminishing returns, the performance of the platform could be undermined by rogue applications and APIs or bad database queries. To help developers ensure that their applications and APIs do not degrade the performance of the platform, services to monitor for poorly performing database queries and applications and APIs that are using disproportionate amounts of the platforms resources. These services will help developers using the platform monitor, diagnose, and resolve performance problems.
 
+Improvements for the authorization and identity service are also on the roadmap. In the alpha release of the Express platform, authorization and identity focuses on providing registration and login using publicly expose
+
 ## Conclusions
 
 ## References
