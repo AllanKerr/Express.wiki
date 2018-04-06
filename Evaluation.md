@@ -122,8 +122,8 @@ With the cluster in its initialization state, the experiment procedure was execu
 1. Opening a web browser and navigate to `http://localhost:8089`.
 1. Entering 20,000 as the number of users to simulate and 1 as the hatch rate and clicking `Start Swarming` to start the user simulation. 20,000 is an arbitrary number of users. Any number can be picked as long as the maximum number of requests per second exceeds what kind be handled by the Express platform when running on the maximum number of machine instances.
 1. Stopping the test driver when either of the cutoff criteria were met:
-    * **Average sliding-window response time.** The average sliding-window response time exceeded 500 ms.
-    * **Request Failures.** The proportion of failed requests exceeded 2%.
+    * The average sliding-window response time exceeded 500 ms.
+    * The proportion of failed requests exceeded 2%.
 1. After stopping the test driver, the statistics were recorded from the Locust download's tab in the web browser by downloading the following files.
     * request statistics CSV
     * response time distribution CSV
