@@ -140,7 +140,7 @@ The following documents shall be included:
 The testing tasks are to performed four times. First on a Kubernetes cluster consisting of a single physical or virtual machine. The tasks must then be repeated on the same cluster after the addition of another machine. This process will be performed until the testing tasks have been completed on clusters consisting of one, two, three and four machines.
 
 ### 10.1 Preparation
-All preparation will be performed from the single test machine. The preparation assumes that the environmental needs in section 11 have been met. It is also required that the [express-controller executable and Express v1.0.0-alpha.1 archive have been downloaded](TODO) to the single test machine from the Releases section of the Express Github repository.
+All preparation will be performed from the single test machine. The preparation assumes that the environmental needs in section 11 have been met. It is also required that the [express-controller executable and Express v1.0.0-alpha.1 archive have been downloaded](https://github.com/AllanKerr/Express/releases) to the single test machine from the Releases section of the Express Github repository.
 
 #### Cluster Reset
 The Kubernetes cluster must be in a consistent state when starting the tasks. This can be accomplished by performing the following tasks. These tasks are only necessary if the testing tasks have already been performed on the cluster.
