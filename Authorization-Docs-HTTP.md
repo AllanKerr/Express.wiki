@@ -117,7 +117,7 @@ The login endpoint is used to log in to existing accounts. The `user` and `offli
 
 The GUI can be accessed at `/oauth2/login`:
 
-![Registration GUI](https://github.com/AllanKerr/Express/blob/master/docs/images/login.png)
+![Registration GUI](/images/login.png)
 
 Direct requests can also be made using a **POST** request to `/oauth2/login`.
 ```
