@@ -27,13 +27,13 @@ AutoscalerUpdate {
 
 ## Updaters
 
-![Object Updater Interface](https://github.com/AllanKerr/Express/blob/master/docs/images/uml/updater.png)
+![Object Updater Interface](images/uml/updater.png)
 
 All updaters implement the [Updater interface](https://github.com/AllanKerr/Services/blob/master/express-controller/express-controller/kube/updater.go) which requires `GetModifiers` implementers to return a list of the names of the leaf values that will result in an update and `Update` which takes the update configuration.
 
 ### Deployment Updater
 
-![Container Update](https://github.com/AllanKerr/Express/blob/master/docs/images/uml/container-update.png)
+![Container Update](images/uml/container-update.png)
 
 The [DeploymentUpdater](https://github.com/AllanKerr/Services/blob/master/express-controller/express-controller/kube/updater_deployment.go) is designed to rollout new instances if the image is updated. An updated image is the only parameter that will result in a deployment update. The deployment has been designed to accept a `ContainerUpdate` which is an update configuration for the deployment container rather than the Kubernetes deployment as a whole. This design decision was made because only parameters that modify the container are accepted.
 
