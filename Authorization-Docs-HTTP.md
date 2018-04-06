@@ -94,7 +94,7 @@ The register endpoint is used to create new accounts. These accounts are given t
 
 The GUI can be accessed at `/oauth2/register`:
 
-![Registration GUI](https://github.com/AllanKerr/Express/blob/master/docs/images/register.png)
+![Registration GUI](images/register.png)
 
 Direct requests can also be made using a **POST** request to `/oauth2/register`.
 ```
