@@ -18,7 +18,6 @@ The raw data produced as a result of this test plan can be found below:
 1. [Responsibilities](Testing#12-responsibilities)
 1. [Staffing and Training](Testing#13-staffing-and-training)
 1. [Schedule](Testing#14-schedule)
-1. [Approvals](Testing#15-approvals)
 
 ## 1. Test-Plan Identifier
 This test plan has the ID: **Express.Testing.Integration.1**.
@@ -223,6 +222,3 @@ Testing will be performed by Allan Kerr; however, the tests can be performed by 
  
 ## 14. Schedule
 Testing will be completed by February 18, 2018. Testing may continue beyond this date; however, further testing will be performed on **Express v1.0.0-alpha.2** containing changes made to **Express v1.0.0-alpha.1** as a result of the tests.
-
-## 15. Approvals
-No approvals are required for this test plan.
