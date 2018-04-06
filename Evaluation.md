@@ -138,7 +138,7 @@ These results show that the Express platform was able to scale almost perfectly 
 
 ![](images/evaluation/Trial.png)
 
-Some stability problems were experienced at high resource utilizations as shown in the above graph of one of the 40 trials. All trials showed similar stability degradations at high resource utilizations.
+Some stability problems were experienced at high resource utilizations as shown in the above graph of one of the 40 trials. All trials showed similar stability degradations at high resource utilizations. At approximately 45 seconds in this trial, the cluster reached 90% CPU utilization. At this point, a consistent fluctuation in requests per second appears with significant dips at even intervals. Due to having limited resources, reduced stability was expected at higher resource utilizations but not to this extent. Logs suggest that the performance dips coincide to garbage collection in the Cassandra database used by the authorization and identity service for persisting accounts and access tokens.
 
 ## Discussion
 
