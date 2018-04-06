@@ -4,7 +4,7 @@ The teardown command is designed to use the same transaction model as the deploy
 
 ## Transactions
 
-![Transactions UML Diagram](https://github.com/AllanKerr/Express/blob/master/docs/images/uml/transaction.png)
+![Transactions UML Diagram](images/uml/transaction.png)
 
 The teardown command uses the [`AutoscalerTransaction`](https://github.com/AllanKerr/Express/blob/master/express-controller/express-controller/kube/transaction_autoscaler.go), [`DeploymentTransaction`](https://github.com/AllanKerr/Services/blob/master/express-controller/express-controller/kube/transaction_deployment.go), [`IngressTransaction`](https://github.com/AllanKerr/Services/blob/master/express-controller/express-controller/kube/transaction_ingress.go), and [`ServiceTransaction`](https://github.com/AllanKerr/Services/blob/master/express-controller/express-controller/kube/transaction_service.go). These transactions implement the [`Transaction interface`](https://github.com/AllanKerr/Services/blob/master/express-controller/express-controller/kube/transaction.go) to allow transactions to be executed and rolled back. However, only `Rollback` is used by the teardown command.
 
