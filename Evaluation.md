@@ -16,16 +16,20 @@ The second major category of PaaS and BaaS solutions consists of open source pro
 
 In this section, existing PaaS and Baas solutions will be analyzed to see their benefits and shortcomings. This focuses on both commercial and open source solutions.
 
+### Heroku
 Heroku is one of the most popular language agnostic PaaS solutions. It abstracts over the infrastructure and deployment by providing a command line interface for single command deployment. It also supports automatic scaling and database management. The primary issue is in the form of cost with the hosting of an application and database for professionals starting at $25 and $50 per month respectively [5]. These costs can quickly become prohibitive. Even with these high costs, Heroku lacks solutions for common services like user account management instead requiring developers to design their own solution.
 
+### Firebase
 Firebase is a popular BaaS solution that offers a higher level of abstraction that Heroku. It saves developers time by offering services like user authentication and push notifications in addition to abstracting over the infrastructure and deployment of applications. However, these conveniences come at the cost of vendor lock-in and being subject to sudden price changes. Firebase offers proprietary closed source database, hosting and user management solutions and have complete control over pricing. One user reported sudden pricing changes causing their expenses to increase 7000% overnight [6] which has the potential to put a company out of business if they cannot afford to redesign their applications to switch away from proprietary services.
 
+### Flynn
 Flynn is an emerging open source PaaS that abstracts over the underlying architecture by allowing single command deployment of applications and databases. This allows developers to keep costs significantly lower than Heroku and Firebase while also avoiding vendor lock-in by choosing their preferred host. However, it does not provide any solutions for common services like user account management meaning developers have to invest time into developing user account models for their database, endpoints for sign in and registration, and security for their authorized endpoints.
 
+### Laravel Spark
 Laravel Spark is differs from the other solutions because it focuses more on offering services like account management and payment. However, it lacks many of the important features offered by other solutions like being language agnostic and providing automatic horizontal scalability. As a result, developers can save time and money for smaller scale projects but may run into problems when looking to incorporate libraries or tools that do not support PHP or scale up their application across multiple machines to handle a high number of users.
 
 ## Solution Description
-The Express platform offers an open source solution to the shortcomings of the related works by abstracting over the underlying infrastructure with single command application deployment and autoscaling while also providing built in services like account management. Express is a platform built on top of the open source Kubernetes project which allows it to be language agnostic via containerization and deployed to any cloud or bare metal hosting provider. Using Kubernetes as a base also gives developers additional power to easily modify the underlying infrastructure if their needs exceed what is offered by Express.
+The Express platform offers an open source solution to the shortcomings of the related PaaS and BaaS solutions by abstracting over the underlying infrastructure with single command application deployment and autoscaling while also providing built in services like account management. The Express platform is built as a layer of abstraction on top of the open source Kubernetes project. As a result, its features consist of building on top of the deployments, stateful sets, ingress controllers, and autoscalers offered by Kubernetes. Using Kubernetes as a base allows Express to be language agnostic via containerization and deployed to any cloud or bare metal hosting provider. Additionally, this means that developers using Express can access the underlying infrastructure offered be Kubernetes to extend the platform if they find their needs extend beyond what is offered.
 
 ![](images/evaluation/Overview.png)
 
