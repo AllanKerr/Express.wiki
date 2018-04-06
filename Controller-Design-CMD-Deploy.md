@@ -78,7 +78,7 @@ The last step is to create the endpoints that are exposed to the public to allow
 
 ## Transactions
 
-![Transactions UML Diagram](https://github.com/AllanKerr/Express/blob/master/docs/images/uml/transaction.png)
+![Transactions UML Diagram](images/uml/transaction.png)
 
 After the deploy handler applies the provided parameters to the default configurations for the deployment, service, autoscaler, and Ingress configurations, the configurations are deployed using transactions.
 
