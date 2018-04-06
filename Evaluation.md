@@ -160,6 +160,8 @@ The next feature on the roadmap is based on providing better guarantees of perfo
 Improvements for the authorization and identity service are also on the roadmap. In the alpha release of the Express platform, authorization and identity focuses on providing registration and login using publicly exposed API endpoints. Login and registration pages exist for web applications but, in their current state, only return access tokens. Improved web application support will be added in the future to allow users of the Express platform to specify a redirect uniform resource locator (URL) attached to their client identifier. Additionally, they will be given the option to specify a static page URL from which the login and registration pages will be rendered to allow for customization of the login and registration pages.
 
 ## Conclusions
+With its alpha release, the Express platform has taken the first steps towards filling gap in the market left by existing commercial and open source PaaS solutions. It offers rapid deployment of applications and 
+
 
 ## References
 
