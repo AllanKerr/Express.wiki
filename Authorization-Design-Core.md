@@ -3,7 +3,7 @@ The authorization and identity service is designed as a CRUD application. This d
 
 ## [App](https://github.com/AllanKerr/Express/blob/master/containers/authorization/app/core/app.go)
 
-![App UML](https://github.com/AllanKerr/Express/blob/master/docs/images/uml/app.png)
+![App UML](images/uml/app.png)
 
 The first major component of the design is the app which is used to create a new CRUD application. The app maintains references to the two items required for a CRUD application: an HTTP router and a data store.
 
@@ -20,7 +20,7 @@ Initializing a CRUD application may take a long time due to waiting for the data
 
 ## [Data Store](https://github.com/AllanKerr/Express/blob/master/containers/authorization/app/core/datastore.go)
 
-![Data Store UML](https://github.com/AllanKerr/Express/blob/master/docs/images/uml/datastore.png)
+![Data Store UML](images/uml/datastore.png)
 
 The second major component is the data store. The data store is designed as interface to allow CRUD applications to be created with different databases ranging from in-memory data stores to Cassandra or PostgreSQL databases.
 
@@ -46,7 +46,7 @@ Cassandra schema operations like creating new tables, keyspaces, or indexes ofte
 
 ## [Schema](https://github.com/AllanKerr/Express/blob/master/containers/authorization/app/core/schema.go)
 
-![Schema UML](https://github.com/AllanKerr/Express/blob/master/docs/images/uml/schema.png)
+![Schema UML](images/uml/schema.png)
 
 Although some data stores may be schema-less, a database schema interface was designed to support databases that require schemas. The design uses an interface because the implementation of the schema may differ depending on the underlying database for which it is used. Schemas are not responsible for validating the objects they provide to the data store. Instead, validation is delegated to the data store to allow the underlying database to perform validation when attempting to create the schema object.
 
