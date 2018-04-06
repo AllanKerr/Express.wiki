@@ -7,7 +7,7 @@ Express is a project that can be installed on a Kubernetes cluster. It automatic
 This is accomplished through two main components: the Express services that run on the cluster and the Express Controller which provides the command line interface.
 
 ## Architecture Overview
-![Architecture Overview](https://github.com/AllanKerr/Express/blob/master/docs/images/overview.png)
+![Architecture Overview](images/overview.png)
 
 ### Routing
 Public requests to the system come in through the load balancer. NGINX is used for load balancer with a round-robin load balancing policy. When Express is first installed on a Kubernetes cluster, the only endpoints that are publicly exposed are for the Authorization and Identity service.
@@ -51,7 +51,7 @@ Because of this, when Express is installed on a Kubernetes cluster, a Cassandra 
 ## Express Controller
 When developers deploy application containers using the Express Controller, four components are automatically created and configured. These components for a **single** application container are shown below in green. The NGINX Ingress controller is the reverse proxy responsible for routing and is shared between all deployed application containers. The instances in blue represent the instances of the application container running on the cluster which may consist of one or more physical machines.
 
-![Deployment Components](https://github.com/AllanKerr/Express/blob/master/docs/images/deploy.png)
+![Deployment Components](images/deploy.png)
 
 1. **Deployment.** A [Kubernetes Deployment](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/) is created to manage the application container. This allows multiple instances of the container to seamlessly run across multiple machines, deployed application containers to be updated to different [Docker Images](https://docs.docker.com/get-started/part2/) with no downtime and for the deployed application to be automatically restarted in the event of an unexpected failure.
 2. **Autoscaler.** A [Kubernetes Horizontal Pod Autoscaler](https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/) is created to automatically scale the deployment based on CPU utilization. The autoscaler is responsible for monitoring the application instances created by the deployment and creating new instances if CPU utilization exceeds 80%.
