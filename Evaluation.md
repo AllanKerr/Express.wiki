@@ -136,6 +136,10 @@ A simple linear regression was calculated to predict the platform's ability to h
 
 These results show that the Express platform was able to scale almost perfectly as additional machines were added to the cluster without any diminishing returns. The y-intercept of 21.176 is hypothesized to be a result of being able to handle a greater number of requests running on a cluster of size one due to minimizing latency and network overhead from guaranteeing that all stages of the request are handled on the same machine.
 
+![](images/evaluation/Trial.png)
+
+Some stability problems were experienced at high resource utilizations as shown in the above graph of one of the 40 trials. All trials showed similar stability degradations at high resource utilizations.
+
 ## Discussion
 
 The Express platform has been released as a minimum viable PaaS built on top of Kubernetes. By being built on top of Kubernetes, users of the platform are able to deploy it on any hosting provider whether it be a bare metal or cloud provider. Additionally, using Docker to containerize applications ensures that the platform is language agnostic to allow developers to develop web applications or APIs using their preferred languages and frameworks. These two features ensure that the Express platform can be used at a much lower cost than commercial platforms due to not having to commit to proprietary services or technology.
