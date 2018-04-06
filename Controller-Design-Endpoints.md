@@ -4,7 +4,7 @@ Endpoints configuration `.yaml` files must be parsed when using the `deploy` and
 
 When requests to endpoints with scopes are made, the reverse proxy adds the required scopes as a header and forwards the access token to the authorization service. The reverse proxy is responsible for adding the headers to improve performance by removing the need for a path lookup to determine which scopes are required. However, [Kubernetes Ingress](https://kubernetes.io/docs/concepts/services-networking/ingress/) configurations only allow headers to be added using [annotations](https://github.com/kubernetes/ingress-nginx/blob/master/docs/user-guide/annotations.md) which apply to all paths in the Ingress configuration. Because of this, an Ingress configuration is required for each distinct set of scopes. While this may sound inefficient, all Ingress configurations are handled by a single [nginx ingress controller](https://github.com/kubernetes/ingress-nginx) meaning there is only a slight increase in overhead during deployment.  
 
-![File Parsing](https://github.com/AllanKerr/Express/blob/master/docs/images/file-parsing.png)
+![File Parsing](images/file-parsing.png)
 
 This diagram provides an example of the resulting Ingress configurations from parsing an `Endpoints-Configuration.yaml` file. The set of Ingress configurations is returned as the result of the parsing process.
 
