@@ -132,11 +132,14 @@ However, one of the most significant benefits of using Express is that integrati
 
 Based on the Express platform's alpha release being a minimum viable PaaS solution, there is a significant amount of future work on the roadmap. These features are targeted for the platform's beta release.
 
+### Database Management
 The first major feature on the roadmap is database management. Many of the open source PaaS solutions are based on support for many different databases. With Express, database management will be based on sharing one distributed database between all applications. This will be accomplished by provisioning password protected key spaces in the database on a per deployment basis. The credentials will then be injected into the deployments as environment variables to allow for connection without any configuration by developers. Using multiple independently protected key spaces will ensure that the data stored by different applications and APIs deployed by developers using Express will be isolated and protected.
 
+### Performance Monitoring
 The next feature on the roadmap is based on providing better guarantees of performance. While the evaluation of Express involved stress tests to ensure that it offers horizontal scalability without diminishing returns, the performance of the platform could be undermined by rogue applications and APIs or bad database queries. To help developers ensure that their applications and APIs do not degrade the performance of the platform, services to monitor for poorly performing database queries and applications and APIs that are using disproportionate amounts of the platforms resources. These services will help developers using the platform monitor, diagnose, and resolve performance problems.
 
-Improvements for the authorization and identity service are also on the roadmap. In the alpha release of the Express platform, authorization and identity focuses on providing registration and login using publicly expose
+### Account Management Page Customization
+Improvements for the authorization and identity service are also on the roadmap. In the alpha release of the Express platform, authorization and identity focuses on providing registration and login using publicly exposed API endpoints. Login and registration pages exist for web applications but, in their current state, only return access tokens. Improved web application support will be added in the future to allow users of the Express platform to specify a redirect uniform resource locator (URL) attached to their client identifier. Additionally, they will be given the option to specify a static page URL from which the login and registration pages will be rendered to allow for customization of the login and registration pages.
 
 ## Conclusions
 
