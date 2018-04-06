@@ -50,14 +50,13 @@ The command line interface provides the necessary abstraction required for devel
 As a result, the load balancer and gateway router, authorization and identity service, and command line interface work together to ensure that Express offers a solution that solves the problems currently faced by existing PaaS and BaaS solutions. All three are required to ensure that horizontal scalability, user management, and deployment are all offered at a sufficient level of abstraction to allow developers to focus on rapid develop of the elements that make their applications unique.
 
 ## Experimental Setup
-To evaluate the success of Express in its promise of offering automatic horizontal scalability, user management, and 
-
-The goal of the evaluation setup was to evaluate the Express platform in a production environment with realistic traffic. Because of this, an approach based on separating the Express cluster from the test driver was used. 
+The goal of the experiment was to evaluate the Express platform in a production environment with realistic traffic. This experiment focused on evaluating the platform's ability to scale horizontally rather than the functionality of the Express controller, and authorization and identity service. The Express controller and authorization and identity were tested prior to this experiment using unit tests to ensure that they were functioning properly.
 
 ### Express Platform
-The Express platform was deployed to a Kubernetes cluster with 1 to 8 machines each with their own dedicated resources. Having their own dedicated resources allows the Express services to be tested in a production environment.
+The Express platform was deployed to a Kubernetes cluster with one to eight machines each with their own dedicated resources. Having their own dedicated resources allows the Express services to be tested in a production environment. Five trials were run at each each of the eight cluster sizes.
+
 #### Hardware
-1. Each machine in the cluster was a Compute Engine VM instance with 2 vCPU cores and 4 GB of memory in the us-central1-a zone.
+1. Each machine in the cluster was a Compute Engine instance with 2 vCPU cores and 4 GB of memory in the us-central1-a zone.
 #### Software
 The machines running the Express platform met the following software requirements.
 1. **Kubernetes 1.8.5.** A Kubernetes cluster running version 1.8.5 deployed using Google Kubernetes Engine with master nodes isolated from worker nodes.
@@ -75,6 +74,15 @@ The test driver was running the follow software:
 1. **Python 3.0.**
 1. **[Locust v0.8.1.](https://github.com/AllanKerr/locust)** The public Locust v0.8.1 fork developed specifically for these experiments with support for additional data logging. This was run in distributed mode with 1 master and 16 slaves.
 1. **[Locustfile.](https://github.com/AllanKerr/Express/blob/master/integration-testing/locustfile.py)** The Locustfile developed to model multiple users interacting with the test API.
+
+### Test Application
+To evaluate the Express environment, a test API needed to be developed to deploy within it. A create-read-update-delete (CRUD) API to search for campgrounds within Canadian National Park was created for this purpose. 
+
+The test API has the following endpoints.
+1. **/campgrounds/v1/add** Allows an account with **admin** scope to add a new campground including the that can be included in scan requests.
+1. **/campgrounds/v1/list** Provides a list of all campgrounds that can be scanned for.
+1. **/searches/v1/add** Allows an account with **user** scope to add a new scan request to search for an available campsite from a list of provided campgrounds for a given date range.
+1. **/searches/v1/list** Allows an account with **user** scope to list their scan requests.
 
 ### User Model
 To use this approach to test the Express services, a user model was created to simulate the HTTP requests that a user might send. This user was designed to interact with the test API and authorization / identity service in a pattern simulating real use. To achieve this, the following model was developed.
@@ -96,10 +104,10 @@ With this model, the simulated users register accounts, login, refresh their acc
 Common requests like listing the searches and campgrounds are weighted much higher to simulate a higher frequency. Logging in and refreshing a new token have much lower weights to reflect that they are performed less frequently. Registration occurs the least frequently; however, the simulated users must periodically re-register to avoid continually growing the list of searches which would skew latency due to the response size increasing as the test duration increases.
 
 ### Procedure
-The experiment procedure was performed from the single machine the test driver was run on with all the hardware and software requirements met on the test driver and Express platform cluster. The initialization and experiment steps were performed 40 times with the cluster size starting with at 1 physical machine and being increased by 1 physical machine after performing 5 trials at the respective cluster size.
+The experiment was initiated from the test driver once all the hardware and software requirements had been met on the test driver and Express platform cluster. The initialization and experiment steps were performed 40 times with the cluster size starting with at one machine and being increased by one machine after performing five trials at the respective cluster size. This resulted in five trials per cluster size.
 
 #### Initialization
-The cluster was put in a consistent state when starting each set of experiments. This was accomplished by performing the following tasks.
+The cluster was put in a consistent state when starting each set of experiments. This was accomplished by performing the following tasks. Initialization involves working directly with the underlying Kubernetes cluster to ensure that Express platform is in the same starting state for all trials without having to explicitly re-install Express each time.
 
 1. Removing the previously deployed application using `express-controller teardown testapi`.
 1. Removing the Express environment from the cluster using `helm delete express-test`.
@@ -108,11 +116,11 @@ The cluster was put in a consistent state when starting each set of experiments.
 1. Waiting until `No resources found.` is shown when using `kubectl get pods`.
 
 #### Experiment
-With the cluster in its initialization state, the experiment procedure was executed. This was performed using the Locust test driver by completing the following steps.
+With the cluster in its initialization state, the experiment procedure was executed. This was performed on the test driver by completing the following steps downloading the Express alpha release.
 1. Navigating to the `/integration-testing` directory of the Express v1.0.0-alpha.1 download in `bash`.
 1. Executing the command `locust --host=https://<cluster-ip>` substituting `<cluster-ip>` for the IP address or domain name of the the Kubernetes cluster being used.
 1. Opening a web browser and navigate to `http://localhost:8089`.
-1. Entering 20,000 as the number of users to simulate and 1 as the hatch rate and clicking `Start Swarming` to start the user simulation.
+1. Entering 20,000 as the number of users to simulate and 1 as the hatch rate and clicking `Start Swarming` to start the user simulation. 20,000 is an arbitrary number of users. Any number can be picked as long as the maximum number of requests per second exceeds what kind be handled by the Express platform when running on the maximum number of machine instances.
 1. Stopping the test driver when either of the cutoff criteria were met:
     * **Average sliding-window response time.** The average sliding-window response time exceeded 500 ms.
     * **Request Failures.** The proportion of failed requests exceeded 2%.
